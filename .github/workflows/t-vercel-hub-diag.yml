@@ -26,7 +26,7 @@ jobs:
       - name: Pull the failed hub deployment's build events (read-only)
         env:
           VERCEL_BAKE_TOKEN: ${{ secrets.VERCEL_BAKE_TOKEN }}
-          HUB_PROJECT_ID: prj_idqk5yM3leODE1Rmm2pPNKxy2x6m
+          HUB_PROJECT_ID: prj_TzuoLJr8ADZL26co9DKBYpCxd7RJ
         run: |
           python3 - <<'PY'
           import json, os, urllib.request
