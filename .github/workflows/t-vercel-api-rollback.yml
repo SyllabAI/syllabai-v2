@@ -39,7 +39,7 @@ jobs:
         id: target
         env:
           VERCEL_BAKE_TOKEN: ${{ secrets.VERCEL_BAKE_TOKEN }}
-          PROJECT_ID: prj_vf1MQaCuuGHd83HaTA3uqDxETpb5
+          PROJECT_ID: prj_Kk5DOj2TWN7RE4AcBhlTxSb3NqKm
         run: |
           curl -sSf -H "Authorization: Bearer $VERCEL_BAKE_TOKEN" \
             "https://api.vercel.com/v6/deployments?projectId=$PROJECT_ID&target=production&limit=20" \
