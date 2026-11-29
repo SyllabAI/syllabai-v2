@@ -146,22 +146,26 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
   test("anchor rows survive parse with level/ref/kind intact (ial-chemistry-17)", async () => {
     const map = await getVideoMap("ial-chemistry-17");
     expect(map).not.toBeNull();
-    // at rest: 687 mappings = 431 lesson rows (the P4-inherit base grown by the P14
+    // at rest: 822 mappings = 431 lesson rows (the P4-inherit base grown by the P14
     // parent's channel-recon rows cascading from igcse-chemistry-19/cie-a-level-chemistry-25
     // + 27 P7 remaining-channel-pools + 12 P18 inherited-external rows) + 9 P20 spec rows
-    // (miss-natalie/chembase WCH content, P20B post-inherit) + 256 anchor rows
-    // (239 course — 17 P2F W-code + 73 P14B Dr Hanaa Assil + 4 P15B chem-bio-by-Hosni "Unit N <session>" unit-paper
+    // (miss-natalie/chembase WCH content, P20B post-inherit) + 78 P21 spec rows
+    // (zainul-arfeen-ial's IAL A2/AS Unit-N topicwise STRUCTURE-QUESTION classes +
+    // thinka's IAL-tokened lesson rows, P21B post-inherit) + 313 anchor rows
+    // (296 course — 17 P2F W-code + 73 P14B Dr Hanaa Assil + 4 P15B chem-bio-by-Hosni "Unit N <session>" unit-paper
     // + 122 P17 Pearson-pipe/Unit-N unit-paper anchors (chem-bio-math-revision-hub +
     // edexcel-science-channel) + 3 P18 course anchors (chemistry-that-counts WCH +
     // ial-science-notes, P18B post-inherit) + 20 P20 WCH unit-question + spaced-NN
-    // paper anchors (miss-natalie x19 + chembase x1, P20B post-inherit) — and 17 topic)
+    // paper anchors (miss-natalie x19 + chembase x1, P20B post-inherit) + 57 P21 WCH
+    // unit-question anchors (zainul's question-set classes, P21B post-inherit) — and 17 topic)
     // — P14B appended after inherit per the P11B/P13B shape, P15B after that, P2F after
     // that, P17B after that, P18B after that (the P18B replay re-appends the full
     // 15-row draft over the 12 shipped video-keyed prior rows, +3 net — the lane
-    // ledger in the content file is the at-rest source of truth), P20B after that
-    expect(map!.mappings.length).toBe(687);
+    // ledger in the content file is the at-rest source of truth), P20B after that,
+    // P21B after that
+    expect(map!.mappings.length).toBe(822);
     const anchor = map!.mappings.filter(isAnchorRow);
-    expect(anchor.length).toBe(256);
+    expect(anchor.length).toBe(313);
     for (const row of anchor) {
       // the accounting rule: coarse anchors are zero-weight enrichment
       expect(row.specs).toEqual([]);
@@ -170,7 +174,7 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
       expect(row.anchor!.ref).toBeTruthy();
       expect(row.reviewed).toBe(true);
     }
-    expect(anchor.filter((r) => r.anchor!.level === "course")).toHaveLength(239);
+    expect(anchor.filter((r) => r.anchor!.level === "course")).toHaveLength(296);
     expect(anchor.filter((r) => r.anchor!.level === "topic")).toHaveLength(17);
     for (const row of anchor.filter((r) => r.anchor!.level === "course"))
       expect(row.kind).toBe("past-paper-walkthrough");
@@ -187,8 +191,11 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // edexcel-science-channel + aravinth + A2Z, P17B post-inherit) + 6 P18 WPH
     // predicted-paper/unit-paper course anchors (scinova + examcrack, P18B post-inherit)
     // + 10 P19 spaced 'WPH NN' paper course anchors (the-physics-examiner, P19B
-    // post-inherit — the P14 Assil-law analog)
-    expect(buckets.course.length).toBe(278);
+    // post-inherit — the P14 Assil-law analog) + 459 P21 course anchors (fpl-physics
+    // + naturalsciencesolution incl. the WPH04/05 old-code form + infinity-maths-pro +
+    // gorkem-cavli under the P9 IAL-cross-register law + physics-with-dibdabbs paper
+    // anchors + zainul's IAL physics unit-question anchors, P21B post-inherit)
+    expect(buckets.course.length).toBe(737);
     expect(buckets.topicArea.length).toBe(0);
     expect(buckets.subject.length).toBe(0);
     // buckets + lesson rows = every served mapping, no double counting
@@ -216,16 +223,20 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
       // 16 P2F/P7-era + 5 P15B chem-bio-by-Hosni + 90 P17 WBI unit-paper course anchors
       // (chem-bio-math-revision-hub + dr-sarah, P17B post-inherit) + 3 P18 course anchors
       // (really-academics WBI + examcrack WBI predicted papers, P18B post-inherit)
-      "ial-biology-18": 114,
+      // + 7 P21 WBI unit-revision course anchors (n-ali, P21B post-inherit)
+      "ial-biology-18": 121,
       // 34 P2F (17 course + 17 topic) + 73 P14B Dr Hanaa Assil + 4 P15B Hosni
       // + 122 P17 Pearson-pipe/Unit-N course anchors + 3 P18 course anchors
       // + 20 P20 WCH unit-question/spaced-NN course anchors (miss-natalie/chembase,
-      // P20B post-inherit)
-      "ial-chemistry-17": 256,
+      // P20B post-inherit) + 57 P21 WCH unit-question course anchors (zainul,
+      // P21B post-inherit)
+      "ial-chemistry-17": 313,
       // 32 P2F/P7-era + 41 P15B Doctor-No + 189 P17 Pearson-pipe/Unit-N course anchors
       // + 6 P18 WPH predicted-paper course anchors + 10 P19 spaced 'WPH NN' paper
-      // course anchors (the-physics-examiner, P19B post-inherit)
-      "ial-physics-19": 278,
+      // course anchors (the-physics-examiner, P19B post-inherit) + 459 P21 course
+      // anchors (the P21 WPH paper-register pools + zainul's unit-question anchors,
+      // P21B post-inherit)
+      "ial-physics-19": 737,
       // 8 P2F + 39 P14 Dr Hanaa Assil + 19 P15 Belal Sir + 20 P17 4CH1-paper course anchors
       // + 5 P18 course anchors (chemistry-that-counts 4CH1 topic registers, P18 pre-inherit)
       "igcse-chemistry-19": 91,
