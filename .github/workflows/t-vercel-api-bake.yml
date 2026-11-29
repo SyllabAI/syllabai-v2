@@ -206,7 +206,22 @@ jobs:
             echo "PROMOTE RED: the target deployment does not boot on its own URL — refusing to promote"
             exit 1
           fi
-          vercel promote "$TARGET_URL" --yes --token="$VERCEL_BAKE_TOKEN"
+          set +e
+          PROMOTE_OUT="$(vercel promote "$TARGET_URL" --yes --token="$VERCEL_BAKE_TOKEN" 2>&1)"
+          PROMOTE_RC=$?
+          set -e
+          if [ "$PROMOTE_RC" -eq 0 ]; then
+            printf '%s\n' "$PROMOTE_OUT"
+            echo "promote GREEN: $TARGET_URL promoted onto the production domain"
+          elif printf '%s' "$PROMOTE_OUT" | grep -q "already the current production deployment"; then
+            # the documented idempotent no-op (run-002 receipt comment above):
+            # the CLI exits 1 with 409 instead of succeeding — treat exactly
+            # this case as GREEN (first-hand: run 44519574611, boot GREEN then 409)
+            echo "promote no-op GREEN: target is already the current production deployment"
+          else
+            printf '%s\n' "$PROMOTE_OUT"
+            exit 1
+          fi
 
       - name: Post-deploy serving proof (promotion sha + read-only live probe)
         if: steps.bake.outputs.url != '' || inputs.promoteUrl != ''
