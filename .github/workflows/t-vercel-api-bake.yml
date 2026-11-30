@@ -1,7 +1,7 @@
 # T-VERCEL-API-BAKE run-001 — the production bake floor for the API project.
 #
 # Mirrors the proven t-vercel-usage-bake law (run-001..005 receipts) for the
-# OTHER project of record: the API (syllabai-v2, prj_vf1MQaCuuGHd83HaTA3uqDx
+# OTHER project of record: the API (syllabai-v2, prj_Kk5DOj2TWN7RE4AcBhlTxSb
 # ETpb5, domains api.syllab-ai.com + syllabai-v2-six.vercel.app — discovered
 # first-hand by t-vercel-api-diag run-001, 2026-11-09 06:07Z).
 #
@@ -68,7 +68,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  API_PROJECT_ID: prj_vf1MQaCuuGHd83HaTA3uqDxETpb5
+  API_PROJECT_ID: prj_Kk5DOj2TWN7RE4AcBhlTxSb3NqKm
   API_PROJECT_NAME: syllabai-v2
   STAGE_DIR: /tmp/api-stage
 
