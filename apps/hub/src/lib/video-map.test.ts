@@ -157,15 +157,17 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // edexcel-science-channel) + 3 P18 course anchors (chemistry-that-counts WCH +
     // ial-science-notes, P18B post-inherit) + 20 P20 WCH unit-question + spaced-NN
     // paper anchors (miss-natalie x19 + chembase x1, P20B post-inherit) + 57 P21 WCH
-    // unit-question anchors (zainul's question-set classes, P21B post-inherit) — and 17 topic)
+    // unit-question anchors (zainul's question-set classes, P21B post-inherit) + 6 P22 WCH
+    // unit-question anchors (chemistry-with-tahsan's Edexcel A2 register, P22B post-inherit,
+    // boardMismatch false — the P9 IAL-cross-register law) — and 17 topic)
     // — P14B appended after inherit per the P11B/P13B shape, P15B after that, P2F after
     // that, P17B after that, P18B after that (the P18B replay re-appends the full
     // 15-row draft over the 12 shipped video-keyed prior rows, +3 net — the lane
     // ledger in the content file is the at-rest source of truth), P20B after that,
     // P21B after that
-    expect(map!.mappings.length).toBe(822);
+    expect(map!.mappings.length).toBe(873);
     const anchor = map!.mappings.filter(isAnchorRow);
-    expect(anchor.length).toBe(313);
+    expect(anchor.length).toBe(319);
     for (const row of anchor) {
       // the accounting rule: coarse anchors are zero-weight enrichment
       expect(row.specs).toEqual([]);
@@ -174,7 +176,7 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
       expect(row.anchor!.ref).toBeTruthy();
       expect(row.reviewed).toBe(true);
     }
-    expect(anchor.filter((r) => r.anchor!.level === "course")).toHaveLength(296);
+    expect(anchor.filter((r) => r.anchor!.level === "course")).toHaveLength(302);
     expect(anchor.filter((r) => r.anchor!.level === "topic")).toHaveLength(17);
     for (const row of anchor.filter((r) => r.anchor!.level === "course"))
       expect(row.kind).toBe("past-paper-walkthrough");
@@ -230,7 +232,7 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
       // + 20 P20 WCH unit-question/spaced-NN course anchors (miss-natalie/chembase,
       // P20B post-inherit) + 57 P21 WCH unit-question course anchors (zainul,
       // P21B post-inherit)
-      "ial-chemistry-17": 313,
+      "ial-chemistry-17": 319,
       // 32 P2F/P7-era + 41 P15B Doctor-No + 189 P17 Pearson-pipe/Unit-N course anchors
       // + 6 P18 WPH predicted-paper course anchors + 10 P19 spaced 'WPH NN' paper
       // course anchors (the-physics-examiner, P19B post-inherit) + 459 P21 course
