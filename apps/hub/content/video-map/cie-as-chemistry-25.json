@@ -34,7 +34,7 @@
   "ruling": "delegated self-review (derivation spot-check) — owner chat 2026-11-09: 'For now, approve and review yourself'",
   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
   "evidenceBasis": "The inheritance lane emits no new LLM title-to-spec decisions: child rows are deterministic derivations of owner-approved parent rows via Videos/drafts/_p4/inheritance-map.json (idf-weighted title-token containment >= 0.55, >= 3 informative tokens). Review targeted the derivation itself: 12 (child, spec) pairs sampled across all six lane families (CIE AS, Edexcel double-award linear, CIE maths core->extended, IAL sciences, Edexcel maths modular units, CIE combined science) and checked child-title vs parent-title vs parent approved rows. The sample exposed degenerate 1.0-containment matches on trivially short spec titles ('Calculate with money.', 'E = Q this equation', 'r = BQ a magnetic field') — one of which carried a parent row and would have emitted a wrong row. Fix applied (min 3 informative tokens), map regenerated, all three pairs confirmed excluded, sample re-verified. Semantics of the surviving mid-band (0.55-0.6) matches spot-confirmed sound (energy-level vs reaction-pathway diagrams; chromatogram interpretation).",
-  "rowsApproved": 877,
+  "rowsApproved": 879,
   "rowsRejected": 0,
   "rejects": [],
   "lanes": [
@@ -45,7 +45,7 @@
     "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
     "ruledUtc": "2026-11-10T23:00:00Z",
     "evidenceBasis": "The inheritance lane emits no new LLM title-to-spec decisions: child rows are deterministic derivations of owner-approved parent rows via Videos/drafts/_p4/inheritance-map.json (idf-weighted title-token containment >= 0.55, >= 3 informative tokens). Review targeted the derivation itself: 12 (child, spec) pairs sampled across all six lane families (CIE AS, Edexcel double-award linear, CIE maths core->extended, IAL sciences, Edexcel maths modular units, CIE combined science) and checked child-title vs parent-title vs parent approved rows. The sample exposed degenerate 1.0-containment matches on trivially short spec titles ('Calculate with money.', 'E = Q this equation', 'r = BQ a magnetic field') — one of which carried a parent row and would have emitted a wrong row. Fix applied (min 3 informative tokens), map regenerated, all three pairs confirmed excluded, sample re-verified. Semantics of the surviving mid-band (0.55-0.6) matches spot-confirmed sound (energy-level vs reaction-pathway diagrams; chromatogram interpretation).",
-    "rowsApproved": 580,
+    "rowsApproved": 582,
     "rowsRejected": 0,
     "rejects": []
    },
@@ -6888,6 +6888,28 @@
    "lessonUrl": null,
    "levelTag": "a-level",
    "boardNote": "Chembase School of Chemistry (thin WCH/A-level chemistry class: 'Edexcel IAL Chemistry WCH15 ... Paper 05 | Fully Solved' (the spaced NN form) + the Cambridge AS/A-Level Chemistry subject-name series; the bare A-Level Chemistry subset rides the channel's CIE context, disclosed) (oEmbed author verified per video)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "0qtPUTnieec",
+   "title": "CAIE 9701 A2 - Lecture 35 | Hydrocarbons | E.Substi.., Friedel-Crafts Alkylation/Acylation of Arenes",
+   "provider": "chemistry-with-tahsan",
+   "watchUrl": "https://www.youtube.com/watch?v=0qtPUTnieec",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Chemistry with Tahsan (the Edexcel A2 chemistry content register rides the P9 IAL-cross-register law onto the WCH faces with the cross-register disclosure; the 0620/9701 faces route onto their named CIE chemistry courses per the TARGETS convention)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "aGxOzgIEU_Q",
+   "title": "Lecture 15 Cambridge AS 9701: Chemical Energetics : Exam style Questions ",
+   "provider": "chemistry-with-tahsan",
+   "watchUrl": "https://www.youtube.com/watch?v=aGxOzgIEU_Q",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Chemistry with Tahsan (the Edexcel A2 chemistry content register rides the P9 IAL-cross-register law onto the WCH faces with the cross-register disclosure; the 0620/9701 faces route onto their named CIE chemistry courses per the TARGETS convention)",
    "identityMethod": "oembed"
   },
   {
@@ -17476,6 +17498,34 @@
    }
   },
   {
+   "video": "aGxOzgIEU_Q",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.1.7",
+    "5.2.1",
+    "5.2.2"
+   ],
+   "confidence": "low",
+   "evidence": "topic-complete lecture (verbatim): title names topic 'Chemical energetics' via topic-unique token(s) [] — topic points bound at the disclosed title-only bar; title-only posture, distinctive-token binding rule (df<=3, the stemmed-token vocabulary) or the disclosed higher title-only bar for section-name/topic-lecture/chapter-scoped/section-scoped rows (multi-point binds disclosed per row) (inherited from the owner-approved cie-a-level-chemistry-25 external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "cie-a-level-chemistry-25",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
    "video": "7OW_DM8ZXbg",
    "lessonRef": null,
    "lessonUrl": null,
@@ -24547,6 +24597,36 @@
    ],
    "confidence": "low",
    "evidence": "topic-complete lecture (verbatim): title names topic 'Hydrocarbons' via topic-unique token(s) [] — topic points bound at the disclosed title-only bar; title-only posture, distinctive-token binding rule (df<=3) or the disclosed higher title-only bar for section-name/topic-lecture rows (multi-point binds disclosed per row) (inherited from the owner-approved cie-a-level-chemistry-25 external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "cie-a-level-chemistry-25",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "0qtPUTnieec",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "14.1.1",
+    "14.1.2",
+    "14.1.3",
+    "14.1.4",
+    "14.1.5",
+    "14.1.6",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3",
+    "14.2.4",
+    "14.2.5"
+   ],
+   "confidence": "low",
+   "evidence": "section-name binding (verbatim field match): title field names topic 'Hydrocarbons' — section points bound at the disclosed title-only bar; title-only posture, distinctive-token binding rule (df<=3, the stemmed-token vocabulary) or the disclosed higher title-only bar for section-name/topic-lecture/chapter-scoped/section-scoped rows (multi-point binds disclosed per row) (inherited from the owner-approved cie-a-level-chemistry-25 external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
    "method": "inherited-external",
    "reviewed": true,
    "boardMismatch": true,
@@ -33558,14 +33638,14 @@
   "specPointsTotal": 204,
   "specPointsMapped": 201,
   "specPointsUnmapped": 3,
-  "videosTotal": 877,
-  "videosMapped": 877,
+  "videosTotal": 879,
+  "videosMapped": 879,
   "videosUnmapped": 0,
-  "mappingRows": 877,
+  "mappingRows": 879,
   "byConfidence": {
    "high": 190,
    "medium": 101,
-   "low": 586
+   "low": 588
   }
  },
  "inputs": {
@@ -33612,5 +33692,5 @@
    "reviewAppliedUtc": "2026-11-26T18:57:24Z"
   }
  },
- "generatedUtc": "2026-11-29T17:49:54.919Z"
+ "generatedUtc": "2026-11-30T03:44:47.540Z"
 }
