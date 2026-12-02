@@ -1,7 +1,7 @@
 # T-VERCEL-API-BAKE run-001 — the production bake floor for the API project.
 #
 # Mirrors the proven t-vercel-usage-bake law (run-001..005 receipts) for the
-# OTHER project of record: the API (syllabai-v2, prj_vf1MQaCuuGHd83HaTA3uqDx
+# OTHER project of record: the API (syllabai-v2, prj_Kk5DOj2TWN7RE4AcBhlTxSb
 # ETpb5, domains api.syllab-ai.com + syllabai-v2-six.vercel.app — discovered
 # first-hand by t-vercel-api-diag run-001, 2026-11-09 06:07Z).
 #
@@ -68,7 +68,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  API_PROJECT_ID: prj_vf1MQaCuuGHd83HaTA3uqDxETpb5
+  API_PROJECT_ID: prj_Kk5DOj2TWN7RE4AcBhlTxSb3NqKm
   API_PROJECT_NAME: syllabai-v2
   STAGE_DIR: /tmp/api-stage
 
@@ -206,7 +206,22 @@ jobs:
             echo "PROMOTE RED: the target deployment does not boot on its own URL — refusing to promote"
             exit 1
           fi
-          vercel promote "$TARGET_URL" --yes --token="$VERCEL_BAKE_TOKEN"
+          set +e
+          PROMOTE_OUT="$(vercel promote "$TARGET_URL" --yes --token="$VERCEL_BAKE_TOKEN" 2>&1)"
+          PROMOTE_RC=$?
+          set -e
+          if [ "$PROMOTE_RC" -eq 0 ]; then
+            printf '%s\n' "$PROMOTE_OUT"
+            echo "promote GREEN: $TARGET_URL promoted onto the production domain"
+          elif printf '%s' "$PROMOTE_OUT" | grep -q "already the current production deployment"; then
+            # the documented idempotent no-op (run-002 receipt comment above):
+            # the CLI exits 1 with 409 instead of succeeding — treat exactly
+            # this case as GREEN (first-hand: run 44519574611, boot GREEN then 409)
+            echo "promote no-op GREEN: target is already the current production deployment"
+          else
+            printf '%s\n' "$PROMOTE_OUT"
+            exit 1
+          fi
 
       - name: Post-deploy serving proof (promotion sha + read-only live probe)
         if: steps.bake.outputs.url != '' || inputs.promoteUrl != ''

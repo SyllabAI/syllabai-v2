@@ -207,14 +207,22 @@ const COURSE_SPECS: Record<string, CourseSpecMap> = {
   "igcse-science-double-award-modular-24-chemistry-unit-2": { specs: [`${IG}/science-double-award/4xsd1`], units: ["4WSD4"] },
   "igcse-science-double-award-modular-24-physics-unit-1": { specs: [`${IG}/science-double-award/4xsd1`], units: ["4WSD5"] },
   "igcse-science-double-award-modular-24-physics-unit-2": { specs: [`${IG}/science-double-award/4xsd1`], units: ["4WSD6"] },
-  "ial-maths-20-pure-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA11"] },
-  "ial-maths-20-pure-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA12"] },
-  "ial-maths-20-pure-3": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA13"] },
-  "ial-maths-20-pure-4": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA14"] },
-  "ial-maths-20-mechanics-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WME01"] },
-  "ial-maths-20-mechanics-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WME02"] },
-  "ial-maths-20-statistics-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WST01"] },
-  "ial-maths-20-statistics-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WST02"] },
+  // ── Legacy maths units (wave 3, corpus census 2026-11-25): the retired
+  // pre-2018 archive lives in two folders — wma01 holds WMA01 (C12) plus
+  // the old WME/WST unit dirs, wma02 holds WMA02 (C34). The units filter
+  // applies to legacy entries too (same corpusPapersForCourse loop, legacy
+  // flag from the specKey), so the mech/stats lanes need no unit change —
+  // their retired units share the codes; the pure lanes add the C12/C34
+  // codes explicitly. No WDM/WFM dirs exist in the retired folders — the
+  // decision/further-maths lanes stay honest-empty of legacy papers.
+  "ial-maths-20-pure-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA11", "WMA01"], legacySpecs: [`${IA}/mathematics/wma01`] },
+  "ial-maths-20-pure-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA12", "WMA01"], legacySpecs: [`${IA}/mathematics/wma01`] },
+  "ial-maths-20-pure-3": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA13", "WMA02"], legacySpecs: [`${IA}/mathematics/wma02`] },
+  "ial-maths-20-pure-4": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WMA14", "WMA02"], legacySpecs: [`${IA}/mathematics/wma02`] },
+  "ial-maths-20-mechanics-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WME01"], legacySpecs: [`${IA}/mathematics/wma01`] },
+  "ial-maths-20-mechanics-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WME02"], legacySpecs: [`${IA}/mathematics/wma01`] },
+  "ial-maths-20-statistics-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WST01"], legacySpecs: [`${IA}/mathematics/wma01`] },
+  "ial-maths-20-statistics-2": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WST02"], legacySpecs: [`${IA}/mathematics/wma01`] },
   "ial-maths-20-decision-1": { specs: [`${IA}/mathematics/mathematics-2018`], units: ["WDM11"] },
   "ial-further-maths-18-further-pure-1": {
     specs: [`${IA}/mathematics/mathematics-2018`],
@@ -253,6 +261,28 @@ const COURSE_SPECS: Record<string, CourseSpecMap> = {
   "cie-igcse-physics-23": { specs: [`${CI}/igcse/physics/0625`] },
   "cie-igcse-maths-25-core": { specs: [`${CI}/igcse/mathematics/0580`], components: [1, 3] },
   "cie-igcse-maths-25-extended": { specs: [`${CI}/igcse/mathematics/0580`], components: [2, 4] },
+  // ── CIE wave 2 (corpus audit 2026-11-20, syllabai-pastpapers @ main) ──────
+  // Mapped strictly where the archive attests papers: Business 9609 and IGCSE
+  // Economics 0455 (full archives, no filter — like the sciences), plus the
+  // AS faces of 9701/9702/9709 — same spec folders as the A-Level faces,
+  // filtered to AS papers (sciences = papers 1-3; 9709 lanes mirror the
+  // A-Level component banks). Specs whose papers have not landed in the
+  // archive (9700, 9706, 0470, 9618, …) stay unmapped — honest-empty shelves,
+  // never fabricated. Backlog: 34 CIE courses + igcse-history-17 (no 4HI1
+  // papers in the archive).
+  "cie-a-level-business-23": { specs: [`${CI}/ial/business/9609`] },
+  "cie-as-business-23": { specs: [`${CI}/ial/business/9609`], components: [1, 2] },
+  "cie-igcse-economics-20": { specs: [`${CI}/igcse/economics/0455`] },
+  "cie-igcse-economics-25": { specs: [`${CI}/igcse/economics/0455`] },
+  "cie-as-chemistry-25": { specs: [`${CI}/ial/chemistry/9701`], components: [1, 2, 3] },
+  "cie-as-physics-25": { specs: [`${CI}/ial/physics/9702`], components: [1, 2, 3] },
+  "cie-as-maths-20-pure-1": { specs: [`${CI}/ial/mathematics/9709`], components: [1] },
+  "cie-as-maths-20-pure-2": { specs: [`${CI}/ial/mathematics/9709`], components: [2] },
+  "cie-as-maths-20-mechanics": { specs: [`${CI}/ial/mathematics/9709`], components: [4] },
+  "cie-as-maths-20-probability-and-statistics-1": {
+    specs: [`${CI}/ial/mathematics/9709`],
+    components: [5],
+  },
 };
 
 export function corpusSpecsForCourse(slug: string): CourseSpecMap | null {

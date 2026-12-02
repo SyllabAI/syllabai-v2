@@ -48,7 +48,7 @@ jobs:
         id: prod
         env:
           VERCEL_BAKE_TOKEN: ${{ secrets.VERCEL_BAKE_TOKEN }}
-          PROJECT_ID: prj_idqk5yM3leODE1Rmm2pPNKxy2x6m
+          PROJECT_ID: prj_TzuoLJr8ADZL26co9DKBYpCxd7RJ
         run: |
           # run-005: state-aware read — the newest LIVE deployment (READY /
           # BUILDING / QUEUED / INITIATING) is what "production is at" means.
