@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronRight, ScrollText } from "lucide-react";
+import { ChevronDown, ChevronRight, ScrollText } from "lucide-react";
 import { boardOf, loadHubCourse } from "@/lib/courses";
 import { collectPastPapers, paperEstTime, type PastPaper } from "@/lib/past-papers";
 import { corpusViewerUrl } from "@/lib/pastpapers-shared";
@@ -179,7 +179,7 @@ export default async function PastPapersPage({
   }));
 
   return (
-    <div className="px-4 py-6 sm:px-6 lg:px-8">
+    <div className="px-4 py-4 sm:px-6 sm:py-6 lg:px-8">
       <PreconnectCorpus />
       <CoursePageHeader
         meta={meta}
@@ -224,15 +224,33 @@ export default async function PastPapersPage({
       ) : (
         <div className="mt-6 space-y-5">
           {/* provenance / modes banner — compacted (t-pastpapers-ux-1 U4:
-              the 375px first screen must reach the paper rows) */}
-          <div className="rounded-xl border bg-muted/30 p-3 text-xs leading-relaxed text-muted-foreground print:hidden">
-            <p>
-              <span className="font-semibold text-foreground">Two ways to use a paper:</span> open
-              the <span className="font-medium text-foreground">Question Paper</span> and{" "}
-              <span className="font-medium text-foreground">Mark Scheme</span> PDFs and self-mark,
-              or run a <span className="font-medium text-foreground">Mock</span>. Official
-              documents, matched to this course.
-            </p>
+              the 375px first screen must reach the paper rows).
+              t-pastpapers-ux-2 fold pass: below sm the card becomes a
+              NATIVE <details> disclosure — no JS, SSR-safe, the same one
+              sentence one tap away — so the first screen reaches the paper
+              rows ~90px sooner; sm+ keeps the always-visible card. */}
+          <div className="print:hidden">
+            <details className="rounded-xl border bg-muted/30 text-xs sm:hidden">
+              <summary className="flex cursor-pointer list-none items-center gap-1.5 p-3 font-medium text-foreground [&::-webkit-details-marker]:hidden">
+                Two ways to use a paper
+                <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
+              </summary>
+              <p className="px-3 pb-3 leading-relaxed text-muted-foreground">
+                open the <span className="font-medium text-foreground">Question Paper</span> and{" "}
+                <span className="font-medium text-foreground">Mark Scheme</span> PDFs and self-mark,
+                or run a <span className="font-medium text-foreground">Mock</span>. Official
+                documents, matched to this course.
+              </p>
+            </details>
+            <div className="hidden rounded-xl border bg-muted/30 p-3 text-xs leading-relaxed text-muted-foreground sm:block">
+              <p>
+                <span className="font-semibold text-foreground">Two ways to use a paper:</span> open
+                the <span className="font-medium text-foreground">Question Paper</span> and{" "}
+                <span className="font-medium text-foreground">Mark Scheme</span> PDFs and self-mark,
+                or run a <span className="font-medium text-foreground">Mock</span>. Official
+                documents, matched to this course.
+              </p>
+            </div>
           </div>
 
           <MockResultsStrip course={meta.slug} />
