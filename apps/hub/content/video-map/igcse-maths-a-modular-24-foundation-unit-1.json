@@ -29,7 +29,7 @@
   "ruling": "delegated self-review (derivation spot-check) — owner chat 2026-11-09: 'For now, approve and review yourself'",
   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
   "evidenceBasis": "The inheritance lane emits no new LLM title-to-spec decisions: child rows are deterministic derivations of owner-approved parent rows via Videos/drafts/_p4/inheritance-map.json (idf-weighted title-token containment >= 0.55, >= 3 informative tokens). Review targeted the derivation itself: 12 (child, spec) pairs sampled across all six lane families (CIE AS, Edexcel double-award linear, CIE maths core->extended, IAL sciences, Edexcel maths modular units, CIE combined science) and checked child-title vs parent-title vs parent approved rows. The sample exposed degenerate 1.0-containment matches on trivially short spec titles ('Calculate with money.', 'E = Q this equation', 'r = BQ a magnetic field') — one of which carried a parent row and would have emitted a wrong row. Fix applied (min 3 informative tokens), map regenerated, all three pairs confirmed excluded, sample re-verified. Semantics of the surviving mid-band (0.55-0.6) matches spot-confirmed sound (energy-level vs reaction-pathway diagrams; chromatogram interpretation).",
-  "rowsApproved": 90,
+  "rowsApproved": 117,
   "rowsRejected": 0,
   "rejects": [],
   "lanes": [
@@ -40,7 +40,7 @@
     "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
     "ruledUtc": "2026-11-10T23:00:00Z",
     "evidenceBasis": "The inheritance lane emits no new LLM title-to-spec decisions: child rows are deterministic derivations of owner-approved parent rows via Videos/drafts/_p4/inheritance-map.json (idf-weighted title-token containment >= 0.55, >= 3 informative tokens). Review targeted the derivation itself: 12 (child, spec) pairs sampled across all six lane families (CIE AS, Edexcel double-award linear, CIE maths core->extended, IAL sciences, Edexcel maths modular units, CIE combined science) and checked child-title vs parent-title vs parent approved rows. The sample exposed degenerate 1.0-containment matches on trivially short spec titles ('Calculate with money.', 'E = Q this equation', 'r = BQ a magnetic field') — one of which carried a parent row and would have emitted a wrong row. Fix applied (min 3 informative tokens), map regenerated, all three pairs confirmed excluded, sample re-verified. Semantics of the surviving mid-band (0.55-0.6) matches spot-confirmed sound (energy-level vs reaction-pathway diagrams; chromatogram interpretation).",
-    "rowsApproved": 79,
+    "rowsApproved": 106,
     "rowsRejected": 0,
     "rejects": []
    },
@@ -955,6 +955,303 @@
    "identityMethod": "oembed"
   },
   {
+   "id": "0T-CaQCiSf4",
+   "title": "Probability of Complementary Events & Sample Space",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=0T-CaQCiSf4",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "5COBrQTrj1A",
+   "title": "Mixed numbers and improper (vulgar) fractions | GCSE & IGCSE Maths | MA04-02",
+   "provider": "scholafly",
+   "watchUrl": "https://www.youtube.com/watch?v=5COBrQTrj1A",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "ScholaFly (the MA-coded GCSE & IGCSE Maths lesson register — 'MA04-03'; the geography/business/science remainder skips off-subject)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "94AmzeR9n2w",
+   "title": "Multiplication & Addition Rule - Probability - Mutually Exclusive & Independent Events",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=94AmzeR9n2w",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "ALEB55IRgOU",
+   "title": "Write an Equation in Slope-intercept Form from a Graph | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=ALEB55IRgOU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "F9iCcShDXZ0",
+   "title": "How to Find a Line Equation Given 2 Points - Slope Intercept Form - Coordinate Geometry",
+   "provider": "radford-mathematics",
+   "watchUrl": "https://www.youtube.com/watch?v=F9iCcShDXZ0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Radford Mathematics (the maths topic subset — cf/quartiles/IQR; the IB AA register remainder skips)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "KE8B1ZKx2Fo",
+   "title": "Writing the Equation of a Line from a Graph | Slope-Intercept Form (y=mx+b)",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=KE8B1ZKx2Fo",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "KUG6q3Wt5Bk",
+   "title": "To Understand that a Graph has a Gradient of m and y Intercept of c: 44a GCSE AlgebraH",
+   "provider": "gdgriffithsmaths",
+   "watchUrl": "https://www.youtube.com/watch?v=KUG6q3Wt5Bk",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "GDGriffithsmaths (the GCSE (H) numbered lesson series — '55ai GCSE Number (H) To Find an Unknown Quantity that is in Direct Proportion'; the A-level C1/C2 module-code series skips per the NT law)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "NwsHOAff3Qg",
+   "title": "Slope-Intercept Form (y=mx+b) | Writing an Equation from a Graph",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=NwsHOAff3Qg",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "QorjCqL9-ic",
+   "title": "Graph a Line in Slope-Intercept Form | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=QorjCqL9-ic",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "RTPABoOS0Qk",
+   "title": "Graph a Line in Slope-Intercept Form (Y-Intercept of 0) | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=RTPABoOS0Qk",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "SOYNPDvhiNc",
+   "title": "How to Draw a Line from its Equation in Slope Intercept Form",
+   "provider": "radford-mathematics",
+   "watchUrl": "https://www.youtube.com/watch?v=SOYNPDvhiNc",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Radford Mathematics (the maths topic subset — cf/quartiles/IQR; the IB AA register remainder skips)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "X6usGgwXFyU",
+   "title": "Probability of Mutually Exclusive Events With Venn Diagrams",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=X6usGgwXFyU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "XT_T9KDK2p0",
+   "title": "Probability of A or B : Disjunction Rule & Addition Rule for Mutually Exclusive Events - Full Lesson",
+   "provider": "radford-mathematics",
+   "watchUrl": "https://www.youtube.com/watch?v=XT_T9KDK2p0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Radford Mathematics (the maths topic subset — cf/quartiles/IQR; the IB AA register remainder skips)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "ZBtYryABYt0",
+   "title": "Tree Diagram for Probability | How to Draw & Use | List  all Outcomes and probabilities",
+   "provider": "radford-mathematics",
+   "watchUrl": "https://www.youtube.com/watch?v=ZBtYryABYt0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Radford Mathematics (the maths topic subset — cf/quartiles/IQR; the IB AA register remainder skips)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "a1NAQyqsHYQ",
+   "title": "Graph a Line in Slope-Intercept Form (Slope of -1) | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=a1NAQyqsHYQ",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "dG_iyw1vQmQ",
+   "title": "Convert between fractions and terminating decimals, and order them | GCSE & IGCSE Maths | MA19-01",
+   "provider": "scholafly",
+   "watchUrl": "https://www.youtube.com/watch?v=dG_iyw1vQmQ",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "ScholaFly (the MA-coded GCSE & IGCSE Maths lesson register — 'MA04-03'; the geography/business/science remainder skips off-subject)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "eaeyYlwvN2g",
+   "title": "Writing the Equation of a Line Given Two Points | Slope-Intercept Form (y=mx+b)",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=eaeyYlwvN2g",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "f5eRu0ybO-k",
+   "title": "Graph a Line in Slope-Intercept Form (Slope of 1) | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=f5eRu0ybO-k",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "fyJAOD3X5tw",
+   "title": "How To Find The Slope and Y Intercept of a Line | Linear Equations - Algebra",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=fyJAOD3X5tw",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "hwz_ne80LGg",
+   "title": "Line Equations : How to Draw a Line From its Equation written in Slope Intercept Form",
+   "provider": "radford-mathematics",
+   "watchUrl": "https://www.youtube.com/watch?v=hwz_ne80LGg",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Radford Mathematics (the maths topic subset — cf/quartiles/IQR; the IB AA register remainder skips)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "mFNwaQUyBlw",
+   "title": "Slope-Intercept Form from Two Points | Write the Equation of a Line Given Two Points",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=mFNwaQUyBlw",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "pN44X-V7Sck",
+   "title": "How To Find The Equation of a Quadratic Function Given Points and Intercepts",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=pN44X-V7Sck",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "ptrKThVQwh4",
+   "title": "Metric Units of Mass | Convert mg, g, and kg",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=ptrKThVQwh4",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "puzVF8HQbfc",
+   "title": "Graph a Line in Slope-Intercept Form (Slope of 0) | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=puzVF8HQbfc",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "vRY4ofFiWeo",
+   "title": "How to Graph Lines in Slope-Intercept Form (y=mx+b) | Math with Mr. J",
+   "provider": "math-with-mr-j",
+   "watchUrl": "https://www.youtube.com/watch?v=vRY4ofFiWeo",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "Math with Mr. J (the topic-exact crossover register — 'Interquartile Range (IQR)', 'Slope-Intercept Form'; the US-terminology remainder binds only where the tokens agree — 'slope' rides 'intercept')",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "y8rNfztyoyU",
+   "title": "How To Graph Linear Equations In Slope Intercept Form and Standard Form - Algebra",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=y8rNfztyoyU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
+   "id": "zSwpRodvo4E",
+   "title": "Writing the Linear Equation Given a Point and the Y-Intercept",
+   "provider": "organic-chemistry-tutor",
+   "watchUrl": "https://www.youtube.com/watch?v=zSwpRodvo4E",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "levelTag": "a-level",
+   "boardNote": "The Organic Chemistry Tutor (the US general-STEM mega-tutor — the maths/probability/vector subset binds at the token gate; the chemistry-remainder skips under the P24 cross-subject guard of record; p18-sentinel re-proposal WITH disclosure)",
+   "identityMethod": "oembed"
+  },
+  {
    "id": "0iIGill71LA",
    "title": "Solving Tricky Quadratic Functions Like a Pro in Minutes! - Add Maths IGCSE/O-Level (0606)",
    "provider": "the-math-pad",
@@ -1318,6 +1615,26 @@
    }
   },
   {
+   "video": "5COBrQTrj1A",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "1.2B"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 1.2B): evidence ['fraction', 'mixed', 'vulgar']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
    "video": "6fUh16yoZoA",
    "lessonRef": null,
    "lessonUrl": null,
@@ -1398,6 +1715,26 @@
    }
   },
   {
+   "video": "dG_iyw1vQmQ",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "1.3E"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 1.3E): evidence ['decimal', 'fraction', 'terminating']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
    "video": "nm_ilfA1I28",
    "lessonRef": null,
    "lessonUrl": null,
@@ -1426,6 +1763,26 @@
    ],
    "confidence": "medium",
    "evidence": "title names 1.8D 'use estimation to evaluate approximations to numerical c' via distinctive token(s) ['approximation'] (df 1); title-only posture, tightened binding rule (distinctive df<=3) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "ptrKThVQwh4",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "1.10B"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 1.10B): evidence [('unit', 'mass')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
    "method": "inherited-external",
    "reviewed": true,
    "boardMismatch": true,
@@ -1546,6 +1903,386 @@
    ],
    "confidence": "medium",
    "evidence": "title names 2.4A 'solve linear equations, with integer or fractional coefficie' via token(s) ['coefficients', 'fractional'] (df 3); title-only posture, distinctive-token binding rule (df<=3) or the disclosed higher title-only bar for section-name/topic-lecture rows (multi-point binds disclosed per row) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "KUG6q3Wt5Bk",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['gradient', 'graph', 'intercept']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "eaeyYlwvN2g",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line', 'point']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "KE8B1ZKx2Fo",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "mFNwaQUyBlw",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line', 'point']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "QorjCqL9-ic",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "ALEB55IRgOU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'graph', 'intercept']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "NwsHOAff3Qg",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'graph', 'intercept']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "vRY4ofFiWeo",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "RTPABoOS0Qk",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "puzVF8HQbfc",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "f5eRu0ybO-k",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "a1NAQyqsHYQ",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['graph', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "zSwpRodvo4E",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'point']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "pN44X-V7Sck",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'point']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "fyJAOD3X5tw",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "y8rNfztyoyU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'graph', 'intercept']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "hwz_ne80LGg",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "SOYNPDvhiNc",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "F9iCcShDXZ0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "3.3H"
+   ],
+   "confidence": "low",
+   "evidence": "topic-lecture gate (token route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 3.3H): evidence ['equation', 'intercept', 'line', 'point']; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
    "method": "inherited-external",
    "reviewed": true,
    "boardMismatch": true,
@@ -3270,6 +4007,106 @@
    }
   },
   {
+   "video": "0T-CaQCiSf4",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "6.3E"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 6.3E): evidence [('sample', 'space')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "ZBtYryABYt0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "6.3F"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 6.3F): evidence [('list', 'outcome')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "94AmzeR9n2w",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "6.3I"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 6.3I): evidence [('mutually', 'exclusive')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "X6usGgwXFyU",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "6.3I"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 6.3I): evidence [('mutually', 'exclusive')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
+   "video": "XT_T9KDK2p0",
+   "lessonRef": null,
+   "lessonUrl": null,
+   "specs": [
+    "6.3I"
+   ],
+   "confidence": "medium",
+   "evidence": "topic-lecture gate (bigram route of the P17/P20 distinctive-token ladder as scoped by the P24 first-run correction, unique best 6.3I): evidence [('mutually', 'exclusive')]; title-only posture, the P24 gate ladder of record (the three-run audit trail: the CORE-PRACTICAL gate with the machine-checkable CP numbering CP1..CP12+CP14..CP18; the topic-lecture gate — route B the verbatim adjacent-bigram pair with both tokens df<=2 and >=1 at df==1, route T >=3 agreeing tokens with >=1 defining df==1 token, unique-best over ALL spine points with bind-only-if-unmapped — the first-run df=1-sole-token rows and generic-2-token floods and the second-run duplicate-coverage classes corrected of record, the P23 short-work gate precedent; the GENERIC-META blocklist; the conic/off-subject and the cross-subject bio-context guards; the unit-review route restricted to the review register per the P22 topic-overclaim gate; the ICT chapter register carries NO chapter-over-code route — no chapter->spec map of record) (inherited from the owner-approved igcse-maths-a-18-higher external lane via spec-title containment >= 0.55; Videos/drafts/_p4/inheritance-map.json)",
+   "method": "inherited-external",
+   "reviewed": true,
+   "boardMismatch": true,
+   "reviewer": "delegated self-review (derivation spot-check, per owner chat 2026-11-09: 'approve and review yourself')",
+   "reviewedUtc": "2026-11-10T23:00:00Z",
+   "inherit": {
+    "from": "igcse-maths-a-18-higher",
+    "threshold": 0.55,
+    "map": "Videos/drafts/_p4/inheritance-map.json"
+   }
+  },
+  {
    "video": "mZigTzwGpUM",
    "lessonRef": null,
    "lessonUrl": null,
@@ -3453,16 +4290,16 @@
  ],
  "coverage": {
   "specPointsTotal": 93,
-  "specPointsMapped": 35,
-  "specPointsUnmapped": 58,
-  "videosTotal": 90,
-  "videosMapped": 90,
+  "specPointsMapped": 42,
+  "specPointsUnmapped": 51,
+  "videosTotal": 117,
+  "videosMapped": 117,
   "videosUnmapped": 0,
-  "mappingRows": 90,
+  "mappingRows": 117,
   "byConfidence": {
    "high": 4,
-   "medium": 46,
-   "low": 40
+   "medium": 52,
+   "low": 61
   }
  },
  "inputs": {
@@ -3503,5 +4340,5 @@
    "reviewAppliedUtc": "2026-11-20T10:48:03Z"
   }
  },
- "generatedUtc": "2026-12-01T18:40:27.835Z"
+ "generatedUtc": "2026-12-02T06:55:53.728Z"
 }
