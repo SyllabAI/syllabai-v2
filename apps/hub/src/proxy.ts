@@ -30,6 +30,14 @@
  *     treatment — 307 to /login?next=<path+query> — instead of the eight
  *     bespoke inline states the audit inventoried; /teacher additionally
  *     requires the teacher role; everything ungated passes untouched.
+ *     The 2026-12-02 past-papers amendment (operator order "Fix past
+ *     papers login anonymous", trace 16627e3441aefe36e3cd84f6aa950f02)
+ *     un-gates the past-papers corpus — the standalone /past-papers
+ *     routes left the matcher entirely (open corpus, like the rest of
+ *     the prerendered content), and the per-course
+ *     /courses/<slug>/past-papers subtree classifies open inside the
+ *     still-matched /courses/:path* arm via
+ *     lib/route-gate.ts's isPastpapersOpenPath.
  *   - /login is deliberately NOT redirected for signed-in users: the
  *     login page's "Signed in as …" panel (hub UI audit P3-7) and
  *     account switching both need /login to stay reachable.
@@ -138,6 +146,9 @@ export const config = {
   // here — an imported array is rejected at build time. The value mirrors
   // lib/route-gate.ts's PROXY_MATCHER (the gated rows + "/" and "/login"),
   // and src/lib/route-gate.test.ts fails the suite the day the two drift.
+  // The /past-papers rows are GONE since the 2026-12-02 amendment — the
+  // whole past-papers corpus is open and sits outside the matcher, and the
+  // per-course past-papers subtree is carved open inside /courses/:path*.
   matcher: [
     "/",
     "/login",
@@ -145,11 +156,11 @@ export const config = {
     "/dashboard/:path*",
     // Option 1 (trace 1a1b53d8068b9b7d): the directory ROOT /courses is
     // open — it sits OUTSIDE the matcher. The trailing-slash row gates the
-    // hub subtree only; mirrors GATED_ROUTES' "/courses/" prefix.
+    // hub subtree only; mirrors GATED_ROUTES' "/courses/" prefix. The
+    // 2026-12-02 amendment carves the past-papers subtree back open
+    // inside gateForPath.
     "/courses/",
     "/courses/:path*",
-    "/past-papers",
-    "/past-papers/:path*",
     "/practice",
     "/practice/:path*",
     "/tutor",

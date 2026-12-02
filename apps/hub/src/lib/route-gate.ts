@@ -62,22 +62,72 @@ interface GatedRoute {
  * index now require a signed-in identity, exactly like the dashboard.
  * Only the marketing/public pages stay open (the corpus landing, the
  * knowledge graph explorer, about/sources/demo/experiments — nothing
- * there persists user state).
+ * there persists user state). The past-papers rows left the gated set
+ * afterwards — option 1 for the directory root, and the 2026-12-02
+ * amendment for the whole past-papers corpus (see the header policy and
+ * isPastpapersOpenPath below).
  *
  * OPTION 1 AMENDMENT (operator ruling 2026-11-07, trace 1a1b53d8068b9b7d,
  * "option 1"): the directory ROOT /courses re-opens — it is statically
  * prerendered registry data with zero user state, so the account-only
  * premise does not reach it. The hub subtree keeps the gate via the
  * trailing-slash prefix "/courses/"; the exact root never matches it.
+ *
+ * PAST-PAPERS AMENDMENT (operator order 2026-12-02, trace
+ * 16627e3441aefe36e3cd84f6aa950f02, "Fix past papers login anonymous"):
+ * the past-papers corpus surfaces re-open entirely — the standalone
+ * /past-papers archive (index + catch-all) and the per-course
+ * /courses/<slug>/past-papers subtree (SessionBrowser index, the
+ * interactive paperKey player, the PDF viewer) all classify OPEN. The
+ * substance of these surfaces is corpus data (statically prerendered
+ * indexes, PDFs from the public corpus, parsed-question playback); the
+ * stateful parts (mock tallies, ink, progress) were built account-first
+ * with their own signed-out postures — the browser-local stores the
+ * components themselves advertise ("saved in this browser only",
+ * ink-local-store's zero-contact controller) with the account sync
+ * behind session-guarded APIs — so the routing gate was a login wall in
+ * front of browsing, not the boundary that protected account data.
+ * Mirrors option 1: the route opens, the account layers keep their own
+ * guards.
  */
+
+/**
+ * The past-papers corpus carve-out (the 2026-12-02 amendment, operator
+ * order "Fix past papers login anonymous", trace
+ * 16627e3441aefe36e3cd84f6aa950f02). True exactly for the surfaces the
+ * amendment re-opens:
+ *
+ *   - the standalone archive: /past-papers and everything under it;
+ *   - the per-course subtree: /courses/<slug>/past-papers and everything
+ *     under it (the SessionBrowser index, the interactive paperKey
+ *     player, the PDF viewer with its ?doc/?mode params — query strings
+ *     never reach this classifier, and that is correct: mock mode rides
+ *     the same corpus route, and its writes are guarded by the account
+ *     APIs, not by this gate).
+ *
+ * Segment-exact on purpose: /courses/<slug>/past-papers-archive and any
+ * other sibling stay hub-gated; /courses itself and the bare <slug> level
+ * never match (seg[3] must be exactly "past-papers").
+ */
+export function isPastpapersOpenPath(path: string): boolean {
+  if (path === "/past-papers" || path.startsWith("/past-papers/")) return true;
+  const seg = path.split("/"); // "", "courses", slug, …
+  return (
+    seg[1] === "courses" && seg[2] !== "" && seg[2] !== undefined && seg[3] === "past-papers"
+  );
+}
+
 export const GATED_ROUTES: readonly GatedRoute[] = [
   { prefix: "/dashboard", gate: "session" }, // B-2: accounts, not the demo
   // T-ACCOUNT-ONLY run-001, narrowed by option 1 (trace 1a1b53d8068b9b7d):
   // the DIRECTORY root /courses is public (static registry, no user state);
   // the trailing slash keeps /courses/<slug>/… (progress, flashcards,
-  // players) session-gated while the bare root never matches.
+  // players) session-gated while the bare root never matches. The
+  // past-papers subtree inside it re-opened by the 2026-12-02 amendment
+  // (isPastpapersOpenPath, checked first in gateForPath).
   { prefix: "/courses/", gate: "session" },
-  { prefix: "/past-papers", gate: "session" }, // T-ACCOUNT-ONLY run-001
+  // The /past-papers gated row (T-ACCOUNT-ONLY run-001) was REMOVED by the
+  // 2026-12-02 amendment — the whole past-papers corpus browses anonymously.
   { prefix: "/practice", gate: "session" }, // T-ACCOUNT-ONLY run-001 (drill/battle were already gated)
   { prefix: "/tutor", gate: "session" },
   { prefix: "/assistant", gate: "session" },
@@ -99,6 +149,10 @@ export function gateForPath(pathname: string): GateClass | null {
     pathname.length > 1 && pathname.endsWith("/")
       ? pathname.slice(0, -1)
       : pathname;
+  // The 2026-12-02 amendment: past-papers corpus surfaces classify OPEN
+  // before any gated row gets a chance (the /courses/ prefix would
+  // otherwise claim the per-course subtree).
+  if (isPastpapersOpenPath(path)) return null;
   for (const { prefix, gate } of GATED_ROUTES) {
     // The subtree arm appends "/" only when the prefix doesn't already end
     // in one — the "/courses/" row's arm is "/courses/" itself, not the
@@ -118,6 +172,9 @@ export function gateForPath(pathname: string): GateClass | null {
  * stays reachable signed-in (P3-7 panel, account switching). The ~4.4k
  * statically prerendered corpus pages stay outside — widening to them
  * would put every content page behind a cookie check for zero benefit.
+ * The past-papers corpus joined that open outside (2026-12-02
+ * amendment): its matcher rows are gone because the surface is open,
+ * not because the policy forgot it.
  */
 export const PROXY_MATCHER = [
   "/",
