@@ -2920,6 +2920,136 @@ Standing reminder (FIFTY-NINTH filing): the PAT remains exposed from chat transm
 - Receipt: .syllabai/receipts/T-TUTOR-AIM-P3/run-004.json. Task card: run_004 record appended (IN_REVIEW posture continues; the CI-green merge standing order).
 - Standing reminder (SIXTY-SECOND filing): the PAT remains exposed from chat transmission and MUST be revoked/rotated. Agent: Super Z <agent@syllabai.local>
 - Anti-truncation: appended append-only (new = old + this section; byte delta == len(section)), asserted below.
+---
+Task ID: NEON-PAUSE-001 run-005 (operator order trace 1a18bda10cd31f9d continuation: "How do we reduce network transfer usage next time?" — run-004 plan @ 5ae6ba93 verified on origin; this run adds the overdue post-resume live sweep)
+Agent: main (Z.ai, session web-590847c1)
+Task: Post-resume egress watch sweep — turn the run-004 plan into a dated deadline.
+
+Work Log:
+- MAIN AUTO-RESUMED on schedule: quota_reset_at rolled 2026-11-01 -> 2026-12-01; ep-ancient-cake idle + enabled (no 423); ops active Nov-17/18 (last_active 2026-11-18T06:24Z) — learner DB plane back UP.
+- NOVEMBER METER 4.2326 GB / 5 GB = 84.7% in 17.3 d -> 0.2451 GB/day, 17% HOTTER than the October breach rate (0.2098). The 4.0 GB (80%) alarm threshold ALREADY passed — L6 watch had no scheduler, no alarm fired.
+- PROJECTION (code arithmetic): remaining 0.767 GB -> wall re-trips ~2026-11-21 (~3.1 d); 12.7 d cycle left -> ~9.6 d suspended until Dec-1 reset if unchanged.
+- Metrics otherwise healthy: compute 23.16 CU-hrs (23%), logical 514.8 MB = 48% of 1 GiB (+83 MB since suspension). Burn stays EGRESS-shaped; heavy Nov-17/18 ops cadence consistent with drain-pass/lane activity, but pg_stat_statements attribution (run-004 day-1 task) still NOT enabled.
+- W1: transfer 0.27 MB (0.005%), 0.53 CU-hrs, logical 264 MB, idle — healthy, negligible egress.
+- Environment: v2-run003 path repurposed by foreign UUID lineage again post-recycle (left untouched); fresh shallow clone v2-run004 at tip 23ca5924, config scrubbed; napi_ volatile argv-only 5th transit (no npg_ this run, zero DB connects); scrub-verified.
+- Filed: receipts/NEON-PAUSE-001/run-005-post-resume-egress-sweep-r0.json.
+
+Stage Summary:
+- run-004 levers now have a ~72 h WINDOW: L1 ETag/immutable caching (disclosed parity delta), L3 extract-don't-ship-whole-docs, L4 drain discipline = code-side, buildable immediately; L2 bytea offload executable NOW while MAIN is alive; L5 auth cache = operator decision; L6 must get a real scheduler (GitHub Action = operator secrets-surface decision). LANE: ACTIVE — re-breach ETA Nov-21 without levers.
+
+---
+Task ID: NEON-PAUSE-001 run-006 (operator order trace 1a1ed623b6ca3b89: "create a new project/database that will act as a backup of the main database ... so development does not stop. And also what should we do about the warehouse databases")
+Agent: main (Z.ai, session web-590847c1)
+Task: Failover-mirror build of-record + warehouse disposition.
+
+Work Log:
+- Toolchain: apt sudo-gated -> portable PostgreSQL 18.7.0 binaries (theseus-rs/postgresql-binaries); MAIN server_version = 18.7 (17.x client would refuse).
+- CREATED SyllabAI-Main-Backup via console API: patient-frost-80179806, org-scoped, aws-us-east-2 (drop-in latency for carrier), pg_version 18, branch br-holy-mouse-beu20pup, endpoint ep-bitter-wave-beubac7o (+pooler host). Fresh 5 GB meter, reset 2026-12-01.
+- SEED: pg_dump -Fd -j4 -Z3 over MAIN DIRECT host -> 168 MB archive, 2m12s; pg_restore -j4 --no-owner --no-privileges into backup -> 2m9s exit 0 zero warnings.
+- PARITY 18/18 exact COUNT match (users 741, questions 33998, chunks 20962, assets 585+194, mark_points 66060...); extensions carried (pg_stat_statements 1.12, pg_trgm 1.6, vector 0.8.7); schemas public 102 + neon_auth 9 tables.
+- METERING LAG: MAIN post-dump meter +11 KB (expected ~0.5 GB) — budgeted as landed per the console-lazy lesson; runway Nov 19-20 (seed lands) or Nov 21 (not).
+- FAILOVER RUNBOOK filed: operator signal -> repoint carrier DATABASE_URL to backup pooled URI; freeze MAIN writes in the window (no fork); dev burns the backup's OWN meter (levers L1-L4 bind equally); MAIN read-only until Dec-1 reset, then re-sync before repoint back.
+- SYNC LAW: full re-dump = ~0.5 GB MAIN transfer (~10%/sync) -> only post-reset or on explicit order; mid-cycle syncs incremental by watermark.
+- WAREHOUSE ANSWER: keep W1 as heavy-read sink (L4), 0.005% used, own meter; do NOT merge backup+warehouse (couples meters); roles: MAIN=ops primary / Backup=failover mirror (app-writable only in failover windows) / W1=warehouse+analytics.
+- Credentials: NEW backup npg_ chat-transit (6th transit of the family set; volatile-only, value-level scrub clean); rotation debt GITHUB_PAT, VERCEL_PAT, napi_, npg_x3, +3 carrier LLM keys.
+- Filed: receipts/NEON-PAUSE-001/run-006-backup-mirror-r0.json.
+
+Stage Summary:
+- BACKUP LIVE AND SEEDED before the wall — dev continuity for the ~Nov 19-21 suspension is now assured (failover = Vercel env repoint on operator signal). LANE: ACTIVE — re-breach ETA unchanged, levers L1-L4 still the real fix; L6 scheduler still needs a home. Next periodic sync on operator order (incremental preferred mid-cycle).
+
+---
+Task ID: NEON-PAUSE-001 run-007 (operator order trace 1a1ee27ad348a28d: "other agents will automatically push to new DB or the old DB? Also, is the frontend and backend syllabai also connected to old or new?")
+Agent: main (Z.ai, session web-590847c1)
+Task: Topology verification of-record + new Vercel incident surfaced.
+
+Work Log:
+- ANSWER 1 (agents): no auto-discovery — sibling lanes write OLD (MAIN) with the conn strings distributed in their lane contexts; backup URI exists only in this chat; all writers must switch together during failover or data forks.
+- ANSWER 2 (planes): carrier (syllabai-v2) DATABASE_URL -> MAIN (old) of-record (behavioral correlation chain: run-001 500s exactly at MAIN suspension, recovered at Nov-1 resume; env-level read blocked: Vercel envs API 404 = PAT lacks env scope). Hub/static + frontends DB-less. Backup connected to nobody until repoint.
+- INCIDENT VERCEL-SUSPENSION-001: ALL Vercel projects 402 'Payment required' DEPLOYMENT_DISABLED live (hub, carrier, web, workbench x2, demo probed). API says plan hobby/legacy, billing active, limited false; cause not PAT-visible (usage/billing/env endpoints 404). Window: carrier last READY Nov-5 05:56Z, hub latest CANCELED Nov-5 19:17Z, last healthy probe of-record Oct-30 -> started on/after Nov-5. Operator action required: dashboard billing/spending controls. Deployments intact -> all planes return on un-suspend, no re-deploy.
+- RUNBOOK GAP: failover step-1 (env repoint via API) likely blocked by same PAT scope -> operator dashboard repoint or scoped-up PAT needed at failover time.
+- Environment: v2-run004 clone replaced by foreign UUID lineage (3rd occurrence) — left untouched; fresh clone v2-run007 at tip be73361; mirror + 168 MB dump archive verified intact outside repos/; PRs #1088/#1089 still open on origin.
+- Filed: receipts/NEON-PAUSE-001/run-007-topology-vercel-suspension-r0.json.
+
+Stage Summary:
+- Two simultaneous planes now: Neon transfer meter (run-005 ETA Nov 19-21, backup ready) and Vercel account suspension (VERCEL-SUSPENSION-001, operator billing action). LANE: ACTIVE x2.
+
+---
+Task ID: NEON-PAUSE-001 run-008 (operator correction trace 1a1eee84390ce785: "No, we migrated to another vercel account since the first one was paused.")
+Agent: main (Z.ai, session web-590847c1)
+Task: Post-correction re-verification of the Vercel topology of-record (supersedes run-007's incident disposition) + failover runbook v2.
+
+Work Log:
+- CORRECTION APPLIED: run-007/#1093's "all planes 402, operator billing action required" was read off the FIRST account only; production migrated to ANOTHER account. The 402s = the replica's suspension, NOT production.
+- PRODUCTION LIVE (black-box): www.syllab-ai.com -> 200 Next.js <title>SyllabAI Hub - IGCSE & A-Level revision</title>; api.syllab-ai.com -> live Vercel (NOT_FOUND class, NOT disabled; 15 probed paths 404; the hub CSP connect-src allowlists it). Custom domains NOT in the held team's registry (v4/domains EMPTY; per-project domains only *.vercel.app) -> served by the migration-target account, OUTSIDE PAT reach by construction.
+- REPLICA TIMELINE of-record: team syllab-ai created Sep-08; v2 pair re-created there Oct-07 (the prior migration landing); served until Nov-05 (carrier last READY 05:56Z, hub 18:39Z + 3 CANCELED builds 19:01-19:17Z; disablement on/after Nov-05 per run-007's window); team billing ACTIVE + user.limited=TRUE, all deployments 402 (6/6 URLs re-probed) -> DISABLED REPLICA.
+- DB WIRE RE-ANCHORED: MAIN-vs-BACKUP deltas over the run-006 seed snapshot (06:44-06:48Z): answers +4 (707/703), ai_mark_events +4 (45/41), smart_mark_results +4 (423/419), attempts +2 (210/208), cla_threads +2 (46/44), skill_states +2 (257/255), telemetry_events +5 (5702/5697), tutor_topic_engagements +1 (1683/1682); users 741=741, decay_job_runs 58=58 (nightly due tonight); updates-in-place today: learner_last_opened 11:55:52Z, user_documents 12:12:22Z, skill_states 12:12:35Z; newest created_at ai_mark_events 12:12:35.268Z. BACKUP flat (dormant, correct). VERDICT: the C-account carrier's DATABASE_URL behaviorally resolves to MAIN pooled -> ALL writers (sibling lanes + production carrier) still OLD (MAIN); no auto-discovery, unchanged from run-007; re-breach ETA ~Nov-21 UNCHANGED (Vercel migration != Neon relief).
+- PAT SCOPE v2: run-007's "envs route 404" corrected - GET /v9/projects/{id}/env works with the held PAT: keys enumerable (hub 7 keys incl. NEXT_PUBLIC_API_V2_BASE_URL/SYLLABAI_CORE_BASE_URL/HUB_DATA_MODE; carrier 18 keys incl. DATABASE_URL encrypted, WAREHOUSE_URL_SCI_CHEM/WAREHOUSE_URL_MATHS_4MA1 encrypted + WAREHOUSE_SERVING=on, SYLLABAI_CORS_ORIGINS plain already listing www.syllab-ai.com). VALUES encrypted-masked -> behavioral correlation stays the wiring basis; the runbook gap (repoint execution) stands.
+- ACTIONS PLANE: 20 active workflows incl. 16 direct-DB lanes (adr037-db-plane, cie-phase4-db-plane, editor-db-apply-0028 + w3r3-provision, neon-replay, t-book-ops-f0011, t-dbprobe-*, t-hub-ink-brk-db-heal, t-mg-ch1-mark-1-db-apply, t-mig-133d/138/141-*, t-sib-embed-backfill, t-sib-ingest-001-apply) -> repo Secrets = leg 2 of the failover repoint set.
+- FAILOVER RUNBOOK v2: the lever lives on the C account; Vercel env changes take effect on NEW deployments (baked env) -> repoint = update env + REDEPLOY. Repoint set THREE-LEGGED: (1) C carrier env -> BACKUP pooled URI + redeploy; (2) repo Actions Secrets; (3) lane-held direct strings. Freeze-MAIN-writes window unchanged; sync law unchanged (incremental mid-cycle, full re-dump ~0.5 GB only post-reset); backup-meter law unchanged. Trigger = operator signal, NO auto-switch. Execution: operator/holder performs (1)+(2), or grants the lane a C-account PAT (env-write + deploy scope).
+- Filed: receipts/NEON-PAUSE-001/run-008-vercel-account-migration-r0.json (run-007's receipt stands as the discovery of-record; this receipt supersedes its incident disposition).
+
+Stage Summary:
+- WIRING v2 OF-RECORD: production = www/api.syllab-ai.com on the migration-target account (live), DB plane = MAIN; the held-PAT team = suspended replica. Failover lever out of lane reach until a C-account PAT lands or the operator executes the repoint+redeploy. Fleet-wide base-URL migration required (legacy *.vercel.app 402-dead). LANE: ACTIVE - Neon re-breach ETA ~Nov-21 unchanged; levers L1-L4 still the real fix; PRs #1088/#1089/#1093 open; next periodic sync on operator order.
+
+- Standing reminder (FORTY-NINTH filing): the GitHub PAT remains exposed from chat transmission and MUST be revoked/rotated. Agent: Super Z <agent@syllabai.local>
+
+---
+Task ID: NEON-PAUSE-001 run-009 (operator question trace 1a1efc27959ada21: "Can we safely move the project to the backup database?")
+Agent: main (Z.ai, session web-590847c1)
+Task: Cutover-readiness sweep of-record + the safe-cutover sequence (verdict: SAFE NOW).
+
+Work Log:
+- METER LIVE-READ (closes the run-005 gap; napi_ per-project /consumption): MAIN billowing-cherry-15418366 = 4,736,203,120 B of 5 GB (94.7%), REMAINING 0.264 GB, compute 85,068 s = 23.63/100 CU-h; alive 17:47:56Z. Breach ETA 1.08 d (0.245 GB/day) to 3.14 d (recent 0.084) -> Nov-19~21 confirmed. The 11-12 -> 11-18 delta (+0.506 GB) ~= seed egress LANDING - the run-006 budget-as-landed call was correct, lag gap CLOSED. Org-level /consumption: 'not allowed for organization API keys' (per-project reads suffice).
+- BACKUP HEALTH: virgin meter (46,388 B / 0.09 CU-h, logical 457 MB); users 741 / answers 703 = snapshot-frozen, reachable. W1 idle (0.56 CU-h). Post-cutover projection: 13 d x 0.245 = 3.19 GB (64%) + ~23.6 CU-h (24%) by the Dec-1 reset -> FITS.
+- ACTIONS LEG VERIFIED ADMIN: secrets list HTTP 200 - 16 names; the leg-2 DB set = SIB_PROD_DATABASE_URL, SIB_W3R3_DATABASE_URL, T138_PROD_DATABASE_URL, SMOKE_DB_URI (values write-only -> sealed-box PUT at cutover); NEON_API_KEY org-scoped, unchanged; VERCEL_BAKE_TOKEN noted (rotation-debt candidate).
+- VERDICT: SAFE TO MOVE NOW, and NOW is the optimal window - (1) stranded delta ~tens of rows (seeded this morning, run-008 deltas); (2) backup meter virgin + Dec-1 reset; (3) the emergency path loses the sync window entirely (suspended project = no queries -> stragglers locked to Dec-1 + a day+ of stranded learner data). Planned cutover today = near-zero loss.
+- SEQUENCE OF-RECORD: P1 lane final incremental sync (watermark 06:48Z, upserts) + W1 record -> C1 operator flips carrier DATABASE_URL on the C account + REDEPLOY (atomic switch at READY) -> C2 W2 recorded -> C3 straggler merge [W1,W2] ON CONFLICT DO NOTHING (live wins, never clobber) -> C4 lane repoints the 4 Actions DB secrets -> C5 operator broadcasts leg-3 to sibling lanes -> C6 freeze verification (MAIN zero-new-rows check; nonzero = split-brain alarm) -> POST: napi_ monitoring; Dec-1 reset: merge MAIN strays FIRST, then full re-sync backup->MAIN, flip back on operator call.
+- RISKS: stragglers HANDLED (merge law); split-brain DETECTED (C6); rollback trivial pre-reset; mid-cutover MAIN suspension = the argument for NOW; backup compute wall 24% projected - watched.
+- Filed: receipts/NEON-PAUSE-001/run-009-cutover-readiness-r0.json.
+
+Stage Summary:
+- CUTOVER-READY: verdict SAFE-NOW of-record with the full sequence + straggler-merge law. Remaining 0.264 GB -> breach ETA Nov-19~21; every hour of delay widens the emergency path's blast radius. Awaiting: operator go + the C-account flip (dashboard, or C-account PAT handed to the lane). LANE: ACTIVE.
+
+---
+Task ID: NEON-PAUSE-001 run-010 (operator order trace 1a1efcab3bcf57bd: "Here is vercel PAT [...] / Bake sure everything from the main database has been moved to backup one")
+Agent: main (Z.ai, session web-590847c1)
+Task: FAILOVER EXECUTION - full data convergence MAIN->BACKUP, production DATABASE_URL repoint + redeploy, repo secrets/vars leg-2, verification (executes run-009/#1106's SAFE-NOW sequence).
+
+Work Log:
+- SIGNAL DISPOSITION: the operator order = the run-009 (PR #1106, verdict SAFE-NOW) execution signal, path (b). PAT identity-verified: user syllabainoreply-4440 / team_oRKtmWlfLMR0hNaqViyWj7NZ, created 2026-11-05T06:41Z, limited=false - the migration-target account. Value never persisted to disk.
+- TOPOLOGY LOCKED: hub (www.syllab-ai.com) has NO DATABASE_URL (DECAY_CRON_ENABLED + CRON_SECRET ride the hub -> api /cron -> writes follow the api's env). api project (prj_vf1MQaCuuGHd83HaTA3uqDxETpb5) holds the ONLY DATABASE_URL; apps/api reads requireDatabaseUrl(process.env) in every route - single-key flip structurally complete; 3 warehouse vars = separate DB plane, untouched. Deploy channel = t-vercel-api-bake (CLI from gated stage; no git link). api-stage has zero envs.
+- SYNC EXECUTED (run009_sync.py): 102 tables, schema identical. Full-compare (<=20k rows): attempts +2, cla_threads +2, answers +4, ai_mark_events +4, smart_mark_results +4, telemetry_events +5, tutor_topic_engagements +1, skill_states +2ins/+2upd, learner_last_opened +1upd, user_documents +7upd. Watermark delta (>20k rows, ts > 2026-11-06T06:40Z): mark_points +4469, question_parts +4415, question_spec_points +2919, mark_point_alternatives +2877, mark_schemes +1358, question_versions +1358, questions +1358, question_options +60 (sibling-lane content applies post-snapshot). FK-order failures converged on pass 2. Sequences: content_review_audit_id_seq setval 6713(t), teacher_validation_events_id_seq 1(f). CONVERGENCE PROOF: second full pass = zero diffs, zero count mismatches, EQUAL:true (both sides telemetry 5702 @ max 12:12:34.899Z, answers 707).
+- FLIP EXECUTED: PATCH env mSWz9WQTBJ5ZJ5wR -> BACKUP pooled URI 18:52:07Z (POST upsert rejects ENV_ALREADY_EXISTS - PATCH is the working mutation); bake dispatched on main 07a441f49db0 18:52:13Z; dpl_7RbtSQc5pf3fJtwGKd4PiDUexKdq READY 18:53:01Z with the new env baked; CLI auto-aliased api.syllab-ai.com + syllabai-v2-six + project default; boot GREEN ({"status":"UP"}); live smoke 18:54Z: api health 200, auth routes 401-shaped, hub 200; re-check 19:05:46Z stable.
+- WINDOW INTEGRITY: gap sweep (run009_gap.py, INSERT-ONLY law - full-compare is FORBIDDEN post-flip) watermark 18:25Z = ZERO rows on MAIN after it; MAIN telemetry pinned 5702 across 18:56-18:59Z and 19:05:46Z polls; no fork, no loss; run-009's C2/C3 vacuously satisfied.
+- LEG-2 EXECUTED: (a) repo Actions Secrets sealed-box repointed to BACKUP (204 x3 @ 19:00:38-40Z): SIB_PROD_DATABASE_URL, T138_PROD_DATABASE_URL, SMOKE_DB_URI. (b) DIVERGENCE of-record vs run-009's four-name list: SIB_W3R3_DATABASE_URL UNTOUCHED - editor-w3r3-provision.yml archaeology shows it is the SUCCESSOR-ROLE DSN (operator gate), not a MAIN connection; repointing now would reference a role absent on BACKUP until the w3r3 lane runs mode=cow+prod against SIB_PROD (now BACKUP). (c) VARS REPOINTED via the run-009-disclosed napi_: NEON_PROJECT_ID -> patient-frost-80179806, NEON_PARENT_BRANCH_ID -> br-holy-mouse-beu20pup (backup default+primary, Neon-API resolved); PUT /actions/variables 404s with this classic PAT - DELETE 204 + POST 201 recreate at 19:05:43-44Z is the working mutation; the Cow-branch rehearsal plane now branches off BACKUP - required before MAIN's imminent pause.
+- METER OF-RECORD (napi_ consumption, cycle-to-date 19:06Z): MAIN data_transfer 5,288,328,968 B = 105.8% of the 5e9-decimal limit (run-009 read 94.7% at 17:47Z; the sync's MAIN-side reads consumed the remainder) - MAIN OVER-LIMIT, pause imminent: post-flip BENIGN for production; the pause surfaces anything still holding MAIN strings (the natural leg-3 probe). BACKUP baseline: 691 MB (13.8%), compute 861 s, logical 463 MB - production burn starts here; at 0.245 GB/day the Dec-1 reset fits.
+- FINDING of-record: bake promote step red on 409 "already the current production deployment" - CLI 66.2.0 no-op drift; BOTH today's bakes (12:03Z scheduled, 18:52Z dispatched) actually deployed + aliased (12:04Z MAIN-env deployment dpl_3DTndQmRZP served until this flip). One-line fix candidate: treat 409-already-current as success.
+- ROLLBACK PATH INTACT: (1) PATCH env back to MAIN URI; (2) rebake or promote retained MAIN-env deployment dpl_3DTndQmRZP. Reverse gap-sweep required before any post-write rollback; MAIN must still be awake (over-limit - urgency window closes when Neon pauses it).
+- Filed: receipts/NEON-PAUSE-001/run-010-failover-executed-r0.json.
+
+Stage Summary:
+- WIRING v3 OF-RECORD: production = www/api.syllab-ai.com (C account) -> api DATABASE_URL -> BACKUP (patient-frost) as of 2026-11-18T18:53Z; repo direct-DB secrets -> BACKUP; Cow-branch rehearsal plane -> BACKUP; w3r3 successor role to be provisioned on BACKUP by its own lane; lane-held strings = leg-3 hygiene (fleet broadcast pending). MAIN = frozen fallback, over-limit, pause imminent (harmless). BACKUP = THE production meter: L1-L4 levers (PR #1088) are the runway fix. LANE: FAILOVER DELIVERED - next checkpoint = tonight's decay cron landing on BACKUP (scheduled re-check); PRs #1088/#1089/#1093/#1096/#1106 + this run's PR open for the desk.
+
+- Standing reminder (FIFTY-EIGHTH filing): the GitHub PAT, the old Vercel PAT, the NEW C-account Vercel PAT, the napi_ token and all npg_ connection strings remain exposed from chat transmission and MUST be revoked/rotated once the integration desk closes this incident. Agent: Super Z <agent@syllabai.local>
+
+---
+Task ID: NEON-PAUSE-001 run-011 (operator order "rename MAIN", web chat trace 1a1f25ba6b4ca455, executing the tombstone step of the delete-safety adjudication trace 1a1f2552020d2989)
+Agent: main (Z.ai, session web-590847c1)
+Task: Tombstone-rename the retired MAIN Neon project + record the delete-safety adjudication, the run-010 cron-inspection facts, and the decommission plan of record.
+
+Work Log:
+- RENAME EXECUTED: PATCH /v2/projects/billowing-cherry-15418366 {"project":{"name":"SyllabAI-MAIN-TOMBSTONE-DO-NOT-USE"}} -> HTTP 200, updated_at 2026-11-19T05:52:10Z, re-verified via GET /v2/projects (patient-frost-80179806 SyllabAI-Main-Backup = PRODUCTION / flat-leaf-09845356 SyllabAI-Warehouse-1 = W1 / billowing-cherry-15418366 SyllabAI-MAIN-TOMBSTONE-DO-NOT-USE = TOMBSTONE). Rename-only: connection host ep-ancient-cake-a52e4kfd-pooler.us-east-2.aws.neon.tech UNCHANGED - zero connection-string impact; purpose = prevent accidental repoint/confusion ahead of decommission.
+- MAIN STATE OF RECORD: compute suspended by the transfer-quota kill switch - psql refused "ERROR: Your account or project has exceeded the quota"; consumption of record: transfer 5,839,692,134 B = 5.84/5 GB (5.60 at incident start; +233 MB = production reads up to the 18:53Z failover + lane verification), compute 86,419 s, logical 514,850,816 B, branch production br-muddy-bar-a5huwldd (2026-09-08T17:15:36Z). Endpoint last_active not exposed by this API shape -> suspension moment bounded [2026-11-18T18:53Z, 2026-11-19T04:02Z].
+- DELETE-SAFETY ADJUDICATION of-record (operator: "Can we safely delete the old database now?", trace 1a1f2552020d2989): NOT YET - (1) suspended compute = pg_dump impossible today; deleting = destroying the second copy with no last export; (2) the [18:53Z, suspension] window unverified for straggler writers - equality of-record proven at failover (telemetry 5702 / decay 58 both sides, run-010 PR #1107) but not since; (3) a paused project burns ZERO compute/transfer - deletion saves nothing today. TOMBSTONE PATH ADOPTED (operator approved via "rename MAIN"): quota reset expected 2026-12-01..08 (org org-withered-mud-59985156 free plan, anchor day = 8th) -> MAIN auto-resumes -> pg_dump (~515 MB, fits fresh 5 GB) archived OUTSIDE Neon -> per-table count+checksum differential audit vs BACKUP -> DELETE only on zero-diff.
+- RUN-010 CRON INSPECTION of-record (2026-11-19T04:02-04:05Z, trace 1a1efcab3bcf57bd-cron-agent-loop-202611191200; read-only PASS, brief-only per its criteria - facts preserved here for the audit trail): BACKUP decay_job_runs 59 (+1; the 2026-11-19T00:57:06.155Z vercel-cron row, window_start 00:00Z, decayed=178, reviews_scheduled=0; prior row 2026-11-18T00:57:06.136Z pre-failover) -> nightly decay cron LANDED on BACKUP; telemetry_events 5702 flat (last occurred_at 2026-11-18T12:12:34.899Z = the pre-failover final MAIN write); /actuator/health 200 UP (2.0s); MAIN refused (benign pause) -> split-brain impossible. WRITE PATH PROVEN.
+- BACKUP EGRESS WARNING: patient-frost-80179806 transfer 1,043,059,102 B = 1.043/5 GB (20.9%), compute 1,555 s, logical 485 MB; burn 1.17-2.72 GB/day (creation-anchored vs failover-anchored bounds) -> 5 GB cap ETA ~2026-11-20 evening..2026-11-22 UTC - the cap suspends PRODUCTION exactly like MAIN; L2 bytea offload + L6 egress watch now the most urgent levers. Org-level consumption_history route = 404 on the free-plan org; metering only via GET /v2/projects/{id}/consumption (period aggregates).
+- Filed: receipts/NEON-PAUSE-001/run-011-main-tombstone-rename-r0.json (receipts dir on main carries run-001..004; run-005..010 receipts ride open PRs #1088/#1089/#1096/#1106/#1107).
+
+Stage Summary:
+- PRODUCTION: BACKUP (patient-frost-80179806) live since 2026-11-18T18:53Z, write path PROVEN (decay cron landed); MAIN = SyllabAI-MAIN-TOMBSTONE-DO-NOT-USE, compute-suspended, pending the Dec-reset dump -> audit -> delete sequence. LANE: ACTIVE - the BACKUP egress ceiling ~Nov-20..22 is the binding deadline; L2 bytea offload executable on operator signal; L6 dashboard still needs a scheduler home.
+
+- Standing reminder (FIFTY-SECOND filing): the GitHub PAT + the Neon API key (napi_) + the Vercel token(s) + the owner DSNs remain exposed from chat transmission and MUST be revoked/rotated. Agent: Super Z <agent@syllabai.local>
+
 
 ## NEON-PAUSE-001 run (w3r3-reprovision) — the F5-S7 law re-staged on the patient-frost wire (2026-11-19; the operator's DSN handoff)
 
