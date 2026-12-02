@@ -67,8 +67,12 @@ async function mountInkLayer() {
   const container = doc.createElement("div");
   doc.body.appendChild(container);
   // T-ACCOUNT-ONLY run-001: the persistence plane is the SERVER controller
-  // only — a mounted InkLayer rides a signed-in session (the /past-papers
-  // gate). The harness seeds the session the same way the gate delivers it.
+  // only — a mounted InkLayer rides a signed-in session (the account sync
+  // is guarded at the API layer; the /past-papers ROUTING gate itself was
+  // lifted by the 2026-12-02 past-papers amendment, trace
+  // 16627e3441aefe36e3cd84f6aa950f02 — signed-out visitors keep the
+  // zero-contact local store). The harness seeds the session the same way
+  // the signed-in surfaces deliver it.
   (globalThis as { window?: { localStorage?: Storage } }).window?.localStorage?.setItem?.(
     "syllabai.token",
     "test-token",
