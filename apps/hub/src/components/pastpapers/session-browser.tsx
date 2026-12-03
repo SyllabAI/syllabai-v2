@@ -57,7 +57,10 @@ export type SessionBrowserRow = {
   ref: string;
   /** human title, e.g. "Paper 1: Multiple Choice (Core)" */
   title: string;
-  /** the composed meta line: specTitle · official duration · QP/MS sizes */
+  /** composed meta line (specTitle · official duration · QP/MS sizes) —
+   * FILTER haystack only since t-pastpapers-ux-2 run-002 (operator order
+   * 2026-12-03): the row no longer renders it — a row shows identity +
+   * CTAs, not file sizes. Filter matching (line ~119) is unchanged. */
   meta: string;
   specBadge: string | null;
   variantChip: string | null;
@@ -198,11 +201,14 @@ export function SessionBrowser({
       </div>
 
       {/* sticky session jump-chip bar — one chip per session; hidden while
-          filtering (the filter result replaces navigation) */}
+          filtering (the filter result replaces navigation). scrollbar-none
+          is the house pattern (dashboard/teacher shells): the strip swipes
+          and wheel-scrolls, it doesn't grow a bar — the edge-cut chip is
+          the affordance (t-pastpapers-ux-2 run-002). */}
       {!filtering && (
         <nav
           aria-label="Jump to a session"
-          className={`sticky z-20 flex gap-1 overflow-x-auto overscroll-contain rounded-lg border bg-background/95 p-1 shadow-sm backdrop-blur [touch-action:pan-x] ${CHIPBAR_TOP}`}
+          className={`sticky z-20 flex gap-1 overflow-x-auto overscroll-contain scrollbar-none rounded-lg border bg-background/95 p-1 shadow-sm backdrop-blur [touch-action:pan-x] ${CHIPBAR_TOP}`}
         >
           {groups.map((g) => (
             <Button
@@ -347,7 +353,8 @@ function PaperRow({
               </Badge>
             )}
           </p>
-          <p className="mt-0.5 text-2xs text-muted-foreground">{r.meta}</p>
+          {/* r.meta (spec title · duration · QP/MS sizes) stays in the
+              payload as filter haystack only — not rendered (run-002). */}
         </div>
         {/* t-ui-polish run-002 — the MG paper-row signature:
             the resource chips line up into COLUMNS (QP/MS at a
