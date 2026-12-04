@@ -14,7 +14,11 @@
  *     filtering — the filter result replaces navigation). It sticks under
  *     the global header (56px) + the mobile Menu bar (48px, lg:hidden);
  *   - collapsible session groups: the two newest sessions start open,
- *     Expand/Collapse all sit on the filter row.
+ *     Expand/Collapse all sit on the filter row (t-pastpapers-ux-2 fold
+ *     pass: below sm the pair is two icon-only buttons — one icon, one
+ *     action, run-014 law — so filter + pair share ONE row on a 375px
+ *     screen instead of wrapping the second button onto its own line;
+ *     sm+ keeps the labeled pair).
  *
  * Deliberately NO pagination: the archive stays one page so browser
  * find-in-page keeps working whole-corpus — collapsed groups are
@@ -175,23 +179,31 @@ export function SessionBrowser({
         </div>
         {!filtering && (
           <>
+            {/* t-pastpapers-ux-2 fold pass: below sm the pair collapses to
+                two icon-only buttons (aria-label + title carry the names)
+                so the whole filter row fits one 375px line; sm+ keeps the
+                labeled buttons verbatim. */}
             <Button
               variant="ghost"
               size="sm"
-              className="h-9 gap-1 px-2 text-xs"
+              className="h-9 w-9 p-0 text-xs sm:h-9 sm:w-auto sm:gap-1 sm:px-2"
+              aria-label="Expand all sessions"
+              title="Expand all sessions"
               onClick={() => setOpen(new Set(groups.map((g) => g.sessionId)))}
             >
               <ChevronsUpDown className="size-3.5" aria-hidden />
-              Expand all
+              <span className="hidden sm:inline">Expand all</span>
             </Button>
             <Button
               variant="ghost"
               size="sm"
-              className="h-9 gap-1 px-2 text-xs"
+              className="h-9 w-9 p-0 text-xs sm:h-9 sm:w-auto sm:gap-1 sm:px-2"
+              aria-label="Collapse all sessions"
+              title="Collapse all sessions"
               onClick={() => setOpen(new Set())}
             >
               <ChevronsDownUp className="size-3.5" aria-hidden />
-              Collapse all
+              <span className="hidden sm:inline">Collapse all</span>
             </Button>
           </>
         )}
