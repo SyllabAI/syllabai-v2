@@ -1,0 +1,141 @@
+{
+ "receipt": "run-050-gates",
+ "family": "RN-DEBRIS-11",
+ "run": "run-050",
+ "kind": "build-time gates (pre-commit, vs the base tip + staged worktree)",
+ "generatedUtc": "2026-12-04",
+ "baseTip": "c799b6acf5b7f23e6397941e081c8a0585f40e0f",
+ "gates": [
+  {
+   "name": "B1-prefix-worklog.md",
+   "ok": true,
+   "detail": "append-only"
+  },
+  {
+   "name": "B1-ride-sha-worklog.md",
+   "ok": true,
+   "detail": "the run-049 merge record entry present with the merge sha (the house worklog sha form)"
+  },
+  {
+   "name": "B1-entry-once-worklog.md",
+   "ok": true,
+   "detail": "each entry exactly once"
+  },
+  {
+   "name": "B1-marks-worklog.md-<<<",
+   "ok": true,
+   "detail": "<<<<<<< count unchanged vs base"
+  },
+  {
+   "name": "B1-marks-worklog.md->>>",
+   "ok": true,
+   "detail": ">>>>>>> count unchanged vs base"
+  },
+  {
+   "name": "B1-marks-worklog.md-===",
+   "ok": true,
+   "detail": "======= count unchanged vs base"
+  },
+  {
+   "name": "B1-prefix-.syllabai/worklog.md",
+   "ok": true,
+   "detail": "append-only"
+  },
+  {
+   "name": "B1-ride-sha-.syllabai/worklog.md",
+   "ok": true,
+   "detail": "the run-049 merge record entry present with the merge sha (the house worklog sha form)"
+  },
+  {
+   "name": "B1-entry-once-.syllabai/worklog.md",
+   "ok": true,
+   "detail": "each entry exactly once"
+  },
+  {
+   "name": "B1-marks-.syllabai/worklog.md-<<<",
+   "ok": true,
+   "detail": "<<<<<<< count unchanged vs base"
+  },
+  {
+   "name": "B1-marks-.syllabai/worklog.md->>>",
+   "ok": true,
+   "detail": ">>>>>>> count unchanged vs base"
+  },
+  {
+   "name": "B1-marks-.syllabai/worklog.md-===",
+   "ok": true,
+   "detail": "======= count unchanged vs base"
+  },
+  {
+   "name": "G2-diff-shape",
+   "ok": true,
+   "detail": "-1/+11 (the comma replace + the merged block additions); lines 85->95"
+  },
+  {
+   "name": "G2-json-valid",
+   "ok": true,
+   "detail": "the surgered receipt still parses"
+  },
+  {
+   "name": "G3-ride-receipt",
+   "ok": true,
+   "detail": "ride receipt + census + 46th reminder"
+  },
+  {
+   "name": "G3-postReview",
+   "ok": true,
+   "detail": "postReview receipt"
+  },
+  {
+   "name": "G4-scope-7",
+   "ok": true,
+   "detail": "the staged set == the 7 declared paths (asserted at commit time by the union battery)"
+  },
+  {
+   "name": "G5-byte-identity-cie-igcse-computer-science-23.json",
+   "ok": true,
+   "detail": "apps/hub/content-maps/cie-igcse-computer-science-23.json byte-identical vs base (zero content bytes by construction; re-asserted vs base at commit time)"
+  },
+  {
+   "name": "G5-byte-identity-flashcards.json",
+   "ok": true,
+   "detail": "apps/hub/content/cie-igcse-computer-science-23/flashcards.json byte-identical vs base (zero content bytes by construction; re-asserted vs base at commit time)"
+  },
+  {
+   "name": "P0-census-of-record",
+   "ok": true,
+   "detail": "{\"multiIdCards\": 257, \"nullCodeCards\": 60, \"codedMapItems\": 876, \"unmappedTrueItems\": 469}"
+  },
+  {
+   "name": "P0-sid-populations-16-17-6",
+   "ok": true,
+   "detail": "{\"spcpt_3hpC7gNs8YZ6t7kd\": 16, \"spcpt_rGVN6hJn6Mb9z2nR\": 17, \"spcpt_7JRKzsBqqdfPqf5t\": 6}"
+  },
+  {
+   "name": "P0-a1-14-coded-declarations-retained",
+   "ok": true,
+   "detail": "14 A1 items; declarations retained; zero unmapped keys; zero map-law violations"
+  },
+  {
+   "name": "P0-g8-dump-law",
+   "ok": true,
+   "detail": "json.dumps(indent=1, ensure_ascii=False)+\\n reproduces the committed map bytes"
+  },
+  {
+   "name": "P0-blob-identity-9-files-x47-bases",
+   "ok": true,
+   "detail": "the 9 non-curriculum content-plane files byte-identical vs 74768c11 / d46e3ff4 / a558f9ad / 9b389dd7 / 2e119201 / ad716b0d / 23ca5924 / 1544165e / 4caa6570 / 94c037f8 / 4a8e7c9e / fe32ffb9 / 466f23e3 / cb0f9c3f / 118cbd35 / 11626b11 / 74b19a41 / fd6e63c0 / 1830efba / 2db10938 / 361a754c / 595e803b / dfa5a93f / fead3c21 / 791bbd81 / ae0b7348 / 028052c8 / 1389bf21 / 8d190067 / ec6ad616 / aa85a750 / 1d6f2662 / 4bcd88cf / 182cf034 / 21d1c5f4 / 919e2707 / ca897526 / 8ef5ae81 / 5be8eba5 / 0afe7adc / fb872beb / af02c940 / c9cc5bac / cde611e4 / f4c740e5 / 91937f37 / the base tip"
+  },
+  {
+   "name": "P0-curriculum-pinned-to-landing",
+   "ok": true,
+   "detail": "the tip bytes == the 0ec5a6f9 landing of record (86590 B; no further drift)"
+  },
+  {
+   "name": "P0-curriculum-drift-class",
+   "ok": true,
+   "detail": "curriculum.json differs from the 5 pre-drift historical bases (the expected other-lane drift class)"
+  }
+ ],
+ "allOk": true
+}
