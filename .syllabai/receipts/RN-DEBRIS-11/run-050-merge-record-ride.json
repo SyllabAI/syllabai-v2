@@ -1,0 +1,86 @@
+{
+ "receipt": "run-050-merge-record-ride",
+ "family": "RN-DEBRIS-11",
+ "run": "run-050",
+ "kind": "the run-049 merge record ride receipts — the standing ride-along law's obligatory next unit (the run-049 merge record rides THIS run's receipts: entry A in both worklogs, the run-049-merge-record-ride.json merged block); zero content bytes",
+ "operatorOrder": "run-050 filing (zai-web session web-df0238cc-641e-4e8e-ae60-bc44c2aeec2e, trace 1a240a41014b4c31, 2026-12-04)",
+ "generatedUtc": "2026-12-04",
+ "baseTip": "c799b6acf5b7f23e6397941e081c8a0585f40e0f",
+ "mergedRecordRode": {
+  "pr": 1203,
+  "sha": "91937f37ba2ae3f1a6026da9b8ce2852e41994d3",
+  "mergedAt": "2026-12-04T09:10:29Z",
+  "mergeMethod": "merge (2-parent, no squash)",
+  "shaPinnedTo": "f4c740e57811fa77873a2d7d1ea6e856bc24911d",
+  "parents": [
+   "cde611e4ab509979cda19909871290f8a6825766",
+   "f4c740e57811fa77873a2d7d1ea6e856bc24911d"
+  ],
+  "verified": "API pulls/1203 merged=true + merge_commit_sha == sha; parents API-verified (2, first == the merge-time base cde611e4 — the base did NOT move between filing and merge (the filing base cde611e4 == the live main tip at the pre-PUT probe, ls-remote; zero merge rounds required — the first-try PUT); the merge-sha CI settled completed post-merge (verify/hub/law-readback success, coordination skipped — the standard main-merge shape); the in-session self-merge receipt of record survives (rn49_selfmerge.json — the PUT receipt of record, 0 fails through the PUT, the desk 'Self merge' order trace 1a2404e00e9563b1 — verdict RUN049_MERGE_OK, the postmerge three-source re-verification ALL OK), landed by the self-merge of record and byte-verified against the law before the run-050 filing); the sha verified an ancestor of the live main tip post-merge (ls-remote + API + git fetch — tip c799b6ac at the run-050 pre-filing verification of record; the advance class, informational: main advanced 2 commits / 1 changed path post-merge — topped by Merge pull request #1202 from SyllabAI/t-pastpapers-ux-2/strip-run-002 (the other-lane T-PASTPAPERS-UX-2 run-002, apps/hub/src/components/pastpapers/session-browser.tsx), zero overlap with the declared 7, zero overlap with the 10 content-plane files), re-verified in the run-050 pre-filing verification of record"
+ },
+ "landedStateVerification": {
+  "method": "re-derived read-only from the committed tree at the base tip via git show, with the OF-RECORD census logic (the rn27_apply.py shapes: multi-id over the flashcards file specPointIds; null-code over specPointCode; coded/unmapped over the map items dict; pops over the declaredUnresolved sid lists); G8 dump law json.dumps(indent=1, ensure_ascii=False) newline-terminated",
+  "census": {
+   "multiIdCards": 257,
+   "nullCodeCards": 60,
+   "codedMapItems": 876,
+   "unmappedTrueItems": 469
+  },
+  "matchesRun027CensusOfRecord": true,
+  "sidPopulations": {
+   "spcpt_3hpC7gNs8YZ6t7kd": 16,
+   "spcpt_rGVN6hJn6Mb9z2nR": 17,
+   "spcpt_7JRKzsBqqdfPqf5t": 6
+  },
+  "a1": {
+   "items": 14,
+   "declarationsRetained": true,
+   "unmappedKeys": 0,
+   "viaSids": [
+    "spcpt_3hpC7gNs8YZ6t7kd",
+    "spcpt_rGVN6hJn6Mb9z2nR"
+   ]
+  },
+  "aggregatesOfRecord": {
+   "contentCoverage": {
+    "flashcards": {
+     "coded": 499,
+     "total": 905,
+     "unmapped": 406,
+     "viaSubtopicScope": 0
+    },
+    "notes": {
+     "coded": 77,
+     "total": 97,
+     "unmapped": 20,
+     "viaSubtopicScope": 4
+    },
+    "questionParts": {
+     "coded": 272,
+     "total": 343,
+     "unmapped": 71,
+     "viaSubtopicScope": 0
+    }
+   },
+   "spcptUnmappedCount": 66
+  },
+  "driftVerification": {
+   "questionParts": "items-of-truth coded 285 vs the aggregate 272 == exactly the 13 A1 q-parts (the run-027 apply) — carried over of record",
+   "notes": "items-of-truth coded 78 vs the aggregate 77 == exactly the A1 note rn_KGhttHj9fT889Bm2 (the run-027 apply) — carried over of record",
+   "flashcards": "per the of-record disclosure: stale by the 14 run-024 card codings (the aggregate's coded definition is the compile.ts algorithm of record; not recomputed here)",
+   "spcptUnmapped": "the 2 run-025-resolved sids spcpt_3hpC7gNs8YZ6t7kd + spcpt_rGVN6hJn6Mb9z2nR still listed (verified at the base tip)",
+   "curriculumPlane": "the tenth content-plane file (curriculum.json) moved on main of record post-run-032 via the other-lane append-only landing 0ec5a6f9 (T-SME-SEL-W9-14 run-001, +76 SME_REFERENCE nodes across courses; the CS-23 course plane 62945 -> 86590 B) — zero bytes from this lane, disclosed; NO further drift since: the tip bytes still == the landing of record and byte-identical vs the run-033 base ad716b0d AND vs the run-034 filing base 23ca5924 AND vs the run-035 filing base 1544165e AND vs the run-035 merge-time base 4caa6570 AND vs the run-036 filing base 94c037f8 AND vs the run-036 merge-time base 4a8e7c9e AND vs the run-037 filing base fe32ffb9 AND vs the run-037 merge-time base 466f23e3 AND vs the run-038 filing base cb0f9c3f AND vs the run-038 merge-time base 118cbd35 AND vs the run-039 filing base 11626b11 AND vs the run-039 merge-time base 74b19a41 AND vs the run-040 filing base fd6e63c0 AND vs the run-040 merge-time base 1830efba AND vs the run-041 filing base 2db10938 AND vs the run-041 merge-time base 361a754c AND vs the run-042 filing base 595e803b AND vs the run-042 merge-time base 595e803b AND vs the run-043 filing base dfa5a93f AND vs the run-043 merge-time base fead3c21 AND vs the run-044 filing base 791bbd81 AND vs the run-044 merge-time base 791bbd81 AND vs the run-045 filing base 1389bf21 AND vs the run-045 merge-time base 1389bf21 AND vs the run-046 filing base aa85a750 AND vs the run-046 merge-time base aa85a750 AND vs the run-047 filing base 182cf034 AND vs the run-047 merge-time base 21d1c5f4 AND vs the run-048 filing base 5be8eba5 AND vs the run-048 merge-time base 0afe7adc AND vs the run-049 filing base cde611e4 AND vs the run-049 merge-time base cde611e4 (re-asserted at build time); the map/flashcards/census/A1/G8 gates re-derived UNAFFECTED at the base tip",
+   "disposition": "the run-024/025/027/028/029/030/031/032/033/034/035/036/037/038/039/040/041/042/043/044/045/046/047/048/049 zero-collateral precedent stands (build-time aggregates untouched, CI-green of record, disclosed); remediation desk-re-ruleable in a later run — NOT remediated in this receipts run (zero content bytes)",
+   "carriedOverBy": "blob-identity: 9 of the 10 content-plane files (the map + the flashcards + the course questions/notes planes, curriculum.json EXCLUDED) byte-identical vs 74768c11 and vs the run-029 base d46e3ff4 and vs the run-030 base a558f9ad and vs the run-031 base 9b389dd7 and vs the run-032 base 2e119201 and vs the run-033 base ad716b0d and vs the run-034 filing base 23ca5924 and vs the run-035 filing base 1544165e and vs the run-035 merge-time base 4caa6570 and vs the run-036 filing base 94c037f8 and vs the run-036 merge-time base 4a8e7c9e and vs the run-037 filing base fe32ffb9 and vs the run-037 merge-time base 466f23e3 and vs the run-038 filing base cb0f9c3f and vs the run-038 merge-time base 118cbd35 and vs the run-039 filing base 11626b11 and vs the run-039 merge-time base 74b19a41 and vs the run-040 filing base fd6e63c0 and vs the run-040 merge-time base 1830efba and vs the run-041 filing base 2db10938 and vs the run-041 merge-time base 361a754c and vs the run-042 filing base 595e803b and vs the run-042 merge-time base 595e803b and vs the run-043 filing base dfa5a93f and vs the run-043 merge-time base fead3c21 and vs the run-044 filing base 791bbd81 and vs the run-044 merge-time base 791bbd81 and vs the run-045 filing base 1389bf21 and vs the run-045 merge-time base 1389bf21 and vs the run-046 filing base aa85a750 and vs the run-046 merge-time base aa85a750 and vs the run-047 filing base 182cf034 and vs the run-047 merge-time base 21d1c5f4 and vs the run-048 filing base 5be8eba5 and vs the run-048 merge-time base 0afe7adc and vs the run-049 filing base cde611e4 and vs the run-049 merge-time base cde611e4 (asserted at build time); curriculum.json moved on main of record post-run-032 (the other-lane landing — the curriculumPlane disclosure above)"
+  }
+ },
+ "boundaries": "zero content bytes — no map/spine/registry/curriculum plane touched; the content map byte-identical vs the base tip (gate G5) + the flashcards byte-identical vs the base tip (gate G5b); scope == exactly the 7 declared paths",
+ "artifacts": [
+  ".syllabai/lane-artifacts/RN-DEBRIS-11/run-050/scripts/rn50_gates.py",
+  ".syllabai/lane-artifacts/RN-DEBRIS-11/run-050/gates_r0.json",
+  ".syllabai/receipts/RN-DEBRIS-11/run-050-merge-record-ride.json",
+  ".syllabai/receipts/RN-DEBRIS-11/run-050-postReview.json"
+ ],
+ "standingReminder": "the PAT remains exposed from chat transmission and MUST be revoked/rotated (the forty-sixth filing of the standing reminder)",
+ "mergePlan": "author does not self-merge — PR for the R0 desk (the filing-time mergePlan law; the desk orders self-merge separately per the run-021/022/023/024/025/026/027/028/029/030/031/032/033/034/035/036/037/038/039/040/041/042/043/044/045/046/047/048/049 precedents); no force-push; fetch-first race-guard at push"
+}

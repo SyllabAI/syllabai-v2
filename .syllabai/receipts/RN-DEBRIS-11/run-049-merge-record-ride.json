@@ -82,5 +82,15 @@
   ".syllabai/receipts/RN-DEBRIS-11/run-049-postReview.json"
  ],
  "standingReminder": "the PAT remains exposed from chat transmission and MUST be revoked/rotated (the forty-fifth filing of the standing reminder)",
- "mergePlan": "author does not self-merge — PR for the R0 desk (the filing-time mergePlan law; the desk orders self-merge separately per the run-021/022/023/024/025/026/027/028/029/030/031/032/033/034/035/036/037/038/039/040/041/042/043/044/045/046/047/048 precedents); no force-push; fetch-first race-guard at push"
+ "mergePlan": "author does not self-merge — PR for the R0 desk (the filing-time mergePlan law; the desk orders self-merge separately per the run-021/022/023/024/025/026/027/028/029/030/031/032/033/034/035/036/037/038/039/040/041/042/043/044/045/046/047/048 precedents); no force-push; fetch-first race-guard at push",
+ "updatedUtc": "2026-12-04 (post-merge record: PR #1203 merged of record; the merged block rides the run-050 receipts per the standing ride-along law)",
+ "merged": {
+  "sha": "91937f37ba2ae3f1a6026da9b8ce2852e41994d3",
+  "mergedAt": "2026-12-04T09:10:29Z",
+  "mergeMethod": "merge (2-parent, no squash)",
+  "shaPinnedTo": "f4c740e57811fa77873a2d7d1ea6e856bc24911d",
+  "mainTipAfter": "91937f37ba2ae3f1a6026da9b8ce2852e41994d3 == the merge commit (verified via API merged=true; parents [cde611e4ab509979cda19909871290f8a6825766, f4c740e57811fa77873a2d7d1ea6e856bc24911d]; the sha verified an ancestor of the live main tip post-merge)",
+  "raceGuard": "the base of record at merge time == cde611e4ab509979cda19909871290f8a6825766 (the merge commit first parent — API-verified); the base did NOT move between filing and merge — the filing base cde611e4 == the live main tip at the pre-PUT probe (ls-remote), zero merge rounds required — the first-try PUT (the run-049 filing base WAS the live tip at filing: the filing was cut from the then-live tip); the merge-sha CI settled completed post-merge (verify/hub/law-readback success, coordination skipped — the standard main-merge shape); no force-push",
+  "operatorOrder": "the self-merge of record (the in-session desk receipt rn49_selfmerge.json — the PUT receipt of record, 0 fails through the PUT; the desk 'Self merge' order trace 1a2404e00e9563b1 — merged_at 2026-12-04T09:10:29Z, merged_by SyllabAI, zero lost segments; verdict RUN049_MERGE_OK); the post-merge of-record re-verification re-derived read-only (three-source ALL OK: the ride receipt on main + both worklogs entry-once + the census re-derived from the committed tree — 257/60/876/469 + pops 16/17/6 + A1 14 coded with declarations retained; the committed battery rn49_gates.py re-run at the merge commit 21/21 ALL OK exit 0)"
+ }
 }
