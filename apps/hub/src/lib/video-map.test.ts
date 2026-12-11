@@ -146,12 +146,18 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
   test("anchor rows survive parse with level/ref/kind intact (ial-chemistry-17)", async () => {
     const map = await getVideoMap("ial-chemistry-17");
     expect(map).not.toBeNull();
-    // at rest: 822 mappings = 431 lesson rows (the P4-inherit base grown by the P14
+    // at rest: 913 mappings = 600 spec rows (the P4-inherit lesson base grown by the P14
     // parent's channel-recon rows cascading from igcse-chemistry-19/cie-a-level-chemistry-25
     // + 27 P7 remaining-channel-pools + 12 P18 inherited-external rows) + 9 P20 spec rows
     // (miss-natalie/chembase WCH content, P20B post-inherit) + 78 P21 spec rows
     // (zainul-arfeen-ial's IAL A2/AS Unit-N topicwise STRUCTURE-QUESTION classes +
-    // thinka's IAL-tokened lesson rows, P21B post-inherit) + 313 anchor rows
+    // thinka's IAL-tokened lesson rows, P21B post-inherit) + 42 P22 spec rows
+    // (chemistry-with-tahsan's Edexcel A2 content register, P22B post-inherit)
+    // + 40 P25 spec rows (the p25-residual-wave direct rows, P25B post-inherit:
+    // lifeboat-teachers' CORE-PRACTICAL CP1/CP3/CP5/CP6/CP7/CP15 numbered register
+    // with the P25 content-consistency requirement + chemworks' IAL spec-code
+    // register 1.4..1.8 + the A2-topic lecture binds at the P24-committed bar)
+    // + 313 anchor rows
     // (296 course — 17 P2F W-code + 73 P14B Dr Hanaa Assil + 4 P15B chem-bio-by-Hosni "Unit N <session>" unit-paper
     // + 122 P17 Pearson-pipe/Unit-N unit-paper anchors (chem-bio-math-revision-hub +
     // edexcel-science-channel) + 3 P18 course anchors (chemistry-that-counts WCH +
@@ -165,7 +171,7 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // 15-row draft over the 12 shipped video-keyed prior rows, +3 net — the lane
     // ledger in the content file is the at-rest source of truth), P20B after that,
     // P21B after that
-    expect(map!.mappings.length).toBe(873);
+    expect(map!.mappings.length).toBe(913);
     const anchor = map!.mappings.filter(isAnchorRow);
     expect(anchor.length).toBe(319);
     for (const row of anchor) {
