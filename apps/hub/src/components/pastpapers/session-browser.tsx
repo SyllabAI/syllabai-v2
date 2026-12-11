@@ -32,6 +32,11 @@
  * popover). Touch pass (U3): row CTAs 36px below sm / 28px at sm+; hover
  * pass (U2): the filled QP chip darkens one step (the shared secondary
  * variant's hover:bg-secondary/80 measures byte-identical to rest).
+ * U8 (t-pastpapers-ux-2 run-003): QP/MS join into ONE segmented pair — a
+ * shared inline-flex overflow-hidden rounded-lg border container, zero
+ * gap, hairline border-l divider on the MS half, absent halves honest
+ * inside the same geometry (the pair never shifts); Split goes icon-only
+ * (one icon, one action, run-014). Mock/Interactive stay separate actions.
  */
 import { useMemo, useState } from "react";
 import Link from "next/link";
@@ -39,6 +44,7 @@ import {
   ChevronDown,
   ChevronsDownUp,
   ChevronsUpDown,
+  Columns2,
   FileText,
   Puzzle,
   ScrollText,
@@ -375,53 +381,68 @@ function PaperRow({
             Below sm the chips wrap as before. t-pastpapers-ux-1:
             row CTAs 36px below sm (U3 touch pass). */}
         <div className="flex flex-wrap items-center gap-1.5 sm:flex-nowrap sm:justify-end">
-          {r.qp ? (
-            <CorpusPdfLink
-              size="sm"
-              variant="secondary"
-              className="h-9 text-xs hover:brightness-95 sm:h-7 sm:w-32 sm:justify-center"
-              href={r.qp.href}
-              pdfUrl={r.qp.pdfUrl}
-            >
-              <FileText className="size-3.5" aria-hidden />
-              Question Paper
-            </CorpusPdfLink>
-          ) : (
-            <span
-              className="inline-flex h-9 items-center rounded-md px-2 text-xs text-muted-foreground/50 sm:h-7 sm:w-32 sm:justify-center"
-              title="No question paper held for this paper"
-            >
-              Question Paper
-            </span>
-          )}
-          {r.ms ? (
-            <CorpusPdfLink
-              size="sm"
-              variant="outline"
-              className="h-9 text-xs sm:h-7 sm:w-32 sm:justify-center"
-              href={r.ms.href}
-              pdfUrl={r.ms.pdfUrl}
-            >
-              Mark Scheme
-            </CorpusPdfLink>
-          ) : (
-            <span
-              className="inline-flex h-9 items-center rounded-md px-2 text-xs text-muted-foreground/50 sm:h-7 sm:w-32 sm:justify-center"
-              title="No mark scheme held for this paper"
-            >
-              Mark Scheme
-            </span>
-          )}
+          {/* U8 (t-pastpapers-ux-2 run-003): the two documents render as ONE
+              joined segmented pair — shared inline-flex overflow-hidden
+              rounded-lg border container, ZERO gap, the hairline border-l
+              divider on the MS half. Segments keep their surfaces verbatim
+              (QP filled secondary + hover:brightness-95, MS outline) and the
+              fixed 2×w-32 column law at sm+ survives. Absent halves stay
+              honest — muted segment + explanatory title inside the same
+              geometry, so the pair never shifts. r.meta filter contract and
+              the touch/hover passes ride unchanged. */}
+          <div className="inline-flex overflow-hidden rounded-lg border">
+            {r.qp ? (
+              <CorpusPdfLink
+                size="sm"
+                variant="secondary"
+                className="h-9 text-xs hover:brightness-95 sm:h-7 sm:w-32 sm:justify-center"
+                href={r.qp.href}
+                pdfUrl={r.qp.pdfUrl}
+              >
+                <FileText className="size-3.5" aria-hidden />
+                Question Paper
+              </CorpusPdfLink>
+            ) : (
+              <span
+                className="inline-flex h-9 items-center rounded-md px-2 text-xs text-muted-foreground/50 sm:h-7 sm:w-32 sm:justify-center"
+                title="No question paper held for this paper"
+              >
+                Question Paper
+              </span>
+            )}
+            {r.ms ? (
+              <CorpusPdfLink
+                size="sm"
+                variant="outline"
+                className="h-9 border-0 border-l text-xs sm:h-7 sm:w-32 sm:justify-center"
+                href={r.ms.href}
+                pdfUrl={r.ms.pdfUrl}
+              >
+                Mark Scheme
+              </CorpusPdfLink>
+            ) : (
+              <span
+                className="inline-flex h-9 items-center rounded-md border-l px-2 text-xs text-muted-foreground/50 sm:h-7 sm:w-32 sm:justify-center"
+                title="No mark scheme held for this paper"
+              >
+                Mark Scheme
+              </span>
+            )}
+          </div>
+          {/* U8 — Split is one icon, one action (run-014): the text pill
+              becomes a Columns2 glyph button; aria-label + title carry the
+              name; touch pass sizes ride (36px below sm / 28px at sm+). */}
           {r.split && (
             <CorpusPdfLink
               size="sm"
               variant="outline"
-              className="h-9 text-xs sm:h-7"
+              className="h-9 w-9 p-0 text-xs sm:h-7 sm:w-7"
               href={r.split}
               pdfUrl={r.qp?.pdfUrl ?? ""}
               aria-label={`${r.ref} — split view (question paper and mark scheme)`}
+              title={`${r.ref} — split view (question paper and mark scheme)`}
             >
-              Split
+              <Columns2 className="size-3.5" aria-hidden />
             </CorpusPdfLink>
           )}
           {r.mock && (
