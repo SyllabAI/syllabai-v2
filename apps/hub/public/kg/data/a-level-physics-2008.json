@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "contract": "GRAPH_CONTRACT v1.0",
+  "course": "a-level-physics-2008",
+  "board": "Pearson Edexcel",
+  "level": "A-Level",
+  "subject": "Physics",
+  "code": "9PH01",
+  "curriculumCode": "9PH01",
+  "syllabusVersion": "2008",
+  "source": "T-KG-FIX-1 wave skeleton (RULE_DERIVED, pending SME corpus import): unit decomposition from apps/hub/src/lib/pastpapers-corpus.ts COURSE_SPECS of record and the #1185 body; no content/<slug>/ bundle yet — papers-only course of the past-papers waves.",
+  "exporter": "scripts/gen_wave_kg.py v1.0 (minimal spanning-tree skeleton, G1-compliant)",
+  "generatedUtc": "2026-12-11T16:36:13Z",
+  "notes": "Skeleton class of record for owner order 2026-12-11 '(1) generate the 19 KG files + regenerate the index'. Minimal honest graph: Sections = archived unit decomposition (codes as printed / cover-verified titles only); no curriculum truth exists for these lanes until the SME corpus import lands."
+ },
+ "subjectLabel": "Physics",
+ "subjectAnchor": "[750, 420]",
+ "sections": {
+  "1": {
+   "label": "Units 6PH01-08 (written)",
+   "color": "#6656a9"
+  }
+ },
+ "subtopics": {
+  "1": [
+   [
+    "1a",
+    "Paper archive"
+   ]
+  ]
+ },
+ "points": [
+  {
+   "id": "1.1.1",
+   "text": "Past papers are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  }
+ ],
+ "pointSubtopics": {
+  "1a": [
+   "1.1.1"
+  ]
+ },
+ "subPointCounts": {
+  "1a": 1
+ },
+ "sectionAnchors": {
+  "1": [
+   960.0,
+   400.0
+  ]
+ },
+ "nodes": [
+  {
+   "id": "subject",
+   "type": "Subject",
+   "label": "Physics"
+  },
+  {
+   "id": "sec1",
+   "type": "Section",
+   "label": "Units 6PH01-08 (written)"
+  },
+  {
+   "id": "1a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:1.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  }
+ ],
+ "edges": [
+  [
+   "subject",
+   "sec1",
+   "hier"
+  ],
+  [
+   "sec1",
+   "1a",
+   "hier"
+  ],
+  [
+   "1a",
+   "p:1.1.1",
+   "hier"
+  ]
+ ]
+}

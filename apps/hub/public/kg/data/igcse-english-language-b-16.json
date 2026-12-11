@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "contract": "GRAPH_CONTRACT v1.0",
+  "course": "igcse-english-language-b-16",
+  "board": "Pearson Edexcel",
+  "level": "IGCSE",
+  "subject": "English Language B",
+  "code": "4EB1",
+  "curriculumCode": "4EB1",
+  "syllabusVersion": "2016",
+  "source": "T-KG-FIX-1 wave skeleton (RULE_DERIVED, pending SME corpus import): unit decomposition from apps/hub/src/lib/pastpapers-corpus.ts COURSE_SPECS of record and the #1185 body; no content/<slug>/ bundle yet — papers-only course of the past-papers waves.",
+  "exporter": "scripts/gen_wave_kg.py v1.0 (minimal spanning-tree skeleton, G1-compliant)",
+  "generatedUtc": "2026-12-11T16:36:13Z",
+  "notes": "Skeleton class of record for owner order 2026-12-11 '(1) generate the 19 KG files + regenerate the index'. Minimal honest graph: Sections = archived unit decomposition (codes as printed / cover-verified titles only); no curriculum truth exists for these lanes until the SME corpus import lands."
+ },
+ "subjectLabel": "English Language B",
+ "subjectAnchor": "[750, 420]",
+ "sections": {
+  "1": {
+   "label": "4EB1",
+   "color": "#6656a9"
+  }
+ },
+ "subtopics": {
+  "1": [
+   [
+    "1a",
+    "Paper archive"
+   ]
+  ]
+ },
+ "points": [
+  {
+   "id": "1.1.1",
+   "text": "Past papers for 4EB1 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton). The retired 4EB0 (retired line, served badged) is also served."
+  }
+ ],
+ "pointSubtopics": {
+  "1a": [
+   "1.1.1"
+  ]
+ },
+ "subPointCounts": {
+  "1a": 1
+ },
+ "sectionAnchors": {
+  "1": [
+   960.0,
+   400.0
+  ]
+ },
+ "nodes": [
+  {
+   "id": "subject",
+   "type": "Subject",
+   "label": "English Language B"
+  },
+  {
+   "id": "sec1",
+   "type": "Section",
+   "label": "4EB1"
+  },
+  {
+   "id": "1a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:1.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers for 4EB1 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton). The retired 4EB0 (retired line, served badged) is also served."
+  }
+ ],
+ "edges": [
+  [
+   "subject",
+   "sec1",
+   "hier"
+  ],
+  [
+   "sec1",
+   "1a",
+   "hier"
+  ],
+  [
+   "1a",
+   "p:1.1.1",
+   "hier"
+  ]
+ ]
+}

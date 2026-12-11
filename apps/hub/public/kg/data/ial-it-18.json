@@ -1,0 +1,247 @@
+{
+ "meta": {
+  "contract": "GRAPH_CONTRACT v1.0",
+  "course": "ial-it-18",
+  "board": "Pearson Edexcel",
+  "level": "IAL",
+  "subject": "Information Technology",
+  "code": "YIT11",
+  "curriculumCode": "YIT11",
+  "syllabusVersion": "2018",
+  "source": "T-KG-FIX-1 wave skeleton (RULE_DERIVED, pending SME corpus import): unit decomposition from apps/hub/src/lib/pastpapers-corpus.ts COURSE_SPECS of record and the #1185 body; no content/<slug>/ bundle yet — papers-only course of the past-papers waves.",
+  "exporter": "scripts/gen_wave_kg.py v1.0 (minimal spanning-tree skeleton, G1-compliant)",
+  "generatedUtc": "2026-12-11T16:36:13Z",
+  "notes": "Skeleton class of record for owner order 2026-12-11 '(1) generate the 19 KG files + regenerate the index'. Minimal honest graph: Sections = archived unit decomposition (codes as printed / cover-verified titles only); no curriculum truth exists for these lanes until the SME corpus import lands."
+ },
+ "subjectLabel": "Information Technology",
+ "subjectAnchor": "[750, 420]",
+ "sections": {
+  "1": {
+   "label": "WIT11",
+   "color": "#6656a9"
+  },
+  "2": {
+   "label": "WIT12",
+   "color": "#2f7d6d"
+  },
+  "3": {
+   "label": "WIT13",
+   "color": "#a95656"
+  },
+  "4": {
+   "label": "WIT14",
+   "color": "#5663a9"
+  }
+ },
+ "subtopics": {
+  "1": [
+   [
+    "1a",
+    "Paper archive"
+   ]
+  ],
+  "2": [
+   [
+    "2a",
+    "Paper archive"
+   ]
+  ],
+  "3": [
+   [
+    "3a",
+    "Paper archive"
+   ]
+  ],
+  "4": [
+   [
+    "4a",
+    "Paper archive"
+   ]
+  ]
+ },
+ "points": [
+  {
+   "id": "1.1.1",
+   "text": "Past papers for WIT11 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "2.1.1",
+   "text": "Past papers for WIT12 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "3.1.1",
+   "text": "Past papers for WIT13 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "4.1.1",
+   "text": "Past papers for WIT14 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  }
+ ],
+ "pointSubtopics": {
+  "1a": [
+   "1.1.1"
+  ],
+  "2a": [
+   "2.1.1"
+  ],
+  "3a": [
+   "3.1.1"
+  ],
+  "4a": [
+   "4.1.1"
+  ]
+ },
+ "subPointCounts": {
+  "1a": 1,
+  "2a": 1,
+  "3a": 1,
+  "4a": 1
+ },
+ "sectionAnchors": {
+  "1": [
+   960.0,
+   400.0
+  ],
+  "2": [
+   960.0,
+   560.0
+  ],
+  "3": [
+   960.0,
+   720.0
+  ],
+  "4": [
+   960.0,
+   880.0
+  ]
+ },
+ "nodes": [
+  {
+   "id": "subject",
+   "type": "Subject",
+   "label": "Information Technology"
+  },
+  {
+   "id": "sec1",
+   "type": "Section",
+   "label": "WIT11"
+  },
+  {
+   "id": "1a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:1.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers for WIT11 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "sec2",
+   "type": "Section",
+   "label": "WIT12"
+  },
+  {
+   "id": "2a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:2.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers for WIT12 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "sec3",
+   "type": "Section",
+   "label": "WIT13"
+  },
+  {
+   "id": "3a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:3.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers for WIT13 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  },
+  {
+   "id": "sec4",
+   "type": "Section",
+   "label": "WIT14"
+  },
+  {
+   "id": "4a",
+   "type": "SubTopic",
+   "label": "Paper archive"
+  },
+  {
+   "id": "p:4.1.1",
+   "type": "SpecificationPoint",
+   "label": "Past papers for WIT14 are available in the SyllabAI past-paper archive (notes/questions import pending — papers-only skeleton)."
+  }
+ ],
+ "edges": [
+  [
+   "subject",
+   "sec1",
+   "hier"
+  ],
+  [
+   "sec1",
+   "1a",
+   "hier"
+  ],
+  [
+   "1a",
+   "p:1.1.1",
+   "hier"
+  ],
+  [
+   "subject",
+   "sec2",
+   "hier"
+  ],
+  [
+   "sec2",
+   "2a",
+   "hier"
+  ],
+  [
+   "2a",
+   "p:2.1.1",
+   "hier"
+  ],
+  [
+   "subject",
+   "sec3",
+   "hier"
+  ],
+  [
+   "sec3",
+   "3a",
+   "hier"
+  ],
+  [
+   "3a",
+   "p:3.1.1",
+   "hier"
+  ],
+  [
+   "subject",
+   "sec4",
+   "hier"
+  ],
+  [
+   "sec4",
+   "4a",
+   "hier"
+  ],
+  [
+   "4a",
+   "p:4.1.1",
+   "hier"
+  ]
+ ]
+}
