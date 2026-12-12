@@ -179,8 +179,10 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // that, P17B after that, P18B after that (the P18B replay re-appends the full
     // 15-row draft over the 12 shipped video-keyed prior rows, +3 net — the lane
     // ledger in the content file is the at-rest source of truth), P20B after that,
-    // P21B after that
-    expect(map!.mappings.length).toBe(967);
+    // P21B after that, P25B after that (873), P26B after that (967), P28B after
+    // that (1023 — the 56 P28B spec rows: the sibling-face route table harvest +
+    // the ladder binds, 0 anchors — the paper-question register law)
+    expect(map!.mappings.length).toBe(1023);
     const anchor = map!.mappings.filter(isAnchorRow);
     expect(anchor.length).toBe(319);
     for (const row of anchor) {
