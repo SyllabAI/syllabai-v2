@@ -157,6 +157,15 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // lifeboat-teachers' CORE-PRACTICAL CP1/CP3/CP5/CP6/CP7/CP15 numbered register
     // with the P25 content-consistency requirement + chemworks' IAL spec-code
     // register 1.4..1.8 + the A2-topic lecture binds at the P24-committed bar)
+    // + 54 P26 spec rows (the p26-residual-wave direct rows, P26B post-inherit:
+    // the DEMONSTRATION gate route-table binds — the group-1/2 element-reaction
+    // series (rugby-school-chemistry/david-read-chemistry/nigel-baldwin-chemistry),
+    // the flame-test procedure register 8.18-ii, the solubility-trend register 8.15,
+    // the decomposition procedure register 8.18-i, the halogen-displacement
+    // register 8.25, the sulfuric-acid/halide + silver-nitrate precipitation
+    // register 8.27, the titration-concentration register 8.20, the
+    // volumetric-technique register 8.22 — the P25 CP-gate analog extended to the
+    // demo/experiment/technique supply class, the FOUR-run audit trail of record)
     // + 313 anchor rows
     // (296 course — 17 P2F W-code + 73 P14B Dr Hanaa Assil + 4 P15B chem-bio-by-Hosni "Unit N <session>" unit-paper
     // + 122 P17 Pearson-pipe/Unit-N unit-paper anchors (chem-bio-math-revision-hub +
@@ -171,7 +180,7 @@ describe("P2F anchor granularity — the zero-weight passthrough law", () => {
     // 15-row draft over the 12 shipped video-keyed prior rows, +3 net — the lane
     // ledger in the content file is the at-rest source of truth), P20B after that,
     // P21B after that
-    expect(map!.mappings.length).toBe(913);
+    expect(map!.mappings.length).toBe(967);
     const anchor = map!.mappings.filter(isAnchorRow);
     expect(anchor.length).toBe(319);
     for (const row of anchor) {
