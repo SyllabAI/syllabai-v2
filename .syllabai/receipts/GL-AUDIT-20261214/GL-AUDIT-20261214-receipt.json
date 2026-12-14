@@ -1,0 +1,85 @@
+{
+  "receipt": "GL-AUDIT-20261214-receipt",
+  "lane": "guided-lessons live-state audit of record + bookkeeping ride-along",
+  "generated_at_utc": "2026-12-14",
+  "operator_instruction": "proceed with the content program's next motion (preceded by 'Proceed A' approving the audit)",
+  "operator_trace": "1a273501db330189",
+  "session": "zai-web web-e79a3bd8-5bc9-4aae-abe2-eb5f5d3964dd",
+  "repo_of_record": "SyllabAI/syllabai-v2 @ main ade4ce99675e13e00a6b8efb9c28803eb35f5431 (merge-of-record PR #1207, 2026-12-13T03:57:23Z)",
+  "posture": "fetch-first re-ground, zero-DB, read-only audit; the filing changeset is additive-only (worklog append + new receipt file)",
+  "main_ci_at_tip": {
+    "combined_status": "success",
+    "green": ["hub", "verify", "law-readback", "bake"],
+    "red_by_design_alert_class": ["fold-probe", "neon-replay (replay)"],
+    "alert_class_note": "scheduled DB-plane instruments (golden replay vs Neon COW branches; daily census-fold budget probe) whose red IS the alert of record; fold-probe red pre-exists at a630c82d (2026-12-12); Neon posture lineage NEON-PAUSE-001; not a content-program regression"
+  },
+  "live_feed_of_record": {
+    "igcse-physics-19": {
+      "code": "4PH1",
+      "manifest": "p3-compression-phys-v57",
+      "imported_at_utc": "2026-11-20T06:29:24Z",
+      "upstream_manifest": "hub-import-manifest-v57.json @ resources main ea2b1005",
+      "counts": {"notes": 127, "lessons": 271, "checks": 2439, "keyPoints": 1296, "distractors": 4065, "glossaryTerms": 494, "figures": 385, "figures_module_mapped": 372, "figures_note_level": 13, "workedExamples_populated": 59, "workedExamples_null": 68},
+      "authored_chars_conserved": 1483255,
+      "authored_stream_sha256": "e16e890db4f2b431e6e374d033692f907090c997200825876f7ca7f74bca82f9",
+      "landing": {"lesson_files": 127, "question_files": 127, "byte_exact": true}
+    },
+    "igcse-chemistry-19": {
+      "code": "4CH1",
+      "manifest": "p3-compression-chem-v56",
+      "imported_at_utc": "2026-11-20T06:28:57Z",
+      "upstream_manifest": "hub-import-manifest-v56.json @ resources main ea2b1005",
+      "counts": {"notes": 112, "lessons": 239, "checks": 2151, "keyPoints": 1212, "distractors": 3585, "glossaryTerms": 559, "figures": 200, "figures_module_mapped": 200, "figures_note_level": 0, "workedExamples_populated": 112, "workedExamples_null": 0},
+      "authored_chars_conserved": 1649789,
+      "authored_stream_sha256": "b71c6cebf04e89a104712646f3329b21bbfd42d9694ffcede045d1d6fb4bef81",
+      "landing": {"lesson_files": 112, "question_files": 112, "byte_exact": true}
+    },
+    "igcse-biology-19": {
+      "code": "4BI1",
+      "manifest": "p3-compression-bio-v58",
+      "imported_at_utc": "2026-11-20T06:29:36Z",
+      "upstream_manifest": "hub-import-manifest-v58.json @ resources main ea2b1005",
+      "counts": {"notes": 44, "lessons": 85, "checks": 765, "keyPoints": 400, "distractors": 1275, "glossaryTerms": 155, "figures": 97, "figures_module_mapped": 93, "figures_note_level": 4, "workedExamples_populated": 1, "workedExamples_null": 43},
+      "authored_chars_conserved": 443914,
+      "authored_stream_sha256": "9f295ad242a50cac168de0173b294282d972499f7e797749ad41f96313c9c3da",
+      "landing": {"lesson_files": 44, "question_files": 44, "byte_exact": true}
+    },
+    "total": {"notes": 283, "lessons": 595, "checks": 5355, "conserved_chars": 3576958},
+    "operator_trace_shared": "a7d483b00dfcd098f78245352f0ff1e3"
+  },
+  "version_chain_reconciliation": {
+    "physics": "worklog-documented through wave-10 (physics-wave10-v29 cum 99/208/1872) -> wave-11 physics-wave11-v30 (110/234/2106) -> wave-12 physics-wave12-v31 (127/271/2439) -> P3 interactions phys-v54 -> P3 compression phys-v57 (counts frozen since v31)",
+    "chemistry": "worklog-documented through stageb (chem-stageb-v32 cum 112/239/2151) -> P3 interactions chem-v53 -> P3 compression chem-v56 (counts frozen since v32)",
+    "biology": "worklog-documented through stageb2 (bio-stageb2-v36 cum 28/55/495) -> stageb3 bio-stageb3-v37 (44/85/765) -> P3 interactions bio-v55 -> P3 compression bio-v58 (counts frozen since v37)",
+    "p3_total_delta": "counts changed ZERO across the P3 legs (interactions[] not a §7 stream token; compression rewrote beat text only); stream shas/chars moved at run-003: chem b9505dc8->b71c6ceb (1,684,549->1,649,789), bio bb716678->9f295ad2 (453,238->443,914), phys 855b463b->e16e890d"
+  },
+  "disk_truth_first_hand": {
+    "stream_char_sums_vs_declared": "physics 1,483,255 == declared EXACT; chemistry 1,649,789 == declared EXACT; biology 443,914 == declared EXACT",
+    "sha256_sample": "9/9 sampled hub-lesson-import files (first/middle/last row per course) fetched raw @ main sha256-EXACT vs index-row lessonSha256 pins",
+    "landing_census": "tree lesson files 127/112/44 + question files 127/112/44 == manifest landing counts (byte_exact true)",
+    "cross_check": "PR #1115 P1 QA table (283 notes / 595 modules / 5,355 checks) == live manifest totals EXACT"
+  },
+  "production_probe": {
+    "url": "https://syllabai-hub-v2.vercel.app/courses/<course>/guided-lessons/<noteId>",
+    "probes": "3 noteIds per course sampled from the landed index (9 total)",
+    "result": "9/9 -> HTTP 307 -> /login?next=... (next parameter preserved) — route alive and correctly auth-gated by design; content-level serve check requires the authenticated learner session (zero-DB engagement-only protocol), not available to this audit; of-record authenticated walkthroughs green through wave-10 + F1 (2026-11-20)"
+  },
+  "audit_finding": {
+    "finding": "WORKLOG GAP",
+    "detail": "neither worklog of record (.syllabai/worklog.md 3,177 lines; root worklog.md 2,408 lines @ ade4ce99) carries ANY section for: PHYSICS-4PH1 wave-11 (hub commit 01a847d1, 2026-11-09), wave-12 (hub commit 0f7e377d, 2026-11-11), BIOLOGY-4BI1 stage-B wave 3 (PR #972 merge-of-record 2026-11-12T20:50:32Z, hub commit 423fb81d), or the T-GL-STAGE redesign series (PRs #1115 P0+P1 2026-11-19T14:20:12Z, #1117 P2 14:22:59Z, #1122 P3 run-001 18:53:38Z, #1138 P3 run-002 21:26:15Z, #1146 P3 run-003 2026-11-20T10:19:14Z, #1159 F1 15:59:43Z); no .syllabai/receipts/T-GL-STAGE-P3/ directory exists at main",
+    "chain_of_record_location": "the PR bodies + landing/merge commit messages carry the full identities first-hand (01a847d1, 0f7e377d, 423fb81d, 6a002760, 5fa335d9)",
+    "repair": "this filing: the append-only worklog sections citing those sources + this receipt; the wave-10 filing precedent class (the landings closed of record, the bookkeeping never reached main)"
+  },
+  "filing_changeset": {
+    "branch": "t-gl-stage-bookkeeping/run-001 (from main @ ade4ce99)",
+    "worklog_commit": "25a827bb",
+    "files": [
+      ".syllabai/worklog.md (append-only: old 1,435,270 B + sections 20,888 B = 1,456,158 B; prefix/suffix/byte-delta asserted pre-push and re-verified byte-identical post-push)",
+      ".syllabai/receipts/GL-AUDIT-20261214/GL-AUDIT-20261214-receipt.json (this file, NEW)"
+    ],
+    "additive_only": true,
+    "zero_content_bytes": true,
+    "zero_db_contact": true
+  },
+  "standing_reminder": "the PAT baked into legacy scripts remains exposed and MUST be revoked/rotated"
+}
