@@ -379,8 +379,12 @@ function PaperRow({
             fixed width, right-aligned, never wrapping at sm+)
             so a session reads as a table without being one.
             Below sm the chips wrap as before. t-pastpapers-ux-1:
-            row CTAs 36px below sm (U3 touch pass). */}
-        <div className="flex flex-wrap items-center gap-1.5 sm:flex-nowrap sm:justify-end">
+            row CTAs 36px below sm (U3 touch pass). run-004 (U4
+            mobile first-screen): below sm the cluster gap tightens
+            to gap-1 and the decorative QP document icon steps
+            aside, so pair + Split + Mock hold ONE line and the row
+            sheds its wrapped second line; sm+ stays byte-verbatim. */}
+        <div className="flex flex-wrap items-center gap-1 sm:gap-1.5 sm:flex-nowrap sm:justify-end">
           {/* U8 (t-pastpapers-ux-2 run-003): the two documents render as ONE
               joined segmented pair — shared inline-flex overflow-hidden
               rounded-lg border container, ZERO gap, the hairline border-l
@@ -399,7 +403,7 @@ function PaperRow({
                 href={r.qp.href}
                 pdfUrl={r.qp.pdfUrl}
               >
-                <FileText className="size-3.5" aria-hidden />
+                <FileText className="hidden size-3.5 sm:block" aria-hidden />
                 Question Paper
               </CorpusPdfLink>
             ) : (

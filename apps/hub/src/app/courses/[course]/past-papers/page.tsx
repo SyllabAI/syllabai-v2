@@ -24,6 +24,7 @@ import {
   type ReconstructionCoverage,
 } from "@/lib/pastpapers-reconstruction";
 import { CoursePageHeader } from "@/components/hub/course-header";
+import { ExamCodePill } from "@/components/hub/chrome";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { MockResultsStrip } from "@/components/pastpapers/mock-results-strip";
@@ -133,6 +134,14 @@ export default async function PastPapersPage({
       ? "This course's past papers haven't been added yet."
       : undefined;
 
+  // t-pastpapers-ux-2 run-004 (U4 mobile first-screen): ONE count string,
+  // TWO responsive postures — below sm the badge rides the title row's
+  // actions slot beside the exam-code pill (ONE info row); sm+ keeps its
+  // own row. Zero text drift between the postures.
+  const countLabel =
+    `${fmtCount(papers.length)} papers · ${fmtCount(sessions.length)} session${sessions.length === 1 ? "" : "s"}` +
+    (interactiveCount > 0 ? ` · ${fmtCount(interactiveCount)} interactive` : "");
+
   // t-pastpapers-ux-1 — the archive's JSON-safe findability payload: the row
   // JSX moved verbatim into <SessionBrowser/> (client), the data stays here.
   const browserGroups: SessionBrowserGroup[] = sessions.map(([sessionId, group]) => ({
@@ -181,16 +190,33 @@ export default async function PastPapersPage({
   return (
     <div className="px-4 py-4 sm:px-6 sm:py-6 lg:px-8">
       <PreconnectCorpus />
+      {/* t-pastpapers-ux-2 run-004 (U4 mobile first-screen): below sm the
+          header folds to ONE info row — the description hides (its exact
+          content rides the run-001 Two-ways details card one tap away) and
+          the count badge moves up beside the exam-code pill in the title
+          row's actions slot; sm+ renders both verbatim in their pre-change
+          slots and classes. */}
       <CoursePageHeader
         meta={meta}
         title={`${boardOf(meta)} ${meta.level} ${meta.label} Past Papers`}
         crumb="Past Papers"
-        description="Official past papers by session — open the QP and MS, self-mark, or run a timed mock."
+        actions={
+          papers.length > 0 ? (
+            <>
+              <ExamCodePill code={meta.code} href={`/courses/${meta.slug}/specification`} />
+              <Badge variant="secondary" className="font-medium sm:hidden">
+                {countLabel}
+              </Badge>
+            </>
+          ) : undefined
+        }
       >
+        <p className="hidden sm:block max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          Official past papers by session — open the QP and MS, self-mark, or run a timed mock.
+        </p>
         {papers.length > 0 && (
-          <Badge variant="secondary" className="font-medium">
-            {fmtCount(papers.length)} papers · {fmtCount(sessions.length)} session{sessions.length === 1 ? "" : "s"}
-            {interactiveCount > 0 ? ` · ${fmtCount(interactiveCount)} interactive` : ""}
+          <Badge variant="secondary" className="hidden font-medium sm:inline-flex">
+            {countLabel}
           </Badge>
         )}
       </CoursePageHeader>
@@ -222,7 +248,7 @@ export default async function PastPapersPage({
           )}
         </div>
       ) : (
-        <div className="mt-6 space-y-5">
+        <div className="mt-5 space-y-3 sm:mt-6 sm:space-y-5">
           {/* provenance / modes banner — compacted (t-pastpapers-ux-1 U4:
               the 375px first screen must reach the paper rows).
               t-pastpapers-ux-2 fold pass: below sm the card becomes a
@@ -231,7 +257,7 @@ export default async function PastPapersPage({
               rows ~90px sooner; sm+ keeps the always-visible card. */}
           <div className="print:hidden">
             <details className="rounded-xl border bg-muted/30 text-xs sm:hidden">
-              <summary className="flex cursor-pointer list-none items-center gap-1.5 p-3 font-medium text-foreground [&::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none items-center gap-1.5 px-3 py-2.5 font-medium text-foreground sm:p-3 [&::-webkit-details-marker]:hidden">
                 Two ways to use a paper
                 <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
               </summary>
