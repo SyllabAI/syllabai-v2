@@ -1,0 +1,48 @@
+{
+ "format": "bio-stageb4-rebase-receipt/1.0",
+ "wave": "BIOLOGY-4BI1 stage-B wave 4 (the fourth register bucket: 16 levels-of-organisation + movement-of-substances + nutrition notes; register rows 44..59 0-based of the frozen B4 partition) \u2014 the PRE-LANDING REBASE of record",
+ "operator_traces": {
+  "ignition": "1a27a4596b8bfa05",
+  "execution": "1a27a4596b8bfa05"
+ },
+ "generated_at_utc": "2026-12-15T15:47:01Z",
+ "why": "the wave-4 chain of record (commit A 16deb4ac corrective 3 + commit C bc81cda1, manifest v38, 2026-11-13) predates the P3 legs (v55 interactions 2026-11-19, v58 compression 2026-11-20) that rewrote the 44 landed prior notes' bytes and flipped the chunk law to enforce; landing v38 verbatim would diverge-overwrite the live post-P3 hub bytes at the additive LAND gate (abort by design) and would regress the compression law on the prior pack. The rebase carries the wave-4 first issues onto the live bytes of record without touching any authored count.",
+ "basis": {
+  "prior_pin_source": "hub-import-manifest-v58.json (the P3 run-003 compression manifest of record @ resources commit E ea2b1005) \u2014 its 88 artifact entries proven 88/88 sha256+bytes exact against the live hub tree at main d2192281 (verified first-hand this motion)",
+  "wave4_artifact_source": "resources main hub-import-1.6/ + question-packages-1.3/ bytes, proven 32/32 sha256+bytes exact vs the v38 manifest pins (the authored wave-4 bytes untouched since commit C bc81cda1)",
+  "compression_pass": "44 beats (16 prerequisite bridges + 28 module openers) hand-authored into the [33,45]-word window under the run-003 gates: number preservation (G2), source-notation law (G3), token-overlap >= 0.40 (G4); the chunk law (hub src/lib/guided-chunk-law.mjs, the renderer's own module) re-run over all 16 revised wrappers with their question packages: 0 violations at enforce posture; mappability green (0 zero-map modules; interleave rate 74.3% over 261 checks)"
+ },
+ "commit_a2": {
+  "contents": "the 16 wave-4 lesson wrappers re-issued at the compression law (SME-GuidedLessons/integration/hub-import-1.6/); the 16 question packages byte-identical, untouched",
+  "message_carries_trace": true
+ },
+ "manifest": {
+  "version": 59,
+  "artifacts_total": 120,
+  "scope": "biology pack of record (REBASED CUMULATIVE: stage-A pilot + wave-1 + wave-2 + wave-3 + wave-4)",
+  "prior_biology_re_pinned_vs_v58": 88,
+  "wave4_lessons_re_pinned_vs_a2": 16,
+  "wave4_packages_re_pinned_vs_v38": 16,
+  "supersedes": 38
+ },
+ "counts_frozen_vs_v38": {
+  "notes": 60,
+  "lessons": 114,
+  "checks": 1026,
+  "keyPoints": 558,
+  "distractors": 1710,
+  "glossaryTerms": 207,
+  "figures": 141,
+  "figures_module_mapped": 137,
+  "figures_note_level": 4,
+  "workedExamples_populated": 2,
+  "workedExamples_null": 58
+ },
+ "stream_of_record": {
+  "prior_44_rows_grand": "443,914 chars @ 9f295ad2 (the v58 landed posture, re-derived)",
+  "stageb4_wave_subtotal_post_compression": "144,164 chars (pre-compression 145,698; -1,534 by the 44 beat compressions)",
+  "grand": "588,078 chars @ df5cba7b4db8a5b8 (single-finalization sequential concat in INT-3 notes order)"
+ },
+ "int3": "records/INT-3-transform-record-bio-stageb4-v59.json (the 60-row anchor table; supersedes_int3 = the v38 wave-4 table)",
+ "landing_plan": "hub FEED bio-stageb4-v59 (manifest_version 59) \u2014 additive landing, 32 written + 88 identical-exists + the runner-owned guided-import.json re-issued with all 60 rows; G-CHUNK enforce; zero DB contact; the hub PR merges only after this commit is main ancestry (P0 enforced)"
+}

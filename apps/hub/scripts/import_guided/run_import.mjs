@@ -4497,6 +4497,54 @@ rn_zn4NVCRcTSNv8sRZ: "0cea83a781024eccd40da9bd5025f43b9b1c0c75",
       ) && !!a.path.split("/").pop();
     },
   },
+  "bio-stageb4-v59": {
+    chunk_law: "enforce", // the run-003 law carried onto the landing — the 44 wave-4 beats were compressed to it pre-landing (0 violations measured over the 16 revised wrappers)
+    manifest: "hub-import-manifest-v59.json",
+    manifest_version: 59,
+    course_id: "igcse-biology-19",
+    lesson_kind: "hub-lesson-import-1.6",
+    kinds: { "hub-lesson-import-1.6": 60, "sme-question-package": 60 },
+    adapter: "guided-lesson-0.7--hub-lesson-import-1.6",
+    directive: "run the BIOLOGY-4BI1 stage-B wave-4 chain \u2014 import the igcse-biology-19 stage-B wave-4 tranche of record (the fourth register bucket of the frozen B4 partition: 16 levels-of-organisation + movement-of-substances + nutrition notes end-to-end at the 0.7/1.6 generation, register rows 44..59 0-based; 29 lessons / 261 checks = 145 MCQ + 58 recall + 29 explain-why + 29 application; 44 figures all module-mapped heading-unique; glossary 52; workedExamples 1 populated + 15 designed nulls) \u2014 biology-scope manifest v59 REBASED CUMULATIVE (the programme-level v-series continues: chemistry v1..v17 + v32 + v53/v56, physics v18..v31 + v54/v57, biology v33..v38 + v55/v58; 120 artifacts = 88 prior re-pinned byte-identical to the post-P3 bytes of record, 88/88 sha-exact vs the live hub tree, + 32 wave-4 first issues), resources chain a249487ce9 (commit A2 \u2014 the run-003 compression re-issue of the 16 wave-4 lesson wrappers: 16 prerequisite bridges + 28 module openers hand-authored into the [33,45]-word window, chunk law 0 violations) + ab60c3c754 (commit C2 \u2014 manifest v59 + INT-3-transform-record-bio-stageb4-v59 + the rebase record) with the pre-P3 v38 manifest superseded. Declared hub landing = 32/32 first issues + 88/88 identical-exists + the runner-owned guided-import.json re-issued with all 60 rows (pilot + waves 1..4). Operator directive of record: '(a) bio register W4' (zai-web session web-e79a3bd8, 2026-12-15) \u2014 trace 1a27a4596b8bfa05.",
+    promo: {
+      commit: "ab60c3c754f50c8504b91347f3d2530eadc9466c",
+      tree: "9dd8d24d2f6aa8c36f1712c75b78d669cfbb6e76",
+      parent: "a249487ce925e36ef8e6321889cb834befd57603",
+      trace: "1a27a4596b8bfa05",
+    },
+    integration_branch: null, // ancestry of record — the wave-4 rebase commits (A2 a249487ce9 + C2 ab60c3c754) are on resources main
+    artifact_pin: "16deb4ac30061245e49391edd23239bcce496e31", // wave-4 commit A corrective 3 — the source-0.7 generation pin of record for the 16 wave-4 notes
+    artifact_pins_by_note: {rn_qRXSsjyzyZsJnc7k: "7378f2498a76501a907a0bda9724237bd4486663", rn_CGsRy4NGjCQRGgXs: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_sCQKxCPZqCRshTsZ: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_x2cfFnFT6j99Q25F: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_NZDqQdFYGgTTBGjz: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_6nfRDC4jtDHbdbqZ: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_kwZSCXKYc7tWwWsK: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_MkbHy3WPzVJVYhy4: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_2rJ8QxCk32vxKTN3: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_27dbWmcwsCf9k5JW: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_6jFtNNZ6G5q86Wbk: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_NPzyvfByCy3bwH6f: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_7txVGXxCfkcpWhNg: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_34xmznRtwfxFVBrv: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_3BY6d33PGXMGkgP7: "7b80fbde5e2b4dfb70a38e590d4a8b8493ced634", rn_fc4RtMw8kkGWFTrq: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_6mmXMQzgwqHvN6yg: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_xyy6KxPcBNZs8fYX: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_2dRQSWp7xJJJ7MBj: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_ZpkRF2B94q6dBpfN: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_MhjqBYqSPhvcDJHg: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_53R93WRgQZvbj4Xj: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_zFt2dHy9krWbkSKb: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_PJm6gGXDSFg2j4DJ: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_crVHckMJcJw7d56s: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_Kv6WmJssTtqT56Pj: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_N2VFzZptQZMnYvDp: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_Hy9CCn3FFsxHWdp3: "832d0f08d887d4e2bded6023709cf6a130a6a740", rn_zDcyphC9qpScTM69: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_PN8mKxRDH8y6kkt8: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_t7Fd2kvHYDqjpQqq: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_7Rw9wV7TRTpxsmyV: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_78VnVvwXpYGkNvpQ: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_Jg4wDZyJTjK4pd2m: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_6pGX3J3F2CsK9zmb: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_d6rhyBC8xRPrNzcB: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_wQyPHSfChQQyF3cb: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_8wtzj5Q4NvmC6hCN: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_kV3YBChFYxDBXBXc: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_tFTBtf7Ktxt4hsgJ: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_yySm7WrX6RT6F2St: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_4z3tghDn6drwN73n: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_YzQZm2KpP9265K68: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_CpCCPYCRk4WBGrNs: "9c278f619b85b60d65573e80790a3ff261f8fa93", rn_2fFqZNGjQJPP4NZP: "16deb4ac30061245e49391edd23239bcce496e31", rn_36VMwrJj4RZdKzNW: "16deb4ac30061245e49391edd23239bcce496e31", rn_8kpKKFbwhNqj4Cqr: "16deb4ac30061245e49391edd23239bcce496e31", rn_8zWBKmgDc9hx4CK3: "16deb4ac30061245e49391edd23239bcce496e31", rn_FbRdhwTCpc7DWjnm: "16deb4ac30061245e49391edd23239bcce496e31", rn_QJ52dJK5NW9hggTD: "16deb4ac30061245e49391edd23239bcce496e31", rn_Sq2fy7Z3q2MqhcHG: "16deb4ac30061245e49391edd23239bcce496e31", rn_ZZr4qxKbjnNpBdyy: "16deb4ac30061245e49391edd23239bcce496e31", rn_j5XrhtCQfPKWPhD2: "16deb4ac30061245e49391edd23239bcce496e31", rn_k93GKYkdftTHjzBN: "16deb4ac30061245e49391edd23239bcce496e31", rn_psn4hthMvmKCtvhp: "16deb4ac30061245e49391edd23239bcce496e31", rn_sxwMg9Zskk85wQTm: "16deb4ac30061245e49391edd23239bcce496e31", rn_tFhjR4N3rFNHsdcP: "16deb4ac30061245e49391edd23239bcce496e31", rn_wfKfV9Hczhy3q8VN: "16deb4ac30061245e49391edd23239bcce496e31", rn_y3ZgBFFJ5wZKHTRR: "16deb4ac30061245e49391edd23239bcce496e31", rn_zN8SGycFZ2q9JbWX: "16deb4ac30061245e49391edd23239bcce496e31"}, // the EMBEDDED source.pinnedRef per note (G-D pinnedRef law) — prior generations keep their own commit-A provenance (pilot v33 7378f249 / wave-1 v34 7b80fbde / wave-2 v36 832d0f08 / wave-3 v37 9c278f61), wave-4 pins 16deb4ac
+    checks_feed: true, // written-kind G-D branch
+    figures_feed: true, // 141 cumulative figures (11 pilot + 38 wave-1 + 19 wave-2 + 29 wave-3 + 44 wave-4)
+    schemas: {
+      hub: "/home/z/my-project/scripts/bio-stageb4-v59-survivors/schema/hub-lesson-import.1.6.schema.json",
+      pkg: "/home/z/my-project/scripts/bio-stageb4-v59-survivors/schema/sme-question-package.1.5.schema.json",
+      hubRemote: "SME-GuidedLessons/integration/schema/hub-lesson-import.1.6.schema.json",
+      pkgRemote: "SME-GuidedLessons/integration/schema/sme-question-package.1.5.schema.json",
+    },
+    survivors: {
+      manifest: "/home/z/my-project/scripts/bio-stageb4-v59-survivors/hub-import-manifest-v59.json",
+      int3: "/home/z/my-project/scripts/bio-stageb4-v59-survivors/INT-3-transform-record-bio-stageb4-v59.json",
+    },
+    receipt: "/home/z/my-project/download/integration/HUB-IMPORT-RUN-20261215-bio-stageb4-v59.json",
+    identity: {"notes": 60,"lessons": 114,"checks": 1026,"keyPoints": 558,"distractors": 1710,"glossaryTerms": 207,"figures": 141,"figures_module_mapped": 137,"figures_note_level": 4,"workedExamples_populated": 2,"workedExamples_null": 58,"authored_chars_conserved": 588078},
+    artifact_count: 120,
+    note_count: 60,
+    wave_count: 5,
+    id_prefix: "igcse-biology",
+    manifest_min_bytes: 100,
+    package_schema: "sme-question-package/1.5",
+    targetSchemas: ["hub/lesson-import/1.6", "sme-question-package/1.5"],
+    landing: "additive", // 32 first issues + 88 identical-exists — the v59 rebase pins the prior 88 bytes == the live hub bytes (proven 88/88 sha-exact); the index re-issue carries the wave-4 rows
+    relFor(a) { return a.path; }, // v56+ manifest paths are integration-relative
+    pathFamily(a) {
+      return (
+        (a.kind === "hub-lesson-import-1.6" && a.path.startsWith("SME-GuidedLessons/integration/hub-import-1.6/")) ||
+        (a.kind === "sme-question-package" && a.path.startsWith("SME-GuidedLessons/integration/question-packages-1.3/"))
+      ) && !!a.path.split("/").pop();
+    },
+  },
 };
 
 const FEED_ID = process.env.FEED || "fullcorpus-v2";

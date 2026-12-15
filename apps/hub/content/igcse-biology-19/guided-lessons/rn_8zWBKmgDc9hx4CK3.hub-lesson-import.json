@@ -1,0 +1,133 @@
+{
+  "format": "hub/lesson-import/1.5",
+  "adapter": "guided-lesson-0.6--hub-lesson-import-1.5",
+  "source": {
+    "sourceFormat": "guided-lesson/0.6",
+    "noteId": "rn_8zWBKmgDc9hx4CK3",
+    "corpusVersion": "sme-revision-notes-igcse-biology-19-2026-09-17",
+    "sourceLayerSha256": "6d600410bde508de664bc351a56ea5bbbc976a22ac7caf8baa20e0a41e5c36d8",
+    "pinnedRef": "16deb4ac30061245e49391edd23239bcce496e31"
+  },
+  "lesson": {
+    "id": "igcse-biology::rn_8zWBKmgDc9hx4CK3",
+    "topicTitle": "Structure and functions in living organisms",
+    "subtopicTitle": "Nutrition",
+    "sourceUrl": "https://www.savemyexams.com/igcse/biology/edexcel/19/revision-notes/2-structure-and-function-in-living-organisms/nutrition/bile",
+    "specAnchors": [
+      {
+        "code": "2.30",
+        "text": "understand that bile is produced by the liver and stored in the gall bladder"
+      },
+      {
+        "code": "2.31",
+        "text": "understand the role of bile in neutralising stomach acid and emulsifying lipids"
+      }
+    ],
+    "primer": {
+      "text": "You have met the stomach's acid and the intestine's enzymes. This short lesson slots bile between them: where the liver makes it, where the gall bladder stores it, and the two jobs (neutralising acid and emulsifying fat) that let the small intestine's enzymes work best.",
+      "prerequisiteSubtopic": null
+    },
+    "modules": [
+      {
+        "id": "rn_8zWBKmgDc9hx4CK3::L1",
+        "title": "Bile: Made by the Liver, Working in the Gut",
+        "sourceHeadings": [
+          "Bile Production & Storage",
+          "The Role of Bile"
+        ],
+        "specRefs": [
+          "2.30",
+          "2.31"
+        ],
+        "opening": "Bile is an alkaline fluid (the liver makes it, the gall bladder stores it) until the small intestine needs it. There it does two jobs: neutralising the acidic chyme from the stomach, and emulsifying fat drops into tiny ones, multiplying the surface lipase can attack.",
+        "keyPoints": [
+          "Cells in the liver produce bile, an alkaline substance.",
+          "The gall bladder stores bile before release into the small intestine.",
+          "Bile neutralises hydrochloric acid arriving from the stomach.",
+          "Intestinal enzymes work best at a higher, more alkaline optimum pH.",
+          "Emulsification breaks large lipid drops into smaller ones with more surface area.",
+          "With alkaline conditions and extra surface, lipase converts lipid to glycerol and fatty acids faster."
+        ],
+        "depthLayers": {
+          "low": {
+            "restatement": "Liver makes it, gall bladder stores it, gut benefits twice.",
+            "analogy": "A delivery van: stocked at the depot (gall bladder), unloading where the work is (intestine).",
+            "examPointer": "Name both organs of production and storage — each carries a mark."
+          },
+          "medium": {
+            "restatement": "Bile's two roles are physical and chemical setup: neutralise the pH, then multiply the surface for enzymes.",
+            "analogy": "Preparing a workshop: clean the bench (neutralise), then spread out the parts (emulsify).",
+            "examPointer": "Remember emulsification is mechanical digestion — no bonds are broken."
+          }
+        },
+        "gatePolicy": {
+          "ratingsScale": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "continueDisabledUntilChoice": true,
+          "resumeWithoutReRate": true,
+          "postCheckRecalibration": true
+        },
+        "checkRefs": [
+          "rn_8zWBKmgDc9hx4CK3::L1::Q1",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q2",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q3",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q4",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q5",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q6",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q7",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q8",
+          "rn_8zWBKmgDc9hx4CK3::L1::Q9"
+        ],
+        "figureIds": [
+          "fig-01",
+          "fig-02"
+        ]
+      }
+    ],
+    "assets": {
+      "glossary": [
+        {
+          "term": "bile",
+          "definition": "The alkaline fluid made by the liver, stored in the gall bladder, that neutralises acid and emulsifies fat.",
+          "firstLesson": 1
+        },
+        {
+          "term": "emulsification",
+          "definition": "Breaking large lipid drops into many smaller ones, mechanical digestion that raises surface area.",
+          "firstLesson": 1
+        },
+        {
+          "term": "optimum pH",
+          "definition": "The acidity at which an enzyme works fastest; intestinal enzymes prefer alkaline conditions.",
+          "firstLesson": 1
+        }
+      ],
+      "workedExample": null
+    },
+    "figures": [
+      {
+        "id": "fig-01",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/8fc4d5042214-bile-production-and-secretion.png",
+        "alt": "Bile production and secretion",
+        "sourceHeading": "Bile Production & Storage",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      },
+      {
+        "id": "fig-02",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/e69d088f41a3-bile-and-emulsification.png",
+        "alt": "Bile and emulsification",
+        "sourceHeading": "The Role of Bile",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      }
+    ]
+  }
+}
