@@ -1,0 +1,275 @@
+{
+  "format": "hub-import-run-receipt/0.1",
+  "generated_at_utc": "2026-12-15T15:53:45Z",
+  "feed": "bio-stageb4-v59",
+  "adapter": "guided-lesson-0.7--hub-lesson-import-1.6",
+  "landing_law": "additive",
+  "generated_at_utc_note": "figures feed: declared revision of the 112 lesson artifacts (G-DELTA); additive-only law unchanged for everything else",
+  "operator_trace": "1a27a4596b8bfa05",
+  "operator_directive": "run the BIOLOGY-4BI1 stage-B wave-4 chain — import the igcse-biology-19 stage-B wave-4 tranche of record (the fourth register bucket of the frozen B4 partition: 16 levels-of-organisation + movement-of-substances + nutrition notes end-to-end at the 0.7/1.6 generation, register rows 44..59 0-based; 29 lessons / 261 checks = 145 MCQ + 58 recall + 29 explain-why + 29 application; 44 figures all module-mapped heading-unique; glossary 52; workedExamples 1 populated + 15 designed nulls) — biology-scope manifest v59 REBASED CUMULATIVE (the programme-level v-series continues: chemistry v1..v17 + v32 + v53/v56, physics v18..v31 + v54/v57, biology v33..v38 + v55/v58; 120 artifacts = 88 prior re-pinned byte-identical to the post-P3 bytes of record, 88/88 sha-exact vs the live hub tree, + 32 wave-4 first issues), resources chain a249487ce9 (commit A2 — the run-003 compression re-issue of the 16 wave-4 lesson wrappers: 16 prerequisite bridges + 28 module openers hand-authored into the [33,45]-word window, chunk law 0 violations) + ab60c3c754 (commit C2 — manifest v59 + INT-3-transform-record-bio-stageb4-v59 + the rebase record) with the pre-P3 v38 manifest superseded. Declared hub landing = 32/32 first issues + 88/88 identical-exists + the runner-owned guided-import.json re-issued with all 60 rows (pilot + waves 1..4). Operator directive of record: '(a) bio register W4' (zai-web session web-e79a3bd8, 2026-12-15) — trace 1a27a4596b8bfa05.",
+  "runner": {
+    "path": "apps/hub/scripts/import_guided/run_import.mjs",
+    "id": "hub-import-runner/1.0",
+    "runtime": "node v24.23.0"
+  },
+  "feed_config": {
+    "manifest": "hub-import-manifest-v59.json",
+    "manifest_version": 59,
+    "promo": {
+      "commit": "ab60c3c754f50c8504b91347f3d2530eadc9466c",
+      "tree": "9dd8d24d2f6aa8c36f1712c75b78d669cfbb6e76",
+      "parent": "a249487ce925e36ef8e6321889cb834befd57603",
+      "trace": "1a27a4596b8bfa05"
+    },
+    "promotion_pending": false,
+    "integration_branch": "(main ancestry)",
+    "artifact_pin": "16deb4ac30061245e49391edd23239bcce496e31",
+    "figures_feed": true,
+    "chunk_law": "enforce"
+  },
+  "gates": {
+    "P0": "promotion commit preflight (tree/parent/message/ancestry or declared pending promotion)",
+    "GA": "manifest integrity (format/version/kinds/counts/conservation/adapter/trace + survivor byte-identity + schemas byte-anchored)",
+    "GB": "120/120 fetched raw @ pinned commit, sha256+bytes exact",
+    "GC": "ajv draft-07 ×120 vs both target schemas",
+    "GCHUNK": "chunking law (enforce mode) — §5.2/§6 beat budgets, mandatory beats, §8 mappability + interaction cadence, via lib/guided-chunk-law.mjs (the renderer's own law module)",
+    "GD": "X ×60 — derived-ID grammar, checkRefs↔questions bidirectional 1:1 (1026 checks), pinned provenance, figure closure both ways (141 figures)",
+    "GE": "Φ — per-note stream anchors ×60 vs the feed's INT-3 record; wave subtotals ×5; grand stream vs manifest; legacy-anchor equality ×60 (figures carried no prose)",
+    "LAND": "byte-exact atomic landing (additive law) — additive-only, divergent overwrite aborts",
+    "GV": "cold re-read ×120; closing identity re-derived from disk; loader rel-shape probe; static-build pickup; idempotence 120/120; figure counts re-derived from disk"
+  },
+  "gate_results": [
+    {
+      "stage": "P0",
+      "name": "promotion commit resolves",
+      "ok": true,
+      "detail": "ab60c3c754f50c8504b91347f3d2530eadc9466c"
+    },
+    {
+      "stage": "P0",
+      "name": "tree matches promotion receipt",
+      "ok": true,
+      "detail": "tree=9dd8d24d2f6aa8c36f1712c75b78d669cfbb6e76"
+    },
+    {
+      "stage": "P0",
+      "name": "parent matches promotion receipt",
+      "ok": true,
+      "detail": "parent=a249487ce925e36ef8e6321889cb834befd57603"
+    },
+    {
+      "stage": "P0",
+      "name": "message carries promotion trace",
+      "ok": true,
+      "detail": "guided(BIOLOGY-4BI1 stage-B wave 4 rebase): commit C — REBASED CUMULATIVE hub-import-manif"
+    },
+    {
+      "stage": "P0",
+      "name": "promotion commit remains main ancestor",
+      "ok": true,
+      "detail": "status=identical behind_by=0"
+    },
+    {
+      "stage": "G-A",
+      "name": "manifest fetched @ promotion commit",
+      "ok": true,
+      "detail": "41125B"
+    },
+    {
+      "stage": "G-A",
+      "name": "manifest byte-identical to lane survivor",
+      "ok": true,
+      "detail": "remote 8957659f7e07 vs survivor 8957659f7e07"
+    },
+    {
+      "stage": "G-A",
+      "name": "format hub-import-manifest/1.0",
+      "ok": true,
+      "detail": "hub-import-manifest/1.0"
+    },
+    {
+      "stage": "G-A",
+      "name": "manifest_version 59",
+      "ok": true,
+      "detail": "59"
+    },
+    {
+      "stage": "G-A",
+      "name": "120 artifacts listed",
+      "ok": true,
+      "detail": "120"
+    },
+    {
+      "stage": "G-A",
+      "name": "kinds 120/120 (feed census)",
+      "ok": true,
+      "detail": "{\"hub-lesson-import-1.6\":60,\"sme-question-package\":60}"
+    },
+    {
+      "stage": "G-A",
+      "name": "counts == closing identity",
+      "ok": true,
+      "detail": "{\"notes\":60,\"lessons\":114,\"checks\":1026,\"keyPoints\":558,\"distractors\":1710,\"glossaryTerms\":207,\"figures\":141,\"figures_module_mapped\":137,\"figures_note_level\":4,\"workedExamples_populated\":2,\"workedExamples_null\":58,\"authored_chars_conserved\":588078}"
+    },
+    {
+      "stage": "G-A",
+      "name": "conservation block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stage": "G-A",
+      "name": "adapter of record",
+      "ok": true,
+      "detail": "guided-lesson-0.7--hub-lesson-import-1.6"
+    },
+    {
+      "stage": "G-A",
+      "name": "manifest carries promotion operator trace",
+      "ok": true,
+      "detail": "1a27a4596b8bfa05"
+    },
+    {
+      "stage": "G-A",
+      "name": "artifact paths conform to the feed's path-map families",
+      "ok": true,
+      "detail": "120 conform"
+    },
+    {
+      "stage": "G-A",
+      "name": "hub schema byte-identical to survivor",
+      "ok": true,
+      "detail": "12230B"
+    },
+    {
+      "stage": "G-A",
+      "name": "package schema byte-identical to survivor",
+      "ok": true,
+      "detail": "8095B"
+    },
+    {
+      "stage": "G-B",
+      "name": "120/120 artifacts fetched + sha256/bytes exact",
+      "ok": true,
+      "detail": "all exact"
+    },
+    {
+      "stage": "G-C",
+      "name": "ajv draft-07 ×120 (guided-lesson-0.7--hub-lesson-import-1.6 + sme-question-package/1.5)",
+      "ok": true,
+      "detail": "all pass"
+    },
+    {
+      "stage": "G-CHUNK",
+      "name": "chunking law (enforce mode) — §5.2/§6 beat budgets + mandatory beats + §8 mappability/cadence",
+      "ok": true,
+      "detail": "0 violations — chunked to law (745/1026 checks interleaved, 190 interaction checks)"
+    },
+    {
+      "stage": "G-D",
+      "name": "X ×60: grammar + checkRefs↔questions + figure closure + provenance",
+      "ok": true,
+      "detail": "1026 checks + 141 figures resolve"
+    },
+    {
+      "stage": "G-E",
+      "name": "per-note stream anchors ×60 (sha256 + chars)",
+      "ok": true,
+      "detail": "all conserved"
+    },
+    {
+      "stage": "G-E",
+      "name": "wave stream subtotals ×5 vs manifest",
+      "ok": true,
+      "detail": "all match"
+    },
+    {
+      "stage": "G-E",
+      "name": "grand stream vs manifest",
+      "ok": true,
+      "detail": "588078 chars df5cba7b4db8"
+    },
+    {
+      "stage": "LAND",
+      "name": "120 artifacts landed byte-exact (additive law)",
+      "ok": true,
+      "detail": "32 written, 0 revised, 88 already identical"
+    },
+    {
+      "stage": "LAND",
+      "name": "guided-import.json index landed (runner-owned, re-issued)",
+      "ok": true,
+      "detail": "36325B"
+    },
+    {
+      "stage": "G-V",
+      "name": "cold re-read ×120 byte-identical vs manifest sha",
+      "ok": true,
+      "detail": "disk == fetched bytes"
+    },
+    {
+      "stage": "G-V",
+      "name": "closing identity re-derived from disk",
+      "ok": true,
+      "detail": "{\"notes\":60,\"lessons\":114,\"checks\":1026,\"keyPoints\":558,\"distractors\":1710,\"glossaryTerms\":207}"
+    },
+    {
+      "stage": "G-V",
+      "name": "figure counts re-derived from disk",
+      "ok": true,
+      "detail": "{\"figures\":141,\"moduleMapped\":137,\"noteLevel\":4,\"modulesWithFigures\":88}"
+    },
+    {
+      "stage": "G-V",
+      "name": "loader rel-shape probe (content/<rel>)",
+      "ok": true,
+      "detail": "igcse-biology-19/guided-lessons/rn_qRXSsjyzyZsJnc7k.hub-lesson-import.json , igcse-biology-19/guided-questions/rn_qRXSsjyzyZsJnc7k.sme-question-package.json , igcse-biology-19/guided-import.json"
+    },
+    {
+      "stage": "G-V",
+      "name": "static build copies content/ recursively (cpSync recursive in build_corpus_static.mjs)",
+      "ok": true,
+      "detail": "whole-tree copy — new guided-* subdirs publish with the next build"
+    },
+    {
+      "stage": "G-V",
+      "name": "idempotence re-landing 120/120 identical-exists",
+      "ok": true,
+      "detail": "120/120"
+    }
+  ],
+  "landing": {
+    "hub_tree": "/home/z/my-project/syllabai-v2/apps/hub",
+    "pack": "content/igcse-biology-19/",
+    "lessons_dir": "guided-lessons/ (60 files)",
+    "questions_dir": "guided-questions/ (60 files)",
+    "index": "guided-import.json (guided-import-index/1.0)",
+    "files_written": 32,
+    "files_revised": 0,
+    "files_already_identical": 88,
+    "bytes_landed": 1592182
+  },
+  "counts_landed": {
+    "notes": 60,
+    "lessons": 114,
+    "checks": 1026,
+    "keyPoints": 558,
+    "distractors": 1710,
+    "glossaryTerms": 207
+  },
+  "figures_landed": {
+    "figures": 141,
+    "moduleMapped": 137,
+    "noteLevel": 4,
+    "modulesWithFigures": 88
+  },
+  "conservation_recomputed": {
+    "authored_chars": 588078,
+    "authored_stream_sha256": "df5cba7b4db8a5b8e166a9658488cc019aa8aeaeb8a62a53bc3ce67ad6cd2def"
+  },
+  "next_operator_gated": [
+    "commit the hub tree addition (runner + content/igcse-biology-19/guided-*) per standing convention — push auto-bakes the hub (git-linked law)",
+    "hub PR (atomic): FEED runner + TS optional fields + renderer figure cards + revised artifacts + re-issued guided-import.json; merges only after resources PR #207"
+  ],
+  "duration_ms": 10871
+}

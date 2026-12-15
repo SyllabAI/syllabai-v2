@@ -1,0 +1,139 @@
+{
+  "format": "hub/lesson-import/1.5",
+  "adapter": "guided-lesson-0.6--hub-lesson-import-1.5",
+  "source": {
+    "sourceFormat": "guided-lesson/0.6",
+    "noteId": "rn_psn4hthMvmKCtvhp",
+    "corpusVersion": "sme-revision-notes-igcse-biology-19-2026-09-17",
+    "sourceLayerSha256": "0d5c22d6f88a4adfba699ccc50b4ecf3934133f07845784f057bf04688bfa9e0",
+    "pinnedRef": "16deb4ac30061245e49391edd23239bcce496e31"
+  },
+  "lesson": {
+    "id": "igcse-biology::rn_psn4hthMvmKCtvhp",
+    "topicTitle": "Structure and functions in living organisms",
+    "subtopicTitle": "Movement of Substances into and out of Cells",
+    "sourceUrl": "https://www.savemyexams.com/igcse/biology/edexcel/19/revision-notes/2-structure-and-function-in-living-organisms/movement-of-substances-into-and-out-of-cells/factors-affecting-the-rate-of-movement-of-substances",
+    "specAnchors": [
+      {
+        "code": "2.16",
+        "text": "understand how factors affect the rate of movement of substances into and out of cells, including the effects of surface area to volume ratio, distance, temperature and concentration gradient"
+      }
+    ],
+    "primer": {
+      "text": "You know substances slip into and out of cells by diffusion, and distance between two points matters. This lesson turns that intuition into the four measurable factors (surface-to-volume balance, travel distance, warmth, the gradient's steepness) that set the speed of exchange in any cell.",
+      "prerequisiteSubtopic": null
+    },
+    "modules": [
+      {
+        "id": "rn_psn4hthMvmKCtvhp::L1",
+        "title": "Four Factors That Set the Rate",
+        "sourceHeadings": [
+          "Factors that Influence Diffusion",
+          "Surface area to volume ratio"
+        ],
+        "specRefs": [
+          "2.16"
+        ],
+        "opening": "The speed at which substances cross cell boundaries is not fixed: four factors set it. A larger surface over a given volume speeds exchange, a shorter distance helps, warmer particles move faster, a steeper concentration difference pushes harder. Big organisms answer with special exchange surfaces.",
+        "keyPoints": [
+          "As a cell or organism grows larger, its surface area to volume ratio falls.",
+          "Specialised exchange surfaces such as alveoli and villi restore the area lost to size.",
+          "Root hair cells and ileum lining cells show surface-increasing adaptations.",
+          "The shorter the distance molecules must travel, the faster diffusion completes.",
+          "Higher temperature raises kinetic energy, so particles cross the membrane sooner.",
+          "A steeper concentration difference across the membrane speeds the crossing."
+        ],
+        "depthLayers": {
+          "low": {
+            "restatement": "More area, less distance, more heat, bigger gap: all four speed diffusion up.",
+            "analogy": "A wide, short, warm slide between two crowded and empty rooms.",
+            "examPointer": "Learn the four factors as a list — questions ask you to name them all."
+          },
+          "medium": {
+            "restatement": "Each factor works through collision geometry: area sets how many doors, distance the corridor length, temperature the walking speed, gradient the crowd pressure.",
+            "analogy": "Shoppers entering a mall through many wide doors on a cold-short path during a sale.",
+            "examPointer": "Link each factor to one named adaptation — folded intestine, one-cell-thick walls."
+          }
+        },
+        "gatePolicy": {
+          "ratingsScale": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "continueDisabledUntilChoice": true,
+          "resumeWithoutReRate": true,
+          "postCheckRecalibration": true
+        },
+        "checkRefs": [
+          "rn_psn4hthMvmKCtvhp::L1::Q1",
+          "rn_psn4hthMvmKCtvhp::L1::Q2",
+          "rn_psn4hthMvmKCtvhp::L1::Q3",
+          "rn_psn4hthMvmKCtvhp::L1::Q4",
+          "rn_psn4hthMvmKCtvhp::L1::Q5",
+          "rn_psn4hthMvmKCtvhp::L1::Q6",
+          "rn_psn4hthMvmKCtvhp::L1::Q7",
+          "rn_psn4hthMvmKCtvhp::L1::Q8",
+          "rn_psn4hthMvmKCtvhp::L1::Q9"
+        ],
+        "figureIds": [
+          "fig-01",
+          "fig-02",
+          "fig-03"
+        ]
+      }
+    ],
+    "assets": {
+      "glossary": [
+        {
+          "term": "surface area to volume ratio",
+          "definition": "The comparison between exchange surface and body volume; it falls as size grows.",
+          "firstLesson": 1
+        },
+        {
+          "term": "diffusion distance",
+          "definition": "How far particles must travel to cross an exchange boundary; shorter is faster.",
+          "firstLesson": 1
+        },
+        {
+          "term": "exchange surface",
+          "definition": "A specialised area, such as alveoli or villi, where diffusion happens at high rate.",
+          "firstLesson": 1
+        }
+      ],
+      "workedExample": null
+    },
+    "figures": [
+      {
+        "id": "fig-01",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/1eaecdb9cede-cell-adaptations-for-diffusion.png",
+        "alt": "Cell Adaptations for Diffusion, IGCSE & GCSE Biology revision notes",
+        "sourceHeading": "Surface area to volume ratio",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      },
+      {
+        "id": "fig-02",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/1769c0571898-the-highly-folded-surface-of-the-small-intestine.png",
+        "alt": "The highly folded surface of the small intestine increases its surface area, IGCSE & GCSE Biology revision notes",
+        "sourceHeading": "Surface area to volume ratio",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      },
+      {
+        "id": "fig-03",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/73dd8796f296-sa-v-ratio-calculation.png",
+        "alt": "SA V ratio calculation, downloadable IGCSE & GCSE Biology revision notes",
+        "sourceHeading": "Surface area to volume ratio",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      }
+    ]
+  }
+}

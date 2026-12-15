@@ -1,16 +1,16 @@
 {
   "format": "guided-import-index/1.0",
-  "runner": "apps/hub/scripts/import_guided/run_import.mjs (hub-import-runner/1.0, FEED=p3-compression-bio-v58)",
-  "imported_at_utc": "2026-11-20T06:29:36Z",
-  "operator_trace": "a7d483b00dfcd098f78245352f0ff1e3",
+  "runner": "apps/hub/scripts/import_guided/run_import.mjs (hub-import-runner/1.0, FEED=bio-stageb4-v59)",
+  "imported_at_utc": "2026-12-15T15:53:45Z",
+  "operator_trace": "1a27a4596b8bfa05",
   "upstream": {
     "repo": "SyllabAI/syllabai-resources",
     "namespace": "integration/",
-    "commit": "ea2b1005d3ebd5579e68b84e622fa4c1729091f6",
-    "manifest": "hub-import-manifest-v58.json",
-    "manifest_sha256": "de784bdc184fc1ef878325639e128bd48f1b935482c5ac5f3df5feeda4287bb7",
-    "manifest_version": 58,
-    "int0_pin": "ed529fccf5d6dcbd10c01797a78e105996ec4df5",
+    "commit": "ab60c3c754f50c8504b91347f3d2530eadc9466c",
+    "manifest": "hub-import-manifest-v59.json",
+    "manifest_sha256": "8957659f7e07cfc0f03c88fc03226bf1d18e67b51a52a5caa65ece117af9b75f",
+    "manifest_version": 59,
+    "int0_pin": "16deb4ac30061245e49391edd23239bcce496e31",
     "adapter": "guided-lesson-0.7--hub-lesson-import-1.6"
   },
   "target_schemas": [
@@ -18,30 +18,30 @@
     "sme-question-package/1.5"
   ],
   "counts": {
-    "notes": 44,
-    "lessons": 85,
-    "checks": 765,
-    "keyPoints": 400,
-    "distractors": 1275,
-    "glossaryTerms": 155,
-    "figures": 97,
-    "figures_module_mapped": 93,
+    "notes": 60,
+    "lessons": 114,
+    "checks": 1026,
+    "keyPoints": 558,
+    "distractors": 1710,
+    "glossaryTerms": 207,
+    "figures": 141,
+    "figures_module_mapped": 137,
     "figures_note_level": 4,
-    "workedExamples_populated": 1,
-    "workedExamples_null": 43,
-    "authored_chars_conserved": 443914
+    "workedExamples_populated": 2,
+    "workedExamples_null": 58,
+    "authored_chars_conserved": 588078
   },
   "conservation": {
-    "authored_stream_sha256": "9f295ad242a50cac168de0173b294282d972499f7e797749ad41f96313c9c3da",
-    "authored_chars": 443914
+    "authored_stream_sha256": "df5cba7b4db8a5b8e166a9658488cc019aa8aeaeb8a62a53bc3ce67ad6cd2def",
+    "authored_chars": 588078
   },
   "landing": {
     "lessons_rel": "igcse-biology-19/guided-lessons",
     "questions_rel": "igcse-biology-19/guided-questions",
-    "lesson_files": 44,
-    "question_files": 44,
+    "lesson_files": 60,
+    "question_files": 60,
     "byte_exact": true,
-    "additive_only": false
+    "additive_only": true
   },
   "notes": [
     {
@@ -483,6 +483,166 @@
       "packageSha256": "b73d022920df9844f8cfa234f21f99998035739b4b9675c9b4cc7c1e133ca9a1",
       "streamSha256": "3414f44dac28a818a9d60bec5d054f6a6aba04cb47f8726ae2cb3f8a1e417062",
       "streamChars": 9344
+    },
+    {
+      "noteId": "rn_tFhjR4N3rFNHsdcP",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_tFhjR4N3rFNHsdcP.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_tFhjR4N3rFNHsdcP.sme-question-package.json",
+      "lessonSha256": "16f60f474cd2a8244b39d0c9237c7b2c994a164b61868955e0a4ee775e49d72c",
+      "packageSha256": "a13589ba40c598be7e5bf511ab901f9a14bd8a50eaaf2a2d0ce2edb0a42a55ae",
+      "streamSha256": "6e6fb3015372c88ee905014465a63479538b37245e89cac0ae19658c8c4799a0",
+      "streamChars": 10849
+    },
+    {
+      "noteId": "rn_y3ZgBFFJ5wZKHTRR",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_y3ZgBFFJ5wZKHTRR.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_y3ZgBFFJ5wZKHTRR.sme-question-package.json",
+      "lessonSha256": "961177304e449c7a22baa4abd6069f105d60d184991139d7ba860c91af611d80",
+      "packageSha256": "416ec8ab5cc77813e12c2adfd5875a7b4ac330666e063298da47a71b52493411",
+      "streamSha256": "1f43d0aaf063a20aa1e48cb37a26f3113892f553ab042b92b72a149fe6b84509",
+      "streamChars": 15373
+    },
+    {
+      "noteId": "rn_psn4hthMvmKCtvhp",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_psn4hthMvmKCtvhp.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_psn4hthMvmKCtvhp.sme-question-package.json",
+      "lessonSha256": "876525622e6f8fc35c68e88ccd6b3488841a4ca035fc468db0f0eb65885ab981",
+      "packageSha256": "4ea36f465d52be81c98a15bcd8268eacd57a26b9e6782ed05cb8700db9ca012f",
+      "streamSha256": "541ac45976a6d95ac93d4c5caf11c6d36ec56217529f5c4b6994a033eb472374",
+      "streamChars": 5984
+    },
+    {
+      "noteId": "rn_QJ52dJK5NW9hggTD",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_QJ52dJK5NW9hggTD.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_QJ52dJK5NW9hggTD.sme-question-package.json",
+      "lessonSha256": "66b957c0f9ee9b82590df85706cbbf06669aaa225b32f80c0de9fd9be1e7213b",
+      "packageSha256": "6238a8d6bd5053455025d9983d310aef0d1f32ebd8f0fab666cd74d3f2ef9040",
+      "streamSha256": "25af5dd678a1606c57f1e5343716b7d48760bd2504e33151cbb76d7c2dbbb316",
+      "streamChars": 14678
+    },
+    {
+      "noteId": "rn_zN8SGycFZ2q9JbWX",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_zN8SGycFZ2q9JbWX.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_zN8SGycFZ2q9JbWX.sme-question-package.json",
+      "lessonSha256": "d132a615c9e09f0a0e87fd7540d8660c0d8d8f1dd3afb6d7327f5f6e3b43ab53",
+      "packageSha256": "2cc55fa9e20a9d0b10f4c5abdc3c42dd828c85bde0cb71e97116bb30dd36c948",
+      "streamSha256": "d979fbeb1cfcdfa9a37f744986a8dc67dc6a981dd1771a16466b4b98af58a441",
+      "streamChars": 9963
+    },
+    {
+      "noteId": "rn_8zWBKmgDc9hx4CK3",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_8zWBKmgDc9hx4CK3.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_8zWBKmgDc9hx4CK3.sme-question-package.json",
+      "lessonSha256": "03b81a55d16fe288d924fe91146f39a0ca959a7bcdfde405415b581b9b860b4b",
+      "packageSha256": "16fd11078e91928feed58f7d6e4853dda7d112316e79f8eee29383d7560779b1",
+      "streamSha256": "8059138348fba2963373f00ee755ec24cece31ca1c049d0c013595bb0378f23c",
+      "streamChars": 5311
+    },
+    {
+      "noteId": "rn_2fFqZNGjQJPP4NZP",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_2fFqZNGjQJPP4NZP.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_2fFqZNGjQJPP4NZP.sme-question-package.json",
+      "lessonSha256": "61f784a67d241351046d8cc5ed236a7c92be17a945fb22ca1b3f5552f2271312",
+      "packageSha256": "34c96fa23651e9b263779813653800132e91eb17de99a2600553467f03a56505",
+      "streamSha256": "8e092d451886ebd75cd9e6b6cb2bb1a6ae76087fec97a1e1e769b811b28b52d9",
+      "streamChars": 14231
+    },
+    {
+      "noteId": "rn_Sq2fy7Z3q2MqhcHG",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_Sq2fy7Z3q2MqhcHG.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_Sq2fy7Z3q2MqhcHG.sme-question-package.json",
+      "lessonSha256": "5921f53260649aa900a3f111c06708ad126ff5a4f0d66bfcdb24b2866f6b4036",
+      "packageSha256": "8f315e7aa8a43dfc1d226df1a096cc62defc2327c3e6fe20ef8267c0546fede2",
+      "streamSha256": "75af587ceee66685ff3510aa1b06e7a8d367b0cff8a85e94c443e2a9ef5be5b6",
+      "streamChars": 5071
+    },
+    {
+      "noteId": "rn_8kpKKFbwhNqj4Cqr",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_8kpKKFbwhNqj4Cqr.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_8kpKKFbwhNqj4Cqr.sme-question-package.json",
+      "lessonSha256": "30092dc6fba2e13bdf6e01075c6b6d213650a5807fba0ffccc6ba1580e4cfa91",
+      "packageSha256": "3077f0a5207e42eb46106246a7acf50d9a5f56cf623f58dd046e658e53423a42",
+      "streamSha256": "4fd83b0cac7cde57e3ad9491d009ca82a52c4c181a398b41145bc690b5856a99",
+      "streamChars": 5025
+    },
+    {
+      "noteId": "rn_wfKfV9Hczhy3q8VN",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_wfKfV9Hczhy3q8VN.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_wfKfV9Hczhy3q8VN.sme-question-package.json",
+      "lessonSha256": "24b1213780c9a26c27f5a95c42fbc3008e3ee54952412f4a9b63f6f212de4453",
+      "packageSha256": "c227a28bf96d783d2dd87bc1da1bcef608cae060fe826c1961d55ffb59cc9e76",
+      "streamSha256": "d958ff9dc51a5bf28e7c2b15b8bcd3c31156d46d2701b3e11a04e57a493d016a",
+      "streamChars": 4822
+    },
+    {
+      "noteId": "rn_FbRdhwTCpc7DWjnm",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_FbRdhwTCpc7DWjnm.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_FbRdhwTCpc7DWjnm.sme-question-package.json",
+      "lessonSha256": "d7a466e72d9c417e78e516662fb0f16ca175c11794ae5c0e1160e1d6c1496d2d",
+      "packageSha256": "220616782422f5367dab9d805628eb6bdd98fb35bbda19b8537980600853cc23",
+      "streamSha256": "47c15166b9419f288bb3072105413e173357b6be3190b3daf825e9457ece5b51",
+      "streamChars": 5194
+    },
+    {
+      "noteId": "rn_36VMwrJj4RZdKzNW",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_36VMwrJj4RZdKzNW.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_36VMwrJj4RZdKzNW.sme-question-package.json",
+      "lessonSha256": "3d12fce87df4729785275898ee48ba419e6889e65a0dfa4715352c9496213a83",
+      "packageSha256": "91f15ee6baa3d832352facdd3f30f53c622bf590146b34065ee9ec01ae8ada36",
+      "streamSha256": "f8626720d6c05cd4eef6252d99367951928e075f0148fe46ac80c936f35ea140",
+      "streamChars": 5422
+    },
+    {
+      "noteId": "rn_k93GKYkdftTHjzBN",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_k93GKYkdftTHjzBN.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_k93GKYkdftTHjzBN.sme-question-package.json",
+      "lessonSha256": "04b8c731a4f3ecb12f7a7f81674278c1f1cabc54c46bead754bb4047ee2b0f01",
+      "packageSha256": "6ff4fcb70cbcadf9ae5db7b629ddb9536dee6109579a0414b159820b8ff72018",
+      "streamSha256": "7350f4087cc49ece58cbe5c30e84315901ee3cbb2ef4d0193f77427894fbabf1",
+      "streamChars": 14198
+    },
+    {
+      "noteId": "rn_j5XrhtCQfPKWPhD2",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_j5XrhtCQfPKWPhD2.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_j5XrhtCQfPKWPhD2.sme-question-package.json",
+      "lessonSha256": "8878d9d0bc975af9aa4d960ca9f7f25cfa3062314553e3b92b5837bf1f0f7993",
+      "packageSha256": "f1d17c269fb5529e95422b3399071a86c139e638fda39cb6835e5a4d022919e4",
+      "streamSha256": "ef64f2766c5ed76203366ed54964dc86a90251c7aac6557cbef9ae90b042504a",
+      "streamChars": 9325
+    },
+    {
+      "noteId": "rn_sxwMg9Zskk85wQTm",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_sxwMg9Zskk85wQTm.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_sxwMg9Zskk85wQTm.sme-question-package.json",
+      "lessonSha256": "2806ce98098bb44c2efd18b110424c928a266eac7532d7f03f06298ce332785a",
+      "packageSha256": "cacbe8cb421840cbc55924649c0a52d917d63376b236af468b1a28ae04198a42",
+      "streamSha256": "d393190871f181d0c01884390a683fe8182c8dd29c5da817ba539b119610da4d",
+      "streamChars": 9425
+    },
+    {
+      "noteId": "rn_ZZr4qxKbjnNpBdyy",
+      "wave": "bio-stageb4",
+      "lessonPath": "igcse-biology-19/guided-lessons/rn_ZZr4qxKbjnNpBdyy.hub-lesson-import.json",
+      "packagePath": "igcse-biology-19/guided-questions/rn_ZZr4qxKbjnNpBdyy.sme-question-package.json",
+      "lessonSha256": "a568097ba3be8402b754c39f1d337898db1eb4e81c03b55688d0f65731b17dc2",
+      "packageSha256": "d38a85b645631813c74aa92db7f21b7f9a2efcb5319d791ee9d110614a6157dd",
+      "streamSha256": "5c0a9aef5d4754eb21bdf566d87700041245464ac2c7a4250baab5a1c4087956",
+      "streamChars": 9293
     }
   ]
 }

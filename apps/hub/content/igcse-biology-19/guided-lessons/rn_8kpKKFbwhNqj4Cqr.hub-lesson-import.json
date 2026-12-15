@@ -1,0 +1,117 @@
+{
+  "format": "hub/lesson-import/1.5",
+  "adapter": "guided-lesson-0.6--hub-lesson-import-1.5",
+  "source": {
+    "sourceFormat": "guided-lesson/0.6",
+    "noteId": "rn_8kpKKFbwhNqj4Cqr",
+    "corpusVersion": "sme-revision-notes-igcse-biology-19-2026-09-17",
+    "sourceLayerSha256": "5d5bbd6906dffb577dc00c7c9a80f7498c112c23a316a994f1992cbe6d1344f9",
+    "pinnedRef": "16deb4ac30061245e49391edd23239bcce496e31"
+  },
+  "lesson": {
+    "id": "igcse-biology::rn_8kpKKFbwhNqj4Cqr",
+    "topicTitle": "Structure and functions in living organisms",
+    "subtopicTitle": "Nutrition",
+    "sourceUrl": "https://www.savemyexams.com/igcse/biology/edexcel/19/revision-notes/2-structure-and-function-in-living-organisms/nutrition/leaf-structure-and-adaptations",
+    "specAnchors": [
+      {
+        "code": "2.21",
+        "text": "describe the structure of the leaf and explain how it is adapted for photosynthesis"
+      }
+    ],
+    "primer": {
+      "text": "You know leaves are a plant's food factories, and you have met photosynthesis's inputs and outputs. This lesson opens the factory floor: each tissue layer, what it does, and how the stacked design (waxy cuticle to stomata) turns the leaf into an efficient photosynthesising machine.",
+      "prerequisiteSubtopic": null
+    },
+    "modules": [
+      {
+        "id": "rn_8kpKKFbwhNqj4Cqr::L1",
+        "title": "Leaf Layers and Their Adaptations",
+        "sourceHeadings": [
+          "Leaf Structure",
+          "Leaf structures table"
+        ],
+        "specRefs": [
+          "2.21"
+        ],
+        "opening": "A leaf is built in layers, each pulling its weight: waxy cuticle and epidermis protect without blocking light, packed palisade mesophyll catches the most sun, spongy mesophyll circulates air for gas exchange, stomata and veins handle entry, exit and delivery — every structure serving photosynthesis.",
+        "keyPoints": [
+          "The wax cuticle protects the leaf on both sides while preventing water loss.",
+          "The upper epidermis is thin and transparent, letting light reach the palisade layer.",
+          "Palisade mesophyll cells are column-shaped and packed with chloroplasts for maximum absorption.",
+          "Spongy mesophyll holds air spaces that raise the surface area for gas diffusion.",
+          "Guard cells open and close the stomata to admit carbon dioxide and release oxygen.",
+          "Xylem delivers water and phloem carries sucrose and amino acids to and from the leaf."
+        ],
+        "depthLayers": {
+          "low": {
+            "restatement": "Protect, catch light, exchange gases, deliver supplies: the four jobs of the layers.",
+            "analogy": "A greenhouse: glass roof, sun-catching plants, vents and a water line.",
+            "examPointer": "Reproduce the structures table row by row; each structure-function pair is a mark."
+          },
+          "medium": {
+            "restatement": "The layering is a trade-off solved in order: protection first, light capture next, gas logistics underneath.",
+            "analogy": "A well-run shopfront: window, display, storeroom and loading bay.",
+            "examPointer": "Link each adaptation explicitly to photosynthesis when asked why."
+          }
+        },
+        "gatePolicy": {
+          "ratingsScale": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "continueDisabledUntilChoice": true,
+          "resumeWithoutReRate": true,
+          "postCheckRecalibration": true
+        },
+        "checkRefs": [
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q1",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q2",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q3",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q4",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q5",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q6",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q7",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q8",
+          "rn_8kpKKFbwhNqj4Cqr::L1::Q9"
+        ],
+        "figureIds": [
+          "fig-01"
+        ]
+      }
+    ],
+    "assets": {
+      "glossary": [
+        {
+          "term": "palisade mesophyll",
+          "definition": "The chloroplast-packed column-cell layer that catches most incoming light.",
+          "firstLesson": 1
+        },
+        {
+          "term": "stomata",
+          "definition": "Pores, mostly on the leaf underside, where gas exchange and water evaporation occur.",
+          "firstLesson": 1
+        },
+        {
+          "term": "vascular bundle",
+          "definition": "The xylem-and-phloem strand that transports substances to and from the leaf.",
+          "firstLesson": 1
+        }
+      ],
+      "workedExample": null
+    },
+    "figures": [
+      {
+        "id": "fig-01",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/935c71bac32a-17809-leaf-structure.png",
+        "alt": "Cross-section diagram of a leaf showing upper and lower epidermis, wax cuticle, palisade and spongy mesophyll, chloroplasts, air space, and vascular bundle.",
+        "sourceHeading": "Leaf structures table",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      }
+    ]
+  }
+}

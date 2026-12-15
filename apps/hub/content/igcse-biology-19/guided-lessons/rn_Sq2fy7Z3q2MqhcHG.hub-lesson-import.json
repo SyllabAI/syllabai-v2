@@ -1,0 +1,116 @@
+{
+  "format": "hub/lesson-import/1.5",
+  "adapter": "guided-lesson-0.6--hub-lesson-import-1.5",
+  "source": {
+    "sourceFormat": "guided-lesson/0.6",
+    "noteId": "rn_Sq2fy7Z3q2MqhcHG",
+    "corpusVersion": "sme-revision-notes-igcse-biology-19-2026-09-17",
+    "sourceLayerSha256": "962b0d3bf2ba1514f4174341dbbf93d7c5bfb6c7eda8c171ef2169824523bd7b",
+    "pinnedRef": "16deb4ac30061245e49391edd23239bcce496e31"
+  },
+  "lesson": {
+    "id": "igcse-biology::rn_Sq2fy7Z3q2MqhcHG",
+    "topicTitle": "Structure and functions in living organisms",
+    "subtopicTitle": "Nutrition",
+    "sourceUrl": "https://www.savemyexams.com/igcse/biology/edexcel/19/revision-notes/2-structure-and-function-in-living-organisms/nutrition/human-alimentary-canal-structure-and-function",
+    "specAnchors": [
+      {
+        "code": "2.27",
+        "text": "describe the structure and function of the human alimentary canal, including the mouth, oesophagus, stomach, small intestine (duodenum and ileum), large intestine (colon and rectum) and pancreas"
+      }
+    ],
+    "primer": {
+      "text": "You have followed food from mouth to stomach already. This lesson maps the whole alimentary canal (mouth, oesophagus, stomach, small and large intestine) and adds the accessory organs, liver, gall bladder and pancreas, whose secretions do much of the real chemistry along the way.",
+      "prerequisiteSubtopic": null
+    },
+    "modules": [
+      {
+        "id": "rn_Sq2fy7Z3q2MqhcHG::L1",
+        "title": "The Canal and Its Accessory Organs",
+        "sourceHeadings": [
+          "The Structure & Function of the Alimentary Canal",
+          "Alimentary canal and accessory structures table"
+        ],
+        "specRefs": [
+          "2.27"
+        ],
+        "opening": "The alimentary canal is one tube from mouth to anus: the mouth ingests food, the oesophagus delivers it, the stomach churns and acidifies, the small intestine digests and absorbs, the large intestine dries the remains, and accessory organs' secretions run the chemistry.",
+        "keyPoints": [
+          "The canal is a continuous tube running from mouth to anus.",
+          "Each region — mouth, oesophagus, stomach, small intestine, large intestine — has a distinct function.",
+          "The liver, gall bladder and pancreas are accessory structures aiding digestion.",
+          "The small intestine carries out most digestion and absorption.",
+          "The large intestine absorbs remaining water from the undigested residue."
+        ],
+        "depthLayers": {
+          "low": {
+            "restatement": "One tube, five stations, three helper organs alongside.",
+            "analogy": "A factory line with stations and off-line supply rooms.",
+            "examPointer": "Learn the canal's regions in order; sequence questions are common."
+          },
+          "medium": {
+            "restatement": "Mechanical work happens early, chemical digestion and absorption peak in the small intestine, and water recovery ends the trip.",
+            "analogy": "A mine, a refinery and a drying yard on one industrial site.",
+            "examPointer": "Match each accessory organ to its secretion for full marks."
+          }
+        },
+        "gatePolicy": {
+          "ratingsScale": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "continueDisabledUntilChoice": true,
+          "resumeWithoutReRate": true,
+          "postCheckRecalibration": true
+        },
+        "checkRefs": [
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q1",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q2",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q3",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q4",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q5",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q6",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q7",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q8",
+          "rn_Sq2fy7Z3q2MqhcHG::L1::Q9"
+        ],
+        "figureIds": [
+          "fig-01"
+        ]
+      }
+    ],
+    "assets": {
+      "glossary": [
+        {
+          "term": "alimentary canal",
+          "definition": "The continuous muscular tube from mouth to anus through which food travels.",
+          "firstLesson": 1
+        },
+        {
+          "term": "accessory organ",
+          "definition": "A digestive organ such as the liver or pancreas whose secretions aid the canal without food passing through it.",
+          "firstLesson": 1
+        },
+        {
+          "term": "chyme",
+          "definition": "The semi-liquid food mass produced by churning in the stomach.",
+          "firstLesson": 1
+        }
+      ],
+      "workedExample": null
+    },
+    "figures": [
+      {
+        "id": "fig-01",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/1abef835bb66-the-human-digestive-system.png",
+        "alt": "The human digestive system",
+        "sourceHeading": "The Structure & Function of the Alimentary Canal",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      }
+    ]
+  }
+}

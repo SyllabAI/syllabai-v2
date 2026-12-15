@@ -1,0 +1,115 @@
+{
+  "format": "hub/lesson-import/1.5",
+  "adapter": "guided-lesson-0.6--hub-lesson-import-1.5",
+  "source": {
+    "sourceFormat": "guided-lesson/0.6",
+    "noteId": "rn_wfKfV9Hczhy3q8VN",
+    "corpusVersion": "sme-revision-notes-igcse-biology-19-2026-09-17",
+    "sourceLayerSha256": "f238b0e6799aaa1b233063de828ba96269e8d7f6460f52af7b72b04cd7a5c3f7",
+    "pinnedRef": "16deb4ac30061245e49391edd23239bcce496e31"
+  },
+  "lesson": {
+    "id": "igcse-biology::rn_wfKfV9Hczhy3q8VN",
+    "topicTitle": "Structure and functions in living organisms",
+    "subtopicTitle": "Nutrition",
+    "sourceUrl": "https://www.savemyexams.com/igcse/biology/edexcel/19/revision-notes/2-structure-and-function-in-living-organisms/nutrition/peristalsis",
+    "specAnchors": [
+      {
+        "code": "2.28",
+        "text": "understand how food is moved through the gut by peristalsis"
+      }
+    ],
+    "primer": {
+      "text": "You have seen the canal's regions and know food must travel through all of them with no skeleton to help. This lesson explains the muscle work: rhythmic waves of contraction squeezing the bolus along, powered by two muscle layers and lubricated by mucus and fibre.",
+      "prerequisiteSubtopic": null
+    },
+    "modules": [
+      {
+        "id": "rn_wfKfV9Hczhy3q8VN::L1",
+        "title": "Waves That Move the Bolus",
+        "sourceHeadings": [
+          "Peristalsis"
+        ],
+        "specRefs": [
+          "2.28"
+        ],
+        "opening": "Peristalsis moves food along the alimentary canal by waves of muscle contraction. Circular muscles squeeze the tube's diameter, longitudinal muscles shorten each section, pushing the bolus onwards; mucus keeps the passage slippery, and dietary fibre gives the muscles something firm to grip.",
+        "keyPoints": [
+          "Peristalsis propels food through the alimentary canal by rhythmic contractions.",
+          "Circular muscles contracting narrow the lumen's diameter.",
+          "Longitudinal muscles contracting shorten the section involved.",
+          "Mucus lubricates the food mass and lowers friction.",
+          "Dietary fibre supplies the roughage the muscles push against."
+        ],
+        "depthLayers": {
+          "low": {
+            "restatement": "Squeeze behind, shorten the wall, and the food advances.",
+            "analogy": "Pushing toothpaste along the tube with your fingers.",
+            "examPointer": "Name both muscle layers and what each contraction does to the tube."
+          },
+          "medium": {
+            "restatement": "The two muscle layers act out of phase, so contraction behind the bolus and relaxation ahead create a travelling wave.",
+            "analogy": "A Mexican wave circling a stadium, each section acting in turn.",
+            "examPointer": "Attribute the wave to the gut wall's muscles, not to gravity."
+          }
+        },
+        "gatePolicy": {
+          "ratingsScale": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "continueDisabledUntilChoice": true,
+          "resumeWithoutReRate": true,
+          "postCheckRecalibration": true
+        },
+        "checkRefs": [
+          "rn_wfKfV9Hczhy3q8VN::L1::Q1",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q2",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q3",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q4",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q5",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q6",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q7",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q8",
+          "rn_wfKfV9Hczhy3q8VN::L1::Q9"
+        ],
+        "figureIds": [
+          "fig-01"
+        ]
+      }
+    ],
+    "assets": {
+      "glossary": [
+        {
+          "term": "peristalsis",
+          "definition": "The rhythmic wave of muscle contraction that pushes food along the alimentary canal.",
+          "firstLesson": 1
+        },
+        {
+          "term": "bolus",
+          "definition": "The rounded mass of food that peristalsis moves through the canal.",
+          "firstLesson": 1
+        },
+        {
+          "term": "lumen",
+          "definition": "The hollow interior of the canal through which the food mass travels.",
+          "firstLesson": 1
+        }
+      ],
+      "workedExample": null
+    },
+    "figures": [
+      {
+        "id": "fig-01",
+        "url": "https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/SME-RevisionNotes/igcse-biology-19/assets/26b804b2a4a6-the-mechanism-of-peristalsis-1.png",
+        "alt": "The mechanism of peristalsis",
+        "sourceHeading": "Peristalsis",
+        "moduleIds": [
+          "L1"
+        ],
+        "binding": "heading-unique"
+      }
+    ]
+  }
+}
