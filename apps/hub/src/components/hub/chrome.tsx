@@ -35,10 +35,20 @@ export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: 
         <Home className="size-4" aria-hidden />
         <span className="sr-only sm:not-sr-only">Home</span>
       </Link>
+      {/* run-005 (U7): middle crumbs step aside below sm — the trail keeps
+          Home + the current page (course identity rides the h1 and exam-code
+          pill right beneath). Measured production baseline @375: the trail
+          scrollW 386 in a 343px lane — the edge cut the current crumb
+          mid-word. V-11's no-wrap law untouched (no wrap between items);
+          sm+ renders the full trail byte-verbatim. */}
       {items.map((c, i) => (
         <span
           key={`${c.label}-${i}`}
-          className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap"
+          className={
+            i < items.length - 1
+              ? "hidden shrink-0 items-center gap-1 whitespace-nowrap sm:inline-flex"
+              : "inline-flex shrink-0 items-center gap-1 whitespace-nowrap"
+          }
         >
           {/* visual audit V-11: labels never break mid-compound ("Chemistry —
               A–Level" used to orphan-wrap under the home icon); the trail
