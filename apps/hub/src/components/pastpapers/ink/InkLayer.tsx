@@ -329,6 +329,42 @@ export function InkLayer({ hostRef, sourceUrl, gesturePlane }: InkLayerProps) {
       return next;
     });
   }, []);
+  // run-006 (U5 remainder, 11-26 review item 3): the row hides ~17 controls
+  // behind a horizontal scroll — the only affordance used to be a button
+  // cut at the edge (the U5 finding). The right-edge fade gradient + the
+  // next control peeking from under it signal "the row scrolls"; it
+  // retires itself at the scroll end and never shows when the pane fits
+  // the row. pointer-events-none: pans/touches pass through to the row.
+  const toolRowRef = useRef<HTMLDivElement | null>(null);
+  const toolResizeObs = useRef<ResizeObserver | null>(null);
+  const [toolsScrollable, setToolsScrollable] = useState(false);
+  const syncToolsScroll = useCallback(() => {
+    const el = toolRowRef.current;
+    if (!el) return;
+    const over = el.scrollWidth - el.clientWidth;
+    setToolsScrollable(over > 1 && el.scrollLeft < over - 1);
+  }, []);
+  useEffect(() => {
+    window.addEventListener("resize", syncToolsScroll);
+    return () => window.removeEventListener("resize", syncToolsScroll);
+  }, [syncToolsScroll]);
+  /* The row (re)mounts whenever the layer gains a session (the token reads
+     in a later render than first paint) or the user folds/unfolds it — a
+     plain mount effect runs before the row exists and never re-runs, so
+     the fade's initial state would read from a null ref. The ref callback
+     fires at every (un)mount and re-anchors the observer there. */
+  const attachToolRow = useCallback(
+    (el: HTMLDivElement | null) => {
+      toolRowRef.current = el;
+      if (toolResizeObs.current) toolResizeObs.current.disconnect();
+      if (el) {
+        syncToolsScroll();
+        if (!toolResizeObs.current) toolResizeObs.current = new ResizeObserver(syncToolsScroll);
+        toolResizeObs.current.observe(el);
+      }
+    },
+    [syncToolsScroll],
+  );
   // T-MG-INK-10: the arm epoch — every explicit arming (toolbar click,
   // hint-card arm) bumps it; the hover chips key their per-arm spend on
   // it (a placement spends the chip until the next arming).
@@ -879,11 +915,19 @@ export function InkLayer({ hostRef, sourceUrl, gesturePlane }: InkLayerProps) {
           <ChevronsUpDown className="size-4" aria-hidden />
         </Button>
       ) : (
-        <div
-          role="toolbar"
-          aria-label="Ink annotations"
-          className="absolute bottom-16 right-2 z-40 flex max-w-[calc(100%-1rem)] flex-nowrap items-center gap-1 overflow-x-auto overscroll-contain rounded-lg border bg-background/95 p-1 shadow-md backdrop-blur [touch-action:pan-x] lg:bottom-3"
-        >
+        <div className="absolute bottom-16 right-2 z-40 max-w-[calc(100%-1rem)] lg:bottom-3">
+          {/* run-006 (U5): positioning wrapper — the fade overlay anchors to
+              THIS box (it must not scroll with the row); the toolbar keeps
+              its exact prior classes minus the absolute placement, so the
+              box geometry is byte-identical. */}
+          <div className="relative">
+            <div
+              ref={attachToolRow}
+              onScroll={syncToolsScroll}
+              role="toolbar"
+              aria-label="Ink annotations"
+              className="flex flex-nowrap items-center gap-1 overflow-x-auto overscroll-contain rounded-lg border bg-background/95 p-1 shadow-md backdrop-blur [touch-action:pan-x]"
+            >
           <Button
             size="sm"
             variant={mode === "pen" ? "secondary" : "ghost"}
@@ -1170,6 +1214,21 @@ export function InkLayer({ hostRef, sourceUrl, gesturePlane }: InkLayerProps) {
           >
             <ChevronsDownUp className="size-4" aria-hidden />
           </Button>
+            </div>
+            {/* run-006 (U5): the right-edge fade — from the toolbar's own
+                bg token at the edge to transparent, so passing controls
+                FADE out instead of being cut by the collapse pill; the
+                next control peeks from under the gradient's transparent
+                side. Anchored left of the sticky collapse (36px + p-1 at
+                <sm, 32px + p-1 at sm+); retires at the scroll end via
+                toolsScrollable. bg tokens only (theme law). */}
+            {toolsScrollable && (
+              <div
+                aria-hidden
+                className="pointer-events-none absolute inset-y-1 right-10 w-7 bg-gradient-to-l from-background/95 via-background/80 to-transparent sm:right-9"
+              />
+            )}
+          </div>
         </div>
       )}
 
