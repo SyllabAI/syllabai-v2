@@ -256,7 +256,11 @@ export function SessionBrowser({
             className={`space-y-2 ${SECTION_SCROLL_MT}`}
           >
             {filtered ? (
-              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+              /* run-005 (U9): session headers are the primary wayfinding
+                 elements of a 398-paper archive — 14px rendered them quieter
+                 than the row metadata labels (11-26 review). 16px semibold
+                 at every viewport; sm+ keeps the same classes it had. */
+              <h2 className="text-base font-semibold uppercase tracking-wide text-muted-foreground">
                 {group.label}
                 <span className="font-normal text-muted-foreground">
                   {" "}
@@ -267,7 +271,7 @@ export function SessionBrowser({
               <h2>
                 <button
                   type="button"
-                  className="flex w-full items-center gap-1.5 text-left text-sm font-semibold uppercase tracking-wide text-muted-foreground transition-colors hover:text-foreground"
+                  className="flex w-full items-center gap-1.5 text-left text-base font-semibold uppercase tracking-wide text-muted-foreground transition-colors hover:text-foreground"
                   aria-expanded={expanded}
                   aria-controls={`rows-${group.sessionId}`}
                   onClick={() => toggle(group.sessionId)}
@@ -277,10 +281,13 @@ export function SessionBrowser({
                     aria-hidden
                   />
                   <span className="min-w-0 truncate">{group.label}</span>
-                  <span className="font-normal normal-case">
-                    {" "}
-                    · {fmtCount(group.rows.length)}
-                  </span>
+                  {/* run-005 (U9): the count moves OUT of the header voice
+                      into a right-aligned secondary pill (review item 5:
+                      "count as a right-aligned pill") — same fmtCount
+                      string, zero text drift, token law clean. */}
+                  <Badge variant="secondary" className="ml-auto shrink-0 px-1.5 py-0.5 text-2xs font-medium tabular-nums">
+                    {fmtCount(group.rows.length)}
+                  </Badge>
                 </button>
               </h2>
             )}
